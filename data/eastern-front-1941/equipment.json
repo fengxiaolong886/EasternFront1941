@@ -1,0 +1,1100 @@
+[
+  {
+    "id": "t34-76",
+    "category": "坦克",
+    "country": "苏联",
+    "name": "T-34/76",
+    "variant": "1941年型代表",
+    "note": "1941年东线中型坦克。不同厂批的质量和装备有变化。",
+    "sources": [
+      {
+        "title": "德国联邦政治教育中心：二战坦克比较（1941年东线）",
+        "url": "https://www.bpb.de/system/files/dokument_pdf/06_panzer_vergleich.pdf#page=1"
+      },
+      {
+        "title": "博文顿坦克博物馆：T-34/76",
+        "url": "https://tankmuseum.org/tank-nuts/tank-collection/t-34-76"
+      }
+    ],
+    "specs": {
+      "战斗全重": {
+        "value": "26.3 吨",
+        "source": 0,
+        "grade": "B"
+      },
+      "车组人数": {
+        "value": "4 人",
+        "source": 0,
+        "grade": "B"
+      },
+      "公路最高速度": {
+        "value": "55 km/h",
+        "source": 0,
+        "grade": "B"
+      },
+      "主炮口径": {
+        "value": "76.2 毫米",
+        "source": 1,
+        "grade": "B"
+      },
+      "正面装甲": {
+        "value": "45 毫米",
+        "source": 0,
+        "grade": "B"
+      }
+    }
+  },
+  {
+    "id": "pz3",
+    "category": "坦克",
+    "country": "德国",
+    "name": "III号坦克",
+    "variant": "1941年东线50毫米炮型代表",
+    "note": "对比表给出1941年东线常见的50毫米炮型代表值。不同炮型和批次有差异。",
+    "sources": [
+      {
+        "title": "德国联邦政治教育中心：二战坦克比较（1941年东线）",
+        "url": "https://www.bpb.de/system/files/dokument_pdf/06_panzer_vergleich.pdf#page=1"
+      }
+    ],
+    "specs": {
+      "战斗全重": {
+        "value": "20.3 吨",
+        "source": 0,
+        "grade": "B"
+      },
+      "车组人数": {
+        "value": "5 人",
+        "source": 0,
+        "grade": "B"
+      },
+      "公路最高速度": {
+        "value": "40 km/h",
+        "source": 0,
+        "grade": "B"
+      },
+      "主炮口径": {
+        "value": "50 毫米",
+        "source": 0,
+        "grade": "B"
+      },
+      "正面装甲": {
+        "value": "30 毫米",
+        "source": 0,
+        "grade": "B"
+      }
+    }
+  },
+  {
+    "id": "kv1",
+    "category": "坦克",
+    "country": "苏联",
+    "name": "KV-1",
+    "variant": "1941年7月装备口径",
+    "note": "重型坦克。补强装甲和不同生产批次会改变整车质量。",
+    "sources": [
+      {
+        "title": "Nigel Askey：《巴巴罗萨行动》苏军卷，1941年7月装备概况",
+        "url": "https://storage.googleapis.com/wzukusers/user-21564476/documents/5b64984b01315NWze9v4/BOOK%2002%20--%20Red%20Army.pdf#page=117"
+      },
+      {
+        "title": "俄罗斯文化部藏品平台：KV-1",
+        "url": "https://ar.culture.ru/en/subject/tank-kv-1"
+      }
+    ],
+    "specs": {
+      "战斗全重": {
+        "value": "47.5 吨",
+        "source": 0,
+        "grade": "B"
+      },
+      "车组人数": {
+        "value": "5 人",
+        "source": 0,
+        "grade": "B"
+      },
+      "公路最高速度": {
+        "value": "35 km/h",
+        "source": 0,
+        "grade": "B"
+      },
+      "主炮口径": {
+        "value": "76 毫米（来源取整）",
+        "source": 0,
+        "grade": "B"
+      }
+    }
+  },
+  {
+    "id": "pz4-d",
+    "category": "坦克",
+    "country": "德国",
+    "name": "IV号坦克",
+    "variant": "Ausf. D（原装短炮）",
+    "note": "型号以原始短炮配置记载。博物馆藏车战时曾换装长炮，此处不采用后改装参数。",
+    "sources": [
+      {
+        "title": "博文顿坦克博物馆：IV号坦克D型",
+        "url": "https://tankmuseum.org/tank-nuts/tank-collection/panzer-iv"
+      },
+      {
+        "title": "Nigel Askey：《巴巴罗萨行动》卷IIA，IV号坦克各型",
+        "url": "https://storage.googleapis.com/wzukusers/user-21564476/documents/f0ef15d95d8346ff9432fa3ebf25d96e/NIGEL%20ASKEY%20VOL%20IIA.pdf#page=54"
+      }
+    ],
+    "specs": {
+      "战斗全重": {
+        "value": "约 20 吨",
+        "source": 1,
+        "grade": "B",
+        "note": "D型代表数值，补强装甲的车辆较重。"
+      },
+      "车组人数": {
+        "value": "5 人",
+        "source": 0,
+        "grade": "B"
+      },
+      "主炮口径": {
+        "value": "75 毫米",
+        "source": 0,
+        "grade": "B"
+      }
+    }
+  },
+  {
+    "id": "t26",
+    "category": "坦克",
+    "country": "苏联",
+    "name": "T-26",
+    "variant": "后期单炮塔版",
+    "note": "晚期装备的代表值。早期双炮塔型参数不同。",
+    "sources": [
+      {
+        "title": "俄罗斯文化部藏品平台：T-26轻型坦克",
+        "url": "https://ar.culture.ru/ru/subject/t-26----luchshiy-predvoennyy-tank-sssr"
+      }
+    ],
+    "specs": {
+      "战斗全重": {
+        "value": "10.25 吨",
+        "source": 0,
+        "grade": "B"
+      },
+      "公路最高速度": {
+        "value": "31 km/h",
+        "source": 0,
+        "grade": "B"
+      },
+      "发动机功率": {
+        "value": "95 马力",
+        "source": 0,
+        "grade": "B"
+      },
+      "主炮口径": {
+        "value": "45 毫米",
+        "source": 0,
+        "grade": "B"
+      },
+      "正面装甲": {
+        "value": "15–20 毫米（车体）",
+        "source": 0,
+        "grade": "B"
+      }
+    }
+  },
+  {
+    "id": "pz2-f",
+    "category": "坦克",
+    "country": "德国",
+    "name": "II号坦克",
+    "variant": "Ausf. F",
+    "note": "轻型坦克，1941年引入F型。馆藏型号用于本条代表。",
+    "sources": [
+      {
+        "title": "博文顿坦克博物馆：II号坦克F型",
+        "url": "https://tankmuseum.org/tank-nuts/tank-collection/panzer-ii/"
+      }
+    ],
+    "specs": {
+      "战斗全重": {
+        "value": "9 吨",
+        "source": 0,
+        "grade": "B"
+      },
+      "车组人数": {
+        "value": "3 人",
+        "source": 0,
+        "grade": "B"
+      },
+      "主炮口径": {
+        "value": "20 毫米",
+        "source": 0,
+        "grade": "B"
+      },
+      "装甲厚度": {
+        "value": "35 毫米（馆藏资料）",
+        "source": 0,
+        "grade": "B"
+      }
+    }
+  },
+  {
+    "id": "bf109e",
+    "category": "飞机",
+    "country": "德国",
+    "name": "Bf 109",
+    "variant": "E 系列",
+    "note": "单座战斗机。性能为皇家空军战史附录所列系列代表值。",
+    "sources": [
+      {
+        "title": "英国皇家空军官方战史，第1卷附录VII：1939–1941年德军主要飞机",
+        "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-RAF-I/UK-RAF-I-VII.html"
+      },
+      {
+        "title": "南澳航空博物馆：Bf 109E-3 三视图与资料",
+        "url": "https://www.saam.org.au/history_group_docs/SAAM%20Biography%20-%20MESSERSCHMITT%20Willy%20%26%20Bf109-E.pdf#page=8"
+      }
+    ],
+    "specs": {
+      "最大速度": {
+        "value": "约 571 km/h",
+        "source": 0,
+        "grade": "B",
+        "note": "试验/估计高度约 5,490 米；原表 355 英里/小时、18,000 英尺。"
+      },
+      "实用升限": {
+        "value": "约 10,670 米",
+        "source": 0,
+        "grade": "B"
+      },
+      "机组人数": {
+        "value": "1 人",
+        "source": 1,
+        "grade": "B"
+      }
+    }
+  },
+  {
+    "id": "yak1-1941",
+    "category": "飞机",
+    "country": "苏联",
+    "name": "雅克-1",
+    "variant": "1941年量产型（M-105P）",
+    "note": "采用研究所列1941年量产样本。早期批次测试条件、重量与速度存在差异。",
+    "sources": [
+      {
+        "title": "Nigel Askey：《巴巴罗萨行动》卷IIIA，第170页",
+        "url": "https://storage.googleapis.com/wzukusers/user-21564476/documents/bafb951e14f843d9b2053ed132aeeccf/NIGEL%20ASKEY%20VOL%20IIIA.pdf#page=83"
+      },
+      {
+        "title": "雅科夫列夫设计局：历史与发展",
+        "url": "https://eng.yakovlev.ru/about/history-and-progress/"
+      },
+      {
+        "title": "美国海军情报局：苏联海军1943年报告，雅克-1型号描述",
+        "url": "https://allworldwars.com/USSR-Navy-1943-Part-II.html"
+      }
+    ],
+    "specs": {
+      "最大速度": {
+        "value": "573 km/h",
+        "source": 0,
+        "grade": "B",
+        "note": "高度 4,860 米；同一资料的海平面速度为 473 km/h。"
+      },
+      "起飞重量": {
+        "value": "2,844 kg（载重状态）",
+        "source": 0,
+        "grade": "B",
+        "note": "原表口径为 loaded，作为载重状态参考。"
+      },
+      "翼展": {
+        "value": "约 10.0 米",
+        "source": 2,
+        "grade": "B",
+        "note": "情报资料为 32.8 英尺，取近似公制值。"
+      },
+      "机组人数": {
+        "value": "1 人",
+        "source": 2,
+        "grade": "B"
+      }
+    }
+  },
+  {
+    "id": "ju87b",
+    "category": "飞机",
+    "country": "德国",
+    "name": "Ju 87",
+    "variant": "B 型",
+    "note": "双座俯冲轰炸机。附录参数对应B型。",
+    "sources": [
+      {
+        "title": "英国皇家空军官方战史，第1卷附录VII：1939–1941年德军主要飞机",
+        "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-RAF-I/UK-RAF-I-VII.html"
+      },
+      {
+        "title": "英国皇家空军博物馆：Ju 87 系列背景",
+        "url": "https://www.rafmuseum.org.uk/our-collection/supporting-research/archive-exhibitions/ju-87d/"
+      }
+    ],
+    "specs": {
+      "最大速度": {
+        "value": "约 394 km/h",
+        "source": 0,
+        "grade": "B",
+        "note": "高度约 4,570 米；原表 245 英里/小时、15,000 英尺。"
+      },
+      "实用升限": {
+        "value": "约 7,160 米",
+        "source": 0,
+        "grade": "B"
+      },
+      "机组人数": {
+        "value": "2 人",
+        "source": 1,
+        "grade": "B",
+        "note": "博物馆对Ju 87系列的双座说明。"
+      }
+    }
+  },
+  {
+    "id": "ju88",
+    "category": "飞机",
+    "country": "德国",
+    "name": "Ju 88",
+    "variant": "1939–1941年型代表",
+    "note": "英国官方附录未细分该条的生产子型，性能按系列统计口径展示。",
+    "sources": [
+      {
+        "title": "英国皇家空军官方战史，第1卷附录VII：1939–1941年德军主要飞机",
+        "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-RAF-I/UK-RAF-I-VII.html"
+      }
+    ],
+    "specs": {
+      "最大速度": {
+        "value": "约 462 km/h",
+        "source": 0,
+        "grade": "B",
+        "note": "高度约 4,270 米；原表 287 英里/小时、14,000 英尺。"
+      },
+      "实用升限": {
+        "value": "约 6,920 米",
+        "source": 0,
+        "grade": "B"
+      }
+    }
+  },
+  {
+    "id": "dp27",
+    "category": "机枪",
+    "country": "苏联",
+    "name": "DP-27",
+    "variant": "步兵轻机枪",
+    "note": "采用步兵型 DP 的馆藏资料。波兰边防博物馆的通用技术表并列两种弹盘容量。",
+    "sources": [
+      {
+        "title": "科洛姆纳克里姆林宫博物馆藏品：DP-27",
+        "url": "https://ar.culture.ru/en/subject/ruchnoy-pulemet-degtyareva-dp-27"
+      },
+      {
+        "title": "波兰边防博物馆：1918–1939 年轻武器（第 5 页）",
+        "url": "https://www.muzeumsg.strazgraniczna.pl/muz/galeria-3d/uzbrojenie/bron-1918-1939/9085%2CBron-1918-1939.pdf#page=5"
+      }
+    ],
+    "specs": {
+      "口径": {
+        "value": "7.62 毫米",
+        "source": 0,
+        "grade": "B"
+      },
+      "供弹形式": {
+        "value": "圆盘弹匣",
+        "source": 1,
+        "grade": "B"
+      },
+      "单个供弹具容量": {
+        "value": "47 或 49 发",
+        "source": 1,
+        "grade": "B",
+        "note": "来源并列两种容量，具体容量随弹盘而异。"
+      }
+    }
+  },
+  {
+    "id": "mg34",
+    "category": "机枪",
+    "country": "德国",
+    "name": "MG 34",
+    "variant": "通用机枪",
+    "note": "MG 34 是德军制式通用机枪，配置有两脚架型和三脚架型。",
+    "sources": [
+      {
+        "title": "美国海军历史与遗产司令部藏品：MG 34",
+        "url": "https://www.history.navy.mil/content/history/nhhc/our-collections/artifacts/arms-and-ordnance/small-arms/automatic-weapons/german-mg34-machine-gun.html"
+      },
+      {
+        "title": "澳大利亚战争纪念馆藏品：MG 34",
+        "url": "https://collection.awm.gov.au/C246708"
+      }
+    ],
+    "specs": {
+      "口径": {
+        "value": "7.92 毫米",
+        "source": 0,
+        "grade": "B"
+      },
+      "供弹形式": {
+        "value": "金属弹链",
+        "source": 1,
+        "grade": "B"
+      },
+      "单个供弹具容量": {
+        "value": "50 发／段",
+        "source": 1,
+        "grade": "B",
+        "note": "该数值对应金属弹链一段。"
+      }
+    }
+  },
+  {
+    "id": "ppsh41",
+    "category": "冲锋枪",
+    "country": "苏联",
+    "name": "PPSh-41",
+    "variant": "1941 年型（弹鼓）",
+    "note": "1940 年 12 月获准列装，型号命名为 1941 年型。容量对应所列弹鼓。",
+    "sources": [
+      {
+        "title": "俄罗斯文化部藏品平台：PPSh-41 冲锋枪",
+        "url": "https://ar.culture.ru/ru/subject/o-proshlom-dlya-budushchego-23"
+      },
+      {
+        "title": "俄罗斯胜利博物馆藏品：PPSh-41",
+        "url": "https://ar.culture.ru/ru/subject/ppsh-1"
+      }
+    ],
+    "specs": {
+      "口径": {
+        "value": "7.62 毫米",
+        "source": 1,
+        "grade": "B"
+      },
+      "供弹形式": {
+        "value": "弹鼓",
+        "source": 0,
+        "grade": "B"
+      },
+      "单个供弹具容量": {
+        "value": "71 发",
+        "source": 0,
+        "grade": "B"
+      }
+    }
+  },
+  {
+    "id": "mp40",
+    "category": "冲锋枪",
+    "country": "德国",
+    "name": "MP 40",
+    "variant": "1941 年型代表",
+    "note": "德国制式冲锋枪，澳大利亚战争纪念馆所列标本有 1941 年生产标记。",
+    "sources": [
+      {
+        "title": "史密森尼美国国家历史博物馆藏品：MP 40",
+        "url": "https://americanhistory.si.edu/collections/object/nmah_415317"
+      },
+      {
+        "title": "澳大利亚战争纪念馆藏品：1941 年 MP 40",
+        "url": "https://www.awm.gov.au/collection/C315270"
+      }
+    ],
+    "specs": {
+      "口径": {
+        "value": "9 毫米",
+        "source": 0,
+        "grade": "B"
+      },
+      "供弹形式": {
+        "value": "盒式弹匣",
+        "source": 1,
+        "grade": "B"
+      },
+      "单个供弹具容量": {
+        "value": "32 发",
+        "source": 1,
+        "grade": "B"
+      }
+    }
+  },
+  {
+    "id": "53k-m1937",
+    "category": "反坦克炮",
+    "country": "苏联",
+    "name": "53-K 反坦克炮",
+    "variant": "45 毫米 1937 年型",
+    "note": "苏军 1938 年正式采用的轻型反坦克炮。",
+    "sources": [
+      {
+        "title": "俄罗斯胜利博物馆：45 毫米 53-K 反坦克炮",
+        "url": "https://victorymuseum.ru/encyclopedia/technic/artilleriya/45-mm-protivotankovaya-pushka-53-k-obraztsa-1937-goda-sssr/"
+      }
+    ],
+    "specs": {
+      "口径": {
+        "value": "45 毫米",
+        "source": 0,
+        "grade": "B"
+      },
+      "战斗状态重量": {
+        "value": "560 kg",
+        "source": 0,
+        "grade": "B"
+      },
+      "炮管长度": {
+        "value": "2,072 毫米",
+        "source": 0,
+        "grade": "B"
+      },
+      "炮组人数": {
+        "value": "5 人",
+        "source": 0,
+        "grade": "B"
+      }
+    }
+  },
+  {
+    "id": "pak36",
+    "category": "反坦克炮",
+    "country": "德国",
+    "name": "PaK 35/36 反坦克炮",
+    "variant": "3.7 厘米牵引型",
+    "note": "德军在战争初期装备的轻型反坦克炮。重量采用德军器材手册的射击状态口径。",
+    "sources": [
+      {
+        "title": "澳大利亚战争纪念馆藏品：3.7 厘米 PaK 35/36",
+        "url": "https://collection.awm.gov.au/C153288"
+      },
+      {
+        "title": "德军《武器、器材和机动车辆》技术资料，G 48",
+        "url": "https://bushmakow.com/wp-content/uploads/2024/06/548.-Waffen-Geraete-Kraftfahrzeuge-1.1.-1944-compressed_bushmakow.pdf#page=59"
+      }
+    ],
+    "specs": {
+      "口径": {
+        "value": "37 毫米",
+        "source": 0,
+        "grade": "B"
+      },
+      "战斗状态重量": {
+        "value": "450 kg",
+        "source": 1,
+        "grade": "B",
+        "note": "原手册标为射击状态重量，其他出版物的数值有差异。"
+      },
+      "炮管长度": {
+        "value": "1,665 毫米",
+        "source": 1,
+        "grade": "B"
+      }
+    }
+  },
+  {
+    "id": "il2-1941",
+    "category": "飞机",
+    "country": "苏联",
+    "name": "伊尔-2",
+    "variant": "1941 年单座量产型（AM-38）",
+    "note": "1941 年投产的单座对地攻击机。速度和重量对应同一架量产试验机。",
+    "sources": [
+      {
+        "title": "史密森尼国家航空航天博物馆：伊尔-2 与二战",
+        "url": "https://airandspace.si.edu/stories/editorial/stalins-ilyushin-il-2-shturmovik"
+      },
+      {
+        "title": "佩罗夫、拉斯特列宁：《红军强击机》第 1 卷",
+        "url": "https://militera.lib.ru/tw/perov_rastrenin/05.html"
+      }
+    ],
+    "specs": {
+      "最大速度": {
+        "value": "451 km/h",
+        "source": 1,
+        "grade": "B",
+        "note": "试验高度 2,500 米；近地最大速度为 423 km/h。"
+      },
+      "起飞重量": {
+        "value": "5,336 kg（试验飞行重量）",
+        "source": 1,
+        "grade": "B",
+        "note": "原文口径为该架量产试验机的飞行重量。"
+      },
+      "机组人数": {
+        "value": "1 人",
+        "source": 0,
+        "grade": "B"
+      }
+    }
+  },
+  {
+    "id": "m30-1938",
+    "category": "野战榴弹炮",
+    "country": "苏联",
+    "name": "M-30 榴弹炮",
+    "variant": "122 毫米 1938 年型",
+    "note": "苏军师属榴弹炮，1939 年批准列装，1940 年开始批量生产。",
+    "sources": [
+      {
+        "title": "俄罗斯胜利博物馆：122 毫米 M-30 榴弹炮",
+        "url": "https://victorymuseum.ru/encyclopedia/technic/artilleriya/122-mm-gaubitsa-m-30-obraztsa-1938-goda-sssr/"
+      }
+    ],
+    "specs": {
+      "口径": {
+        "value": "122 毫米",
+        "source": 0,
+        "grade": "B"
+      },
+      "战斗状态重量": {
+        "value": "2,450 kg",
+        "source": 0,
+        "grade": "B"
+      }
+    }
+  },
+  {
+    "id": "lefh18",
+    "category": "野战榴弹炮",
+    "country": "德国",
+    "name": "leFH 18 榴弹炮",
+    "variant": "105 毫米基本型",
+    "note": "采用热舒夫大学研究所列 1941 年入侵苏联的基本型参数。该表另列 leFH 18M，重量不同。",
+    "sources": [
+      {
+        "title": "热舒夫大学论文资料库：1941 年德军火炮型号对照表（PDF 第 178 页）",
+        "url": "https://repozytorium.ur.edu.pl/server/api/core/bitstreams/3a038dfe-1239-4c6e-9721-d3dc1e952703/content#page=178"
+      }
+    ],
+    "specs": {
+      "口径": {
+        "value": "105 毫米",
+        "source": 0,
+        "grade": "B"
+      },
+      "战斗状态重量": {
+        "value": "1,985 kg",
+        "source": 0,
+        "grade": "B"
+      }
+    }
+  },
+  {
+    "id": "pz38t",
+    "category": "坦克",
+    "country": "德国",
+    "name": "38(t) 坦克",
+    "variant": "LT vz. 38 早期型参考",
+    "note": "捷克设计，德军接收后称 Pz.Kpfw. 38(t)。表中数值采用捷克军史研究所的 1939 年展品口径，后续批次有所变化。",
+    "sources": [
+      {
+        "title": "捷克军事历史研究所：Praga LT vz. 38",
+        "url": "https://www.vhu.cz/en/lehky-tank-praga-lt-vzor-38/"
+      }
+    ],
+    "specs": {
+      "战斗全重": {
+        "value": "8.8 吨",
+        "source": 0,
+        "grade": "B"
+      },
+      "车组人数": {
+        "value": "4 人",
+        "source": 0,
+        "grade": "B"
+      },
+      "公路最高速度": {
+        "value": "42 km/h",
+        "source": 0,
+        "grade": "B"
+      }
+    }
+  },
+  {
+    "id": "bt7",
+    "category": "坦克",
+    "country": "苏联",
+    "name": "BT-7",
+    "variant": "1937 年型",
+    "note": "采用锥形炮塔的轻型坦克。速度按履带行驶状态列出。馆藏复原车的部分履带与负重轮来自其他坦克。",
+    "sources": [
+      {
+        "title": "莫斯科胜利博物馆：BT-7 锥形炮塔型",
+        "url": "https://victorymuseum.ru/external-navigation/bronetekhnika/38135/"
+      },
+      {
+        "title": "Jaeger Platoon：BT-7 1937 年型史料与数据表",
+        "url": "https://jaegerplatoon.net/TANKS5.htm"
+      }
+    ],
+    "specs": {
+      "战斗全重": {
+        "value": "13.9 吨",
+        "source": 1,
+        "grade": "B"
+      },
+      "车组人数": {
+        "value": "3 人",
+        "source": 1,
+        "grade": "B"
+      },
+      "公路最高速度": {
+        "value": "50 km/h",
+        "source": 1,
+        "grade": "B"
+      },
+      "车长": {
+        "value": "5.66 米",
+        "source": 1,
+        "grade": "B"
+      }
+    }
+  },
+  {
+    "id": "bf109f",
+    "category": "飞机",
+    "country": "德国",
+    "name": "Bf 109F",
+    "variant": "F 系列，参数采用 F-4",
+    "note": "1941 年东线开战时，德军已有多个战斗机部队装备 F 系列。图集展示同系列的 F-2，参数采用加拿大航空航天博物馆的 F-4。",
+    "sources": [
+      {
+        "title": "加拿大航空航天博物馆：Bf 109 F-4",
+        "url": "https://ingenium.ca/aviation/en/collection-highlight/messerschmitt-bf-109f-4/"
+      },
+      {
+        "title": "美国空军国家博物馆：Bf 109 系列沿革",
+        "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196264/messerschmitt-bf-109g-10/"
+      }
+    ],
+    "specs": {
+      "用途": {
+        "value": "战斗机",
+        "source": 0,
+        "grade": "B"
+      },
+      "机身长度": {
+        "value": "8.90 米",
+        "source": 0,
+        "grade": "B"
+      },
+      "翼展": {
+        "value": "9.92 米",
+        "source": 0,
+        "grade": "B"
+      },
+      "总重": {
+        "value": "2,900 千克",
+        "source": 0,
+        "grade": "B",
+        "note": "博物馆标为整备总重（gross weight）。"
+      },
+      "机组人数": {
+        "value": "1 人",
+        "source": 0,
+        "grade": "B"
+      }
+    }
+  },
+  {
+    "id": "mig3",
+    "category": "飞机",
+    "country": "苏联",
+    "name": "米格-3",
+    "variant": "1940–1941 年生产型",
+    "note": "苏联单座战斗机。1941 年西北与沃尔霍夫方向的服役资料见馆藏记录。尺寸采用美国军事航空博物馆的展品数据。",
+    "sources": [
+      {
+        "title": "美国军事航空博物馆：MiG-3",
+        "url": "https://www.militaryaviationmuseum.org/aircraft/mikoyan-gurevich-mig-3/"
+      },
+      {
+        "title": "俄罗斯文化藏品平台：1941 年米格-3 发动机遗件",
+        "url": "https://ar.culture.ru/ru/subject/shesterenka-ot-samoleta"
+      }
+    ],
+    "specs": {
+      "用途": {
+        "value": "战斗机",
+        "source": 0,
+        "grade": "B"
+      },
+      "机组人数": {
+        "value": "1 人",
+        "source": 0,
+        "grade": "B"
+      },
+      "机身长度": {
+        "value": "约 8.26 米",
+        "source": 0,
+        "grade": "B",
+        "note": "博物馆原值 27 英尺 1 英寸。"
+      },
+      "翼展": {
+        "value": "约 10.21 米",
+        "source": 0,
+        "grade": "B",
+        "note": "博物馆原值 33 英尺 6 英寸。"
+      }
+    }
+  },
+  {
+    "id": "he111h",
+    "category": "飞机",
+    "country": "德国",
+    "name": "He 111",
+    "variant": "H-6 型",
+    "note": "双发轰炸机。H-6 型于 1941 年已有档案记录，图集中的实机照片拍摄于其后。",
+    "sources": [
+      {
+        "title": "德国博物馆：亨克尔公司档案目录（H-6，1941–1943）",
+        "url": "https://www.deutsches-museum.de/assets/Forschung/Archiv/Download/Findbuecher_PDF/FA_001_Heinkel.pdf#page=176"
+      },
+      {
+        "title": "奥尔登堡航空史档案：He 111 H-6 资料表",
+        "url": "https://fliegerhorst-oldenburg.de/wp-content/uploads/2019/07/He_111.pdf#page=7"
+      }
+    ],
+    "specs": {
+      "用途": {
+        "value": "轰炸机",
+        "source": 1,
+        "grade": "B"
+      },
+      "机组人数": {
+        "value": "5 人",
+        "source": 1,
+        "grade": "B"
+      },
+      "机身长度": {
+        "value": "16.40 米",
+        "source": 1,
+        "grade": "B"
+      },
+      "翼展": {
+        "value": "22.50 米",
+        "source": 1,
+        "grade": "B",
+        "note": "此处采用奥尔登堡航空史资料表口径。"
+      }
+    }
+  },
+  {
+    "id": "pe2",
+    "category": "飞机",
+    "country": "苏联",
+    "name": "佩-2",
+    "variant": "1941 年早期量产型",
+    "note": "佩特利亚科夫设计的前线轰炸机。1940 年秋开始首批工厂试验，表中尺寸和重量对应 1941 年型。图集所示为后续同系列实机。",
+    "sources": [
+      {
+        "title": "俄罗斯文化藏品平台：佩-2 馆藏模型与沿革",
+        "url": "https://ar.culture.ru/en/subject/model-pikiruyushchego-bombardirovshchika-pe-2"
+      },
+      {
+        "title": "AirPages：佩-2 早期型，1941 年一栏",
+        "url": "https://airpages.ru/ru/pe2_1.shtml"
+      }
+    ],
+    "specs": {
+      "用途": {
+        "value": "俯冲轰炸机",
+        "source": 0,
+        "grade": "B"
+      },
+      "机身长度": {
+        "value": "12.66 米",
+        "source": 1,
+        "grade": "B"
+      },
+      "翼展": {
+        "value": "17.13 米",
+        "source": 1,
+        "grade": "B"
+      },
+      "起飞重量": {
+        "value": "7,540 千克",
+        "source": 1,
+        "grade": "B",
+        "note": "资料表为正常起飞重量。"
+      }
+    }
+  },
+  {
+    "id": "opel-blitz",
+    "category": "运输车辆",
+    "country": "德国",
+    "name": "欧宝 Blitz",
+    "variant": "3 吨级 3.6 升型",
+    "note": "1937 年更新的欧宝三吨级运输卡车。额定载重采用制造商回顾口径。",
+    "sources": [
+      {
+        "title": "Stellantis / Opel：Blitz 品牌与车型历史",
+        "url": "https://www.media.stellantis.com/em-en/opel/press/a-name-becomes-a-trademark-90-years-of-the-opel-blitz"
+      }
+    ],
+    "specs": {
+      "用途": {
+        "value": "运输卡车",
+        "source": 0,
+        "grade": "B"
+      },
+      "额定载重": {
+        "value": "3 吨",
+        "source": 0,
+        "grade": "B"
+      },
+      "发动机排量": {
+        "value": "3.6 升",
+        "source": 0,
+        "grade": "B"
+      },
+      "发动机型式": {
+        "value": "直列六缸",
+        "source": 0,
+        "grade": "B"
+      }
+    }
+  },
+  {
+    "id": "zis5",
+    "category": "运输车辆",
+    "country": "苏联",
+    "name": "ZiS-5",
+    "variant": "战前标准型",
+    "note": "苏联三吨级运输卡车。1941 年起出现简化生产变更，表中采用博物馆所列标准车型数据。",
+    "sources": [
+      {
+        "title": "南波希米亚摩托车博物馆：ZiS-5 型号史与技术数据",
+        "url": "https://motomuseum-hostalek.cz/index.php?art=1&grhead=2&id_art=913&id_group=31&nav=01&t=_art_print&t_source=_art_sel_alphabet"
+      }
+    ],
+    "specs": {
+      "用途": {
+        "value": "运输卡车",
+        "source": 0,
+        "grade": "B"
+      },
+      "额定载重": {
+        "value": "3 吨",
+        "source": 0,
+        "grade": "B"
+      },
+      "驱动形式": {
+        "value": "4×2",
+        "source": 0,
+        "grade": "B"
+      },
+      "车长": {
+        "value": "6.06 米",
+        "source": 0,
+        "grade": "B"
+      },
+      "整备质量": {
+        "value": "3.10 吨",
+        "source": 0,
+        "grade": "B"
+      },
+      "发动机排量": {
+        "value": "5.555 升",
+        "source": 0,
+        "grade": "B"
+      },
+      "发动机型式": {
+        "value": "直列六缸",
+        "source": 0,
+        "grade": "B"
+      }
+    }
+  },
+  {
+    "id": "sdkfz222",
+    "category": "装甲侦察车",
+    "country": "德国",
+    "name": "Sd.Kfz. 222",
+    "variant": "Ausf. A（1941 年馆藏实例）",
+    "note": "德国四轮轻型装甲侦察车。Weald Foundation 保存了一辆 1941 年交付的 Ausf. A。",
+    "sources": [
+      {
+        "title": "Weald Foundation：1941 年 Sd.Kfz. 222 Ausf. A 馆藏复原",
+        "url": "https://www.wealdfoundation.org/uncategorized/press-release-after-80-years-a-rare-historic-vehicle-is-reborn/"
+      },
+      {
+        "title": "英国陆军部：《德国陆军袖珍手册》1943 年第 64 表",
+        "url": "https://www.ibiblio.org/hyperwar/NHC/NewPDFs/UK/UK%20Pocket%20Book%20on%20German%20Army%201943.pdf#page=143"
+      }
+    ],
+    "specs": {
+      "用途": {
+        "value": "轻型装甲侦察车",
+        "source": 0,
+        "grade": "B"
+      },
+      "车轮数": {
+        "value": "4",
+        "source": 1,
+        "grade": "B"
+      },
+      "车组人数": {
+        "value": "3 人",
+        "source": 1,
+        "grade": "B"
+      },
+      "发动机排量": {
+        "value": "3.5 升",
+        "source": 0,
+        "grade": "B"
+      }
+    }
+  },
+  {
+    "id": "ba10",
+    "category": "装甲侦察车",
+    "country": "苏联",
+    "name": "BA-10",
+    "variant": "BA-10 系列，参数采用 BA-10M",
+    "note": "苏联六轮装甲车。相比早期 BA-10，表中采用后续 BA-10M 数据。两张照片分别展示早期车辆和 BA-10M 馆藏。",
+    "sources": [
+      {
+        "title": "《Russian Armored Cars 1930–2000》：BA-10／BA-10M",
+        "url": "https://prussia.online/Data/Book/ru/russian-armored-cars-1930-2000/Russian%20Armored%20Cars%201930-2000.pdf#page=152"
+      }
+    ],
+    "specs": {
+      "用途": {
+        "value": "装甲侦察车",
+        "source": 0,
+        "grade": "B"
+      },
+      "车轮数": {
+        "value": "6",
+        "source": 0,
+        "grade": "B"
+      },
+      "车组人数": {
+        "value": "4 人",
+        "source": 0,
+        "grade": "B"
+      },
+      "战斗全重": {
+        "value": "5.36 吨",
+        "source": 0,
+        "grade": "B"
+      },
+      "车长": {
+        "value": "4.65 米",
+        "source": 0,
+        "grade": "B"
+      }
+    }
+  }
+]

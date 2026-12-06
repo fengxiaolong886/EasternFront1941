@@ -1,0 +1,1675 @@
+[
+  {
+    "id": "cmh",
+    "title": "美国陆军军事史中心《The German Campaign in Russia: Planning and Operations》",
+    "url": "https://history.army.mil/portals/143/Images/Publications/catalog/104-21.pdf",
+    "kind": "战后研究",
+    "note": "German Report Series。战役叙述主要取自德方视角，战果数字保留报告方和原口径。"
+  },
+  {
+    "id": "winter",
+    "title": "Earl F. Ziemke 与 Magna E. Bauer《Moscow to Stalingrad》",
+    "url": "https://history.army.mil/Publications/Publications-Catalog/Moscow-to-Stalingrad/",
+    "kind": "官方战史",
+    "note": "美国陆军军事史中心编印，参见冬季攻势相关章节。"
+  },
+  {
+    "id": "nafs",
+    "title": "Nafziger 编制汇编：苏联陆军与空军，1941 年 6 月 22 日",
+    "url": "https://cgsc.contentdm.oclc.org/digital/api/collection/p15040coll6/id/5516/download",
+    "kind": "档案馆馆藏编制汇编",
+    "note": "Ike Skelton Combined Arms Research Library，馆藏记录 5516。"
+  },
+  {
+    "id": "nafg",
+    "title": "Leo Niehorster《German WWII Organizational Series》卷 3/II",
+    "url": "https://niehorster.org/011_germany/books_gwwii/vol_3-2__28-08-07.pdf",
+    "kind": "编制研究",
+    "note": "参阅 1941 年 6 月 22 日 Order of Battle。装甲集群下部分军的名称采用当期摩托化军称谓。"
+  },
+  {
+    "id": "askey",
+    "title": "Nigel Askey《Soviet Forces: Operation Barbarossa, June–July 1941》",
+    "url": "https://www.operationbarbarossa.net/soviet-forces-operation-barbarossa-june-july-1941/",
+    "kind": "作者公开的历史研究",
+    "note": "军区聚合兵力包括统计说明所列各系统，不能当作单一集团军的实际数。"
+  },
+  {
+    "id": "smolinski",
+    "title": "Aleksander Smoliński，双方装甲部队编制与坦克统计",
+    "url": "https://bibliotekanauki.pl/articles/55114106.pdf",
+    "kind": "期刊历史研究",
+    "note": "表 2，统计题注为 6 月 22 日至 7 月 10 日。按来源口径展示。"
+  },
+  {
+    "id": "westpoint",
+    "title": "美国西点军校数字历史中心，二战欧洲战场地图册",
+    "url": "https://dhc.westpoint.edu/atlases/",
+    "kind": "历史地图册",
+    "note": "美国陆军军官学校历史系制作。第 19 图提供概略配准叠加，第 20 图为原图链接。"
+  },
+  {
+    "id": "nara",
+    "title": "美国国家档案馆：缴获德国档案缩微胶卷目录",
+    "url": "https://www.archives.gov/research/captured-german-records",
+    "kind": "档案目录",
+    "note": "检索入口。系列 T311–T315；目录不作为具体事实证据。"
+  },
+  {
+    "id": "pamyat",
+    "title": "俄罗斯国防部：Память народа",
+    "url": "https://pamyat-naroda.ru/",
+    "kind": "档案目录",
+    "note": "检索入口。本次自动读取遇到 HTTP 401。"
+  },
+  {
+    "id": "south",
+    "title": "《俄罗斯大百科全书》战争初期防御作战词条",
+    "url": "https://bigenc.ru/c/oboronitel-nye-operatsii-nachal-nogo-perioda-velikoi-otechestvennoi-voiny-1941-1945-72c6bd",
+    "kind": "历史百科",
+    "note": "成立日及部队沿革。"
+  },
+  {
+    "id": "askey2",
+    "title": "Nigel Askey《Operation Barbarossa》，第 II A 卷",
+    "url": "https://storage.googleapis.com/wzukusers/user-21564476/documents/f0ef15d95d8346ff9432fa3ebf25d96e/NIGEL%20ASKEY%20VOL%20IIA.pdf",
+    "kind": "作者公开历史研究",
+    "note": "德方装甲损失章，收录多套统计范围。"
+  },
+  {
+    "id": "krivo",
+    "title": "Г. Ф. Кривошеев 等《Гриф секретности снят》，1993",
+    "url": "https://imwerden.de/pdf/poteri_vooruzhennykh_sil_sssr_v_vojnakh_1918-1989_1993__ocr.pdf",
+    "kind": "依据档案整理的出版统计",
+    "note": "军事出版社 1993 年版。按不可恢复损失和卫生减员列示。"
+  },
+  {
+    "id": "tessin",
+    "title": "Georg Tessin《Verbände und Truppen der deutschen Wehrmacht und Waffen-SS》卷 2",
+    "url": "https://www.bundesarchiv.de/assets/bundesarchiv/de/Downloads/Tessin/Bd_2_ocr.pdf",
+    "kind": "联邦档案馆数字化编制研究",
+    "note": "按编号查装甲集群和装甲集团军。"
+  },
+  {
+    "id": "naf-gn",
+    "title": "Nafziger 编制汇编：北方集团军群，1941 年 6 月 21 日",
+    "url": "https://www.generalstaff.org/NAF/Pt_I_1941-1942/941gfaj.pdf",
+    "kind": "编制汇编",
+    "note": "档号 941GFAJ。转录层级使用该档编制表日期，保留已核定的编制及位置记录。"
+  },
+  {
+    "id": "naf-gc",
+    "title": "Nafziger 编制汇编：中央集团军群，1941 年 6 月 21 日",
+    "url": "https://www.generalstaff.org/NAF/Pt_I_1941-1942/941gfah.pdf",
+    "kind": "编制汇编",
+    "note": "档号 941GFAH。转录层级使用该档编制表日期，保留已核定的编制及位置记录。"
+  },
+  {
+    "id": "naf-gs",
+    "title": "Nafziger 编制汇编：南方集团军群，1941 年 6 月 27 日",
+    "url": "https://www.generalstaff.org/NAF/Pt_I_1941-1942/941gfba.pdf",
+    "kind": "编制汇编",
+    "note": "档号 941GFBA。转录层级使用该档编制表日期，保留已核定的编制及位置记录。"
+  },
+  {
+    "id": "krivo2010",
+    "title": "Г. Ф. Кривошеев 等《Великая Отечественная без грифа секретности》，2010",
+    "url": "https://liewar.ru/dokumenty/velikaya-otechestvennaya-bez-grifa-sekretnosti-kniga-poter.html?start=14",
+    "kind": "依据档案整理的出版统计",
+    "note": "表 79 按年代、武器类别和口径统计，可查看列头和脚注。"
+  },
+  {
+    "id": "sasso",
+    "title": "美国陆军战斗研究所《Soviet Night Operations in World War II》",
+    "url": "https://www.govinfo.gov/app/details/GOVPUB-D110-PURL-LPS58595",
+    "kind": "官方军事史研究",
+    "note": "地图 1 标注 1942 年 1 月 7 日与 4 月 20 日，项目采用 1 月 7 日态势。"
+  },
+  {
+    "id": "armyhistory135",
+    "title": "美国陆军军事史中心《Army History》第 135 期，杜布诺战例",
+    "url": "https://history.army.mil/Portals/143/Images/Publications/ArmyHistoryMag/pdf/AH135.pdf",
+    "kind": "官方军事史期刊",
+    "note": "2025 年春季号，参见 1941 年 6 月 24 日至 30 日战况及附图。"
+  },
+  {
+    "id": "rkka-list-2-1970",
+    "title": "苏军总参谋部第 Д-043 号指令附件《第2号名录》",
+    "url": "https://djvu.online/file/RkvF5alJbvpOP",
+    "kind": "官方名录",
+    "note": "1970 年总参谋部编订，第一节列各集团军野战司令部参加现役的起止日期与后续撤编、改编、改称情况。扫描文本存在 OCR 错误，可对照页面图像。"
+  },
+  {
+    "id": "rkka-genstaff-june28-1941",
+    "title": "红军总参谋部第141号作战综报（1941年6月28日20时）",
+    "url": "https://www.kremnik.ru/node/433799",
+    "kind": "档案文献",
+    "note": "网页转录的总参谋部战时作战综报，引用第3节西方面军对第10集团军6月26日的报告。"
+  },
+  {
+    "id": "uman-ran-1998",
+    "title": "《1941–1945 年伟大卫国战争》第一卷《严峻考验》",
+    "url": "https://militera.org/books/pdf/h/sb_vov1941-1945_01.pdf#page=188",
+    "kind": "历史研究",
+    "note": "俄罗斯科学院及俄罗斯国防部 1998 年出版。乌曼段落记录两集团军8月6日的突围及退回波德维索科耶，8月7日有组织抵抗大体被压制，仍有零散小队后来继续战斗。"
+  },
+  {
+    "id": "sverdlovsk-archives-sixth-army",
+    "title": "斯维尔德洛夫斯克州现代史档案馆：第6集团军作战命令与报告",
+    "url": "https://xn--80afqtgr.xn--p1ai/?p=16104",
+    "kind": "档案机构",
+    "note": "馆藏说明明确记载第6集团军第一编成于1941年8月10日撤编。"
+  },
+  {
+    "id": "kyiv-solonets-2012",
+    "title": "索洛涅茨《1941年基辅撤退路线》",
+    "url": "https://old.archives.gov.ua/Publicat/AU/AU_5_2012/11.pdf",
+    "kind": "档案研究",
+    "note": "《乌克兰档案》2012年第5期，第92–102页，引用乌克兰国家二战历史博物馆与乌克兰安全局档案。"
+  },
+  {
+    "id": "moskalenko-southwest-volume-1",
+    "title": "莫斯卡连科《在西南方向》第一卷",
+    "url": "https://lib.misto.kiev.ua/MEMUARY/1939-1945/PEHOTA/moscal1.fine.dhtml",
+    "kind": "当事人回忆",
+    "note": "原苏军第15步兵军军长记录第26集团军部队在奥尔日察一带与其会合及9月23日至24日夜间的突围。"
+  },
+  {
+    "id": "stavka-001259",
+    "title": "最高统帅部第001259号指令（1941年8月25日）",
+    "url": "https://ru.wikisource.org/wiki/Сборник_боевых_документов/40/006",
+    "kind": "档案文献",
+    "note": "最高统帅部命令编组第6和第12集团军的新编成，《伟大卫国战争战斗文献汇编》第40辑。"
+  },
+  {
+    "id": "stavka-002087",
+    "title": "最高统帅部第002087号指令（1941年9月17日）",
+    "url": "https://www.prlib.ru/item/1864718",
+    "kind": "档案文献",
+    "note": "总统图书馆档案；西南方面军基辅方向第37集团军撤出指令。"
+  },
+  {
+    "id": "pamyat-37-first",
+    "title": "俄罗斯国防部：第37集团军（第一编成）",
+    "url": "https://pamyat-naroda.ru/warunit/id4430/?device=desktop",
+    "kind": "档案编目",
+    "note": "线上目录现役期末列1941年10月25日，与苏军总参谋部《第2号名录》的9月25日有异。"
+  },
+  {
+    "id": "rkka-s10-markushevich",
+    "title": "第10集团军原作战处长马尔库舍维奇的战况报告",
+    "url": "https://www.sgvavia.ru/forum/259-11456-40",
+    "kind": "档案文献转录",
+    "note": "俄国防部中央档案馆 ф. 208, оп. 2511, д. 83, л. 52–55。网页第 1377 帖转录；第 6 节记录 6 月 28 至 30 日的司令部退却。"
+  },
+  {
+    "id": "niehorster-armor41",
+    "title": "Leo W. G. Niehorster《German World War II Organizational Series》，卷 3/I",
+    "url": "https://niehorster.org/011_germany/books_gwwii/vol_3-1__28-07-07.pdf#page=37",
+    "kind": "编制与装备研究",
+    "note": "纸本第 33 页为 1941 年 6 月 22 日分师坦克数量表，记录表列车种及各师合计。"
+  },
+  {
+    "id": "drig-armor41",
+    "title": "叶夫根尼·德里格《红军机械化军作战史》，2005",
+    "url": "https://djvu.online/file/AIHu5Y66hRQer",
+    "note": "基于档案和战时材料汇编，各章另列车种、库存或战前人员。就产生矛盾的统计注明该表口径。",
+    "kind": "档案研究"
+  },
+  {
+    "id": "swfront-armor-0707",
+    "title": "苏军西南方面军司令部关于机械化军状况的 1941 年 7 月 7 日报告",
+    "url": "https://ru.wikisource.org/wiki/%D0%A1%D0%B1%D0%BE%D1%80%D0%BD%D0%B8%D0%BA_%D0%B1%D0%BE%D0%B5%D0%B2%D1%8B%D1%85_%D0%B4%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%BE%D0%B2/36/062",
+    "note": "《伟大卫国战争战斗文件汇编》第 36 卷，第 62 件，采用报告中的「战斗车辆」宽口径。",
+    "kind": "当时档案报告"
+  },
+  {
+    "id": "swfront-armor-0715",
+    "title": "莫尔古诺夫所报西南方面军机械化军装备状况，1941 年 7 月 15 日",
+    "url": "https://ru.wikisource.org/wiki/%D0%A1%D0%B1%D0%BE%D1%80%D0%BD%D0%B8%D0%BA_%D0%B1%D0%BE%D0%B5%D0%B2%D1%8B%D1%85_%D0%B4%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%BE%D0%B2/36/074",
+    "note": "苏联国防部档案 Ф. 229, оп. 3780сс, д. 1, лл. 122–124，《战斗文件汇编》第 36 卷，第 74 件。",
+    "kind": "当时档案报告"
+  },
+  {
+    "id": "soviet-37tank-report",
+    "title": "阿尼库什金所报第 37 坦克师 1941 年 6 月 22 日及 7 月 15 日实力",
+    "url": "https://ru.wikisource.org/wiki/%D0%A1%D0%B1%D0%BE%D1%80%D0%BD%D0%B8%D0%BA_%D0%B1%D0%BE%D0%B5%D0%B2%D1%8B%D1%85_%D0%B4%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%BE%D0%B2/33/77",
+    "note": "苏联国防部档案 Ф. 229, оп. 3780сс, д. 6, лл. 174–194，《战斗文件汇编》第 33 卷，第 77 件。",
+    "kind": "当时档案报告"
+  },
+  {
+    "id": "soviet-15mech-report",
+    "title": "苏军第 15 机械化军指挥部 1941 年 6 月 22 日至 7 月 12 日作战报告",
+    "url": "https://ru.wikisource.org/wiki/%D0%A1%D0%B1%D0%BE%D1%80%D0%BD%D0%B8%D0%BA_%D0%B1%D0%BE%D0%B5%D0%B2%D1%8B%D1%85_%D0%B4%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%BE%D0%B2/36/185",
+    "note": "《伟大卫国战争战斗文件汇编》第 36 卷，第 185 件，报告开篇分列三个师的车辆在册情况。",
+    "kind": "当时档案报告"
+  },
+  {
+    "id": "cmd-tessin-3",
+    "title": "Georg Tessin《Verbände und Truppen der deutschen Wehrmacht und Waffen-SS》卷 3",
+    "url": "https://www.bundesarchiv.de/assets/bundesarchiv/de/Downloads/Tessin/Bd_3_ocr.pdf",
+    "kind": "档案馆数字化编制研究",
+    "note": "德国联邦档案馆数字化版本。参见所列编制下的任职表。"
+  },
+  {
+    "id": "cmd-tessin-4",
+    "title": "Georg Tessin《Verbände und Truppen der deutschen Wehrmacht und Waffen-SS》卷 4",
+    "url": "https://www.bundesarchiv.de/assets/bundesarchiv/de/Downloads/Tessin/Bd_4_ocr.pdf",
+    "kind": "档案馆数字化编制研究",
+    "note": "德国联邦档案馆数字化版本。参见所列编制下的任职表。"
+  },
+  {
+    "id": "cmd-tessin-14",
+    "title": "Georg Tessin《Verbände und Truppen der deutschen Wehrmacht und Waffen-SS》卷 14",
+    "url": "https://www.bundesarchiv.de/assets/bundesarchiv/de/Downloads/Tessin/Bd_14_ocr.pdf",
+    "kind": "档案馆数字化编制研究",
+    "note": "德国联邦档案馆数字化版本。参见所列编制下的任职表。"
+  },
+  {
+    "id": "cmd-guderian",
+    "title": "德国历史博物馆 LeMO：海因茨·古德里安",
+    "url": "https://www.dhm.de/lemo/biografie/heinz-guderian",
+    "kind": "博物馆人物传记",
+    "note": "参见 1941 年条目。任期交接日参照美国陆军《Moscow to Stalingrad》第 100 页。"
+  },
+  {
+    "id": "cmd-gp3",
+    "title": "Jack Radey 与 Charles Sharp《The Defense of Moscow 1941: The Northern Flank》",
+    "url": "https://www.everand.com/book/400044326/The-Defense-of-Moscow-1941-The-Northern-Flank/368363690",
+    "kind": "作者历史研究",
+    "note": "参见第 3 装甲集群 1941 年 10 月 5 日交接记述及第 XLI 摩托化军编制表。"
+  },
+  {
+    "id": "cmd-manstein",
+    "title": "《新德意志传记》：埃里希·冯·曼施坦因",
+    "url": "https://www.deutsche-biographie.de/gnd11857731X.html?language=en",
+    "kind": "学术人物传记",
+    "note": "传记记载 1941 年 9 月 13 日任命为第 11 集团军司令。"
+  },
+  {
+    "id": "cmd-kleist",
+    "title": "德国历史博物馆 LeMO：埃瓦尔德·冯·克莱斯特",
+    "url": "https://www.dhm.de/lemo/biografie/ewald-von-kleist",
+    "kind": "博物馆人物传记",
+    "note": "参见 1941–1942 年。"
+  },
+  {
+    "id": "cmd-hoepner",
+    "title": "《新德意志传记》：埃里希·霍普纳",
+    "url": "https://www.deutsche-biographie.de/118552120.html",
+    "kind": "学术人物传记",
+    "note": "卷 9，350–351 页。军衔及 1942 年 1 月 7 日遭撤职。第 4 装甲集群改称日期沿用项目的 Tessin 编制记录。"
+  },
+  {
+    "id": "cmd-d11",
+    "title": "美国国家档案馆：缴获德军档案指南 T315 第三部分",
+    "url": "https://www.maparchive.ru/division/part3/T315-Part%20III.pdf#page=51",
+    "kind": "档案指南扫描件",
+    "note": "扫描副本，第 11 装甲师条目。记录 1941 年 8 月 22 日交接。"
+  },
+  {
+    "id": "cmd-pzd",
+    "title": "Leo Niehorster《German WWII Organizational Series》卷 3/I",
+    "url": "https://niehorster.org/011_germany/books_gwwii/vol_3-1__28-07-07.pdf#page=36",
+    "kind": "编制研究",
+    "note": "PDF 第 36 页，1941 年 6 月 22 日装甲师编制及师长表。"
+  },
+  {
+    "id": "cmd-romania",
+    "title": "Alesandru Duțu 等《1941. Eliberarea Basarabiei, a nordului Bucovinei și a ținutului Herța》",
+    "url": "https://biblioteca-digitala.ro/reviste/Studii-si-articole-de-Istorie/dl.asp?filename=079-studii-si-articole-de-istorie-LXXIX_2012_071.pdf#page=3",
+    "kind": "期刊历史研究",
+    "note": "PDF 第 3 页，罗马尼亚开战部署及第 3、第 4 集团军指挥官。"
+  },
+  {
+    "id": "cmd-ro4",
+    "title": "《罗马尼亚总参谋部历任首长，1859–2000》",
+    "url": "https://www.fundatiagusa.ro/wp-content/uploads/2023/09/Sefii-Statului-Major-General-Roman-1859-2000.pdf#page=26",
+    "kind": "军事史研究",
+    "note": "PDF 第 26 页，记载 1941 年 9 月 9 日罗马尼亚第 4 集团军交接。"
+  },
+  {
+    "id": "cmd-snw",
+    "title": "俄罗斯国防部「人民记忆」：西北方面军",
+    "url": "https://pamyat-naroda.ru/warunit/id4377/",
+    "kind": "档案整理",
+    "note": "核对所列指挥官、军衔和任职区间，同日交接按接任日起显示。"
+  },
+  {
+    "id": "cmd-sw",
+    "title": "俄罗斯国防部「人民记忆」：西方面军",
+    "url": "https://pamyat-naroda.ru/warunit/id4366/?device=desktop",
+    "kind": "档案整理",
+    "note": "核对所列指挥官、军衔和任职区间，同日交接按接任日起显示。"
+  },
+  {
+    "id": "cmd-ssw",
+    "title": "俄罗斯国防部「人民记忆」：西南方面军第一次组建",
+    "url": "https://pamyat-naroda.ru/warunit/id4383/",
+    "kind": "档案整理",
+    "note": "核对所列指挥官、军衔和任职区间，同日交接按接任日起显示。"
+  },
+  {
+    "id": "cmd-ss",
+    "title": "俄罗斯国防部「人民记忆」：南方面军第一次组建",
+    "url": "https://pamyat-naroda.ru/warunit/id4385/?device=desktop",
+    "kind": "档案整理",
+    "note": "核对所列指挥官、军衔和任职区间，同日交接按接任日起显示。"
+  },
+  {
+    "id": "cmd-slen",
+    "title": "俄罗斯国防部「人民记忆」：列宁格勒方面军",
+    "url": "https://pamyat-naroda.ru/warunit/%D0%9B%D0%B5%D0%BD%D0%A4/?device=desktop",
+    "kind": "档案整理",
+    "note": "核对所列指挥官、军衔和任职区间，同日交接按接任日起显示。"
+  },
+  {
+    "id": "cmd-skal",
+    "title": "俄罗斯国防部「人民记忆」：加里宁方面军",
+    "url": "https://pamyat-naroda.ru/warunit/id4369/?device=desktop",
+    "kind": "档案整理",
+    "note": "核对所列指挥官、军衔和任职区间，同日交接按接任日起显示。"
+  },
+  {
+    "id": "cmd-svol",
+    "title": "俄罗斯国防部「人民记忆」：沃尔霍夫方面军第一次组建",
+    "url": "https://pamyat-naroda.ru/warunit/%D0%92%D0%BE%D0%BB%D1%85%D0%A4/?device=desktop",
+    "kind": "档案整理",
+    "note": "核对所列指挥官、军衔和任职区间，同日交接按接任日起显示。"
+  },
+  {
+    "id": "cmd-s8",
+    "title": "俄罗斯国防部「人民记忆」：第 8 集团军",
+    "url": "https://pamyat-naroda.ru/warunit/id11281/?device=desktop",
+    "kind": "档案整理",
+    "note": "核对 1941 年任职表。留波夫采夫与普申尼科夫记录相交，日级显示从新任开始归于新任。"
+  },
+  {
+    "id": "cmd-s11",
+    "title": "俄罗斯国防部「人民记忆」：第 11 集团军",
+    "url": "https://pamyat-naroda.ru/warunit/11%20%D0%90/?device=desktop",
+    "kind": "档案整理",
+    "note": "核对所列指挥官、军衔和任职区间，同日交接按接任日起显示。"
+  },
+  {
+    "id": "cmd-s27",
+    "title": "俄罗斯国防部「人民记忆」：第 27 集团军第一次组建",
+    "url": "https://pamyat-naroda.ru/warunit/id11299/",
+    "kind": "档案整理",
+    "note": "核对所列指挥官、军衔和任职区间，同日交接按接任日起显示。"
+  },
+  {
+    "id": "cmd-s3",
+    "title": "俄罗斯国防部「人民记忆」：第 3 集团军",
+    "url": "https://pamyat-naroda.ru/warunit/id4394/?device=desktop",
+    "kind": "档案整理",
+    "note": "核对所列指挥官、军衔和任职区间，同日交接按接任日起显示。"
+  },
+  {
+    "id": "cmd-s10",
+    "title": "俄罗斯国防部「人民记忆」：第 10 集团军第一次组建",
+    "url": "https://pamyat-naroda.ru/warunit/id4404/",
+    "kind": "档案整理",
+    "note": "核对所列指挥官、军衔和任职区间，同日交接按接任日起显示。"
+  },
+  {
+    "id": "cmd-s4",
+    "title": "俄罗斯国防部「人民记忆」：第 4 集团军第一次组建",
+    "url": "https://pamyat-naroda.ru/warunit/id4397/?device=desktop",
+    "kind": "档案整理",
+    "note": "核对所列指挥官、军衔和任职区间，同日交接按接任日起显示。"
+  },
+  {
+    "id": "cmd-s13",
+    "title": "俄罗斯国防部「人民记忆」：第 13 集团军",
+    "url": "https://pamyat-naroda.ru/warunit/id11285/",
+    "kind": "档案整理",
+    "note": "核对所列指挥官、军衔和任职区间，同日交接按接任日起显示。"
+  },
+  {
+    "id": "cmd-s5",
+    "title": "俄罗斯国防部「人民记忆」：第 5 集团军第一次组建",
+    "url": "https://pamyat-naroda.ru/warunit/id4401/",
+    "kind": "档案整理",
+    "note": "核对所列指挥官、军衔和任职区间，同日交接按接任日起显示。"
+  },
+  {
+    "id": "cmd-s6",
+    "title": "俄罗斯国防部「人民记忆」：第 6 集团军第一次组建",
+    "url": "https://pamyat-naroda.ru/warunit/id11275/?device=desktop",
+    "kind": "档案整理",
+    "note": "核对所列指挥官、军衔和任职区间，同日交接按接任日起显示。"
+  },
+  {
+    "id": "cmd-s9",
+    "title": "俄罗斯国防部「人民记忆」：第 9 集团军",
+    "url": "https://pamyat-naroda.ru/warunit/9%20%D0%90/?device=desktop",
+    "kind": "档案整理",
+    "note": "核对所列指挥官、军衔和任职区间，同日交接按接任日起显示。"
+  },
+  {
+    "id": "cmd-s18",
+    "title": "俄罗斯国防部「人民记忆」：第 18 集团军",
+    "url": "https://pamyat-naroda.ru/warunit/id11291/",
+    "kind": "档案整理",
+    "note": "核对所列指挥官、军衔和任职区间，同日交接按接任日起显示。"
+  },
+  {
+    "id": "cmd-s33",
+    "title": "俄罗斯国防部「人民记忆」：第 33 集团军",
+    "url": "https://pamyat-naroda.ru/warunit/id4425/",
+    "kind": "档案整理",
+    "note": "核对所列指挥官、军衔和任职区间，同日交接按接任日起显示。"
+  },
+  {
+    "id": "cmd-s30",
+    "title": "俄罗斯国防部「人民记忆」：第 30 集团军",
+    "url": "https://pamyat-naroda.ru/warunit/id11305/",
+    "kind": "档案整理",
+    "note": "核对所列指挥官、军衔和任职区间，同日交接按接任日起显示。"
+  },
+  {
+    "id": "cmd-s8m",
+    "title": "俄罗斯国防部「人民记忆」：德米特里·里亚贝舍夫档案",
+    "url": "https://pamyat-naroda.ru/heroes/podvig-chelovek_nagrazhdenie12096573/",
+    "kind": "档案整理",
+    "note": "参见个人经历及当期第 8 机械化军指挥。只录可核实的开战日。"
+  },
+  {
+    "id": "cmd-ukr",
+    "title": "俄罗斯国防部「人民记忆」：西乌克兰防御战",
+    "url": "https://pamyat-naroda.ru/ops/oboronitelnaya-operatsiya-v-zapadnoy-ukraine/",
+    "kind": "档案整理",
+    "note": "作战条目所列参战部队及指挥官。只录可核实的日期。"
+  },
+  {
+    "id": "cmd-mos",
+    "title": "俄罗斯国防部「人民记忆」：莫斯科反攻中部行动",
+    "url": "https://pamyat-naroda.ru/ops/kontrnastuplenie-sovetskikh-voysk-pod-moskvoy-g-nastuplenie-na-tsentralnom-uchastke-fronta/",
+    "kind": "档案整理",
+    "note": "作战档案所列指挥官及 1941 年 12 月 13–25 日作战期。"
+  },
+  {
+    "id": "cmd-rokossovsky",
+    "title": "俄罗斯国防部「人民记忆」：康斯坦丁·罗科索夫斯基档案",
+    "url": "https://pamyat-naroda.ru/heroes/pamyat-commander1032/",
+    "kind": "档案整理",
+    "note": "档案所附传记及参加莫斯科战役的叙述。"
+  },
+  {
+    "id": "cmd-s37",
+    "title": "乌克兰国防大学《军事史通讯》2013 年第 2 期：1941 年基辅守备与第 37 集团军",
+    "url": "https://nuou.org.ua/assets/journals/voienno_istor_visnyk/viv-08-2013.pdf#page=81",
+    "kind": "期刊历史研究",
+    "note": "第 81 页引述任命及 8 月守备记述。9 月 17 日第 002087 号命令见 https://docs.historyrussia.org/ru/nodes/198617 。"
+  },
+  {
+    "id": "vladimirsky-5army41",
+    "title": "阿列克谢·弗拉基米尔斯基《在基辅方向》，1989，附录 1",
+    "url": "https://history.wikireading.ru/213822",
+    "note": "著者为当时第 5 集团军司令部作战处副处长。第 28 页人数据见鲁诺夫引述及伊萨耶夫核对。",
+    "kind": "基于档案的部队史"
+  },
+  {
+    "id": "isaev-invasion41",
+    "title": "阿列克谢·伊萨耶夫《入侵：1941 年 6 月 22 日》",
+    "url": "https://loveread.ec/read_book.php?id=70851&p=49",
+    "note": "第 49 网页，书中第三与第四十八摩托化军人员实力原表，附注 222、223 及其相邻注释。",
+    "kind": "档案研究"
+  },
+  {
+    "id": "soviet-stat-compendium41",
+    "title": "俄罗斯国防部军事史研究所《苏联武装力量战斗序列及数量》，统计汇编第 1 册，1994",
+    "url": "https://istmat.org/files/uploads/44934/stat._sbornik_no1.pdf#page=16",
+    "note": "纸本表 4，第 16–18 页。封面基准日为 6 月 22 日，引言说明多数统计底表取自 6 月 1 日，逐项日期不详。",
+    "kind": "军史档案统计汇编"
+  },
+  {
+    "id": "rkka-list-6",
+    "title": "苏军总参谋部《第6号名录》",
+    "url": "https://djvu.online/file/fJ2YTLLV4naEB",
+    "kind": "官方名录",
+    "note": "1956 年编订，第二节列坦克师现役期。档案转录的第37坦克师条目可与国防部阿尼库什金档案和师长报告交叉核对。"
+  },
+  {
+    "id": "cmd-s12",
+    "title": "俄罗斯国防部「人民记忆」：第 12 集团军第一次组建",
+    "url": "https://pamyat-naroda.ru/warunit/id4410/",
+    "kind": "档案整理",
+    "note": "部队档案列该将领自开战日任职，部队记录至 8 月 10 日。俄罗斯历史学会出版《伟大卫国战争（1941–1945）》卷 7 注释记其 8 月 7 日被俘：https://historyrussia.org/images/img-knigi/pobeda/t7.pdf#page=184 。"
+  },
+  {
+    "id": "cmd-s26",
+    "title": "俄罗斯国防部「人民记忆」：科罗斯坚及基辅筑垒地域防御战",
+    "url": "https://pamyat-naroda.ru/ops/oborona-na-korostenskom-i-kievskom-ukreplennykh-rayonakh/",
+    "kind": "作战档案整理",
+    "note": "1941 年 7 月 11 日至 9 月 9 日，第 26 集团军司令科斯坚科。前一阶段同一任职见本库西乌克兰防御战条目。"
+  },
+  {
+    "id": "agc-tank-estimates",
+    "title": "Wojciech Aleksandrowicz：中央集团军群装甲集群的坦克实力研究",
+    "url": "https://www.operationbarbarossa.net/wp-content/uploads/2022/10/The-state-of-tanks-in-AGCs-Pz-Grps-in-Aug-1941-final-1.pdf",
+    "kind": "档案对照与估算",
+    "note": "作者按德军档案和不同战史的装备数字作对照。各师报表日期和状态口径可能不同。"
+  },
+  {
+    "id": "kyiv-early-sep-estimates",
+    "title": "The Second War：1941 年基辅合围",
+    "url": "https://thesecondwar.pl/en/encirclement-at-kiev",
+    "kind": "历史研究摘编",
+    "note": "文章援引俄方资料给出 9 月初西南方面军的粗略兵力区间。"
+  },
+  {
+    "id": "askey-rifle-toe41",
+    "title": "Nigel Askey《巴巴罗萨行动》苏军卷，步兵师编制",
+    "url": "https://storage.googleapis.com/wzukusers/user-21564476/documents/bafb951e14f843d9b2053ed132aeeccf/NIGEL%20ASKEY%20VOL%20IIIA.pdf#page=142",
+    "kind": "编制研究",
+    "note": "第263–272页收录苏军1941年4月、7月和12月步兵师通用编制。"
+  },
+  {
+    "id": "askey-rifle-opening",
+    "title": "Nigel Askey：苏军步兵师实际实力与编制",
+    "url": "https://operationbarbarossa.net/wp-content/uploads/2014/06/Act-Str-RDs-and-Mech-Cps.pdf#page=2",
+    "kind": "历史研究",
+    "note": "第2页转引各军区1941年6月1日步兵师平均兵力，注2给出开战前估计变化。"
+  },
+  {
+    "id": "fugate-formations41",
+    "title": "Bryan I. Fugate《巴巴罗萨行动》德国陆军编制附录",
+    "url": "https://militera.lib.ru/h/fugate/10.html",
+    "kind": "编制研究",
+    "note": "附录B第一部分，1941年6月德军典型步兵师与装甲师人员编制。"
+  },
+  {
+    "id": "cmh-german-infantry-profile",
+    "title": "美国陆军军事史中心《Cross-Channel Attack》德军步兵师比较",
+    "url": "https://webdoc.sub.gwdg.de/ebook/p/2005/CMH_2/www.army.mil/cmh-pg/books/wwii/7-4/7-4_7.htm",
+    "kind": "官方战史",
+    "note": "第七章，1939–1943年德国标准步兵师师属炮兵。"
+  },
+  {
+    "id": "sov-armour-1983",
+    "title": "美国陆军《Armor》1983 年 11–12 月号：苏军装甲编制",
+    "url": "https://www.benning.army.mil/armor/eARMOR/content/issues/1983/NOV_DEC/ArmorNovemberDecember1983Web.pdf#page=22",
+    "kind": "美国陆军刊物",
+    "note": "注 3 给出 1941 年苏军坦克师和摩托化师的纸面编制。"
+  },
+  {
+    "id": "south-front-27jul",
+    "title": "南方面军军事委员会 1941 年 7 月 27 日第 0018/оп 号报告",
+    "url": "https://docs.historyrussia.org/ru/nodes/250673",
+    "kind": "当时档案报告",
+    "note": "苏联国防部档案，Ф. 229, оп. 2146сс, д. 3, лл. 67–71。"
+  },
+  {
+    "id": "stavka-25aug",
+    "title": "苏军最高统帅部第 001259 号重建指令",
+    "url": "https://www.newspapers.historyrussia.org/ru/nodes/198525",
+    "kind": "档案文献",
+    "note": "1941 年 8 月 25 日。总参谋部档案，оп. 1554сс, д. 16, л. 126。《卫国战争作战文件汇编》第 40 卷收录全文。"
+  },
+  {
+    "id": "south-front-29aug",
+    "title": "南方面军第 6、第 12 集团军接合部报告",
+    "url": "https://docs.historyrussia.org/ru/nodes/251059",
+    "kind": "档案文献",
+    "note": "1941 年 8 月 29 日。南方面军司令部关于第聂伯河防御的文件。"
+  },
+  {
+    "id": "uman-supply-5aug",
+    "title": "第 12 集团军司令部 1941 年 8 月 5 日补给电报",
+    "url": "https://docs.historyrussia.org/ru/nodes/250819",
+    "kind": "当时档案报告",
+    "note": "Ф. 228, оп. 2535сс, д. 10, л. 258。原报描述两军弹药和燃料耗尽。"
+  },
+  {
+    "id": "odessa-order-647",
+    "title": "苏联海军 1941 年 10 月 5 日敖德萨撤离指令",
+    "url": "https://docs.historyrussia.org/ru/nodes/195704",
+    "kind": "档案文献",
+    "note": "第 647/ш 号。文件日期为下令日。"
+  },
+  {
+    "id": "ro-odessa-once",
+    "title": "罗马尼亚国防部战争纪念机构：敖德萨战役",
+    "url": "https://once.mapn.ro/pages/portrete-de-eroi",
+    "kind": "官方历史回顾",
+    "note": "提供罗方战役范围和伤亡分类。阵亡数为约数。"
+  },
+  {
+    "id": "ro-odessa-army4",
+    "title": "罗马尼亚国防部战争纪念机构：第 4 集团军与敖德萨",
+    "url": "https://once.mapn.ro/press-releases/145",
+    "kind": "官方历史回顾",
+    "note": "确认罗马尼亚第 4 集团军及战役跨度。"
+  },
+  {
+    "id": "rostov-dvinsky",
+    "title": "德军占领及苏军收复罗斯托夫的报告",
+    "url": "https://docs.historyrussia.org/ru/nodes/300351",
+    "kind": "当时档案报告",
+    "note": "1941 年 12 月 5 日报告。РГАСПИ, Ф. 558, оп. 11, д. 59, лл. 94–96。"
+  },
+  {
+    "id": "cmh-moscow-november",
+    "title": "美国西点军校：《东欧战争》图 6",
+    "url": "https://www.ibiblio.org/hyperwar/NHC/NewPDFs/USArmy/United%20States%20Military%20Academy/USMA%20The%20War%20in%20Eastern%20Europe%20%28June%201941%20to%20May%201945%29%201949.pdf#page=154",
+    "kind": "官方历史地图",
+    "note": "1949 年出版。主图分别以点线、实线表示部分 11 月 16 日、12 月 5 日战线；莫斯科插图为 12 月 5 日。"
+  },
+  {
+    "id": "stavka-odessa-30sep",
+    "title": "苏军最高统帅部 9 月 30 日第 002454 号指令",
+    "url": "https://docs.historyrussia.org/ru/nodes/198656",
+    "kind": "档案文献",
+    "note": "敖德萨防区撤离，收件单位包括黑海舰队和第 51 独立集团军。"
+  },
+  {
+    "id": "stavka-odessa-command",
+    "title": "第 002454 号指令的人名与职务档案",
+    "url": "https://docs.historyrussia.org/ru/nodes/151877",
+    "kind": "档案文献",
+    "note": "列出黑海舰队、敖德萨防区、第 51 独立集团军当日指挥官。"
+  },
+  {
+    "id": "tikhvin-stavka",
+    "title": "最高统帅部 11 月 9 日提赫文方向指令",
+    "url": "https://docs.historyrussia.org/ru/nodes/298283",
+    "kind": "档案文献",
+    "note": "第 004725 号，收件人为该时段的第 4 集团军。"
+  },
+  {
+    "id": "sevastopol-30dec",
+    "title": "塞瓦斯托波尔筑垒区司令部 12 月 30 日战报",
+    "url": "https://docs.historyrussia.org/ru/nodes/239720",
+    "kind": "当时档案报告",
+    "note": "战报条目；日期为战报日期。"
+  },
+  {
+    "id": "kerch-51-order",
+    "title": "第 51 集团军 12 月 18 日刻赤方向命令",
+    "url": "https://docs.historyrussia.org/ru/nodes/205570",
+    "kind": "档案文献",
+    "note": "ЦАМО РФ. Ф. 406, оп. 9837, д. 2, лл. 241–243。"
+  },
+  {
+    "id": "ak-857-study",
+    "title": "Akhmetova、Akhmetov：第 316 步兵师第 857 炮兵团在莫斯科战役中",
+    "url": "https://journals.rudn.ru/russian-history/article/view/45114/en_US",
+    "kind": "档案研究",
+    "note": "RUDN Journal of Russian History，第 24 卷第 2 期，148–160 页。各表的统计口径随原文保留。"
+  },
+  {
+    "id": "ak-857-chronology",
+    "title": "第 857 炮兵团 1941 年纪事图",
+    "url": "https://journals.rudn.ru/russian-history/article/download/45114/25077#page=10",
+    "kind": "档案研究",
+    "note": "同文图 2，由作者依据俄国防部中央档案馆的团级原始文件整理。"
+  },
+  {
+    "id": "nko-339",
+    "title": "苏联国防人民委员部第 339 号改编命令",
+    "url": "https://docs.historyrussia.org/ru/nodes/273712",
+    "kind": "当时档案命令",
+    "note": "1941 年 11 月 18 日，第 316 步兵师改编为第 8 近卫步兵师。"
+  },
+  {
+    "id": "nko-950",
+    "title": "苏联国防人民委员部第 950 号命名命令",
+    "url": "https://docs.historyrussia.org/ru/nodes/273715",
+    "kind": "当时档案命令",
+    "note": "1941 年 11 月 23 日，授予第 8 近卫步兵师潘菲洛夫荣誉称号。"
+  },
+  {
+    "id": "west-30-2dec",
+    "title": "西方面军 12 月 2 日给第 30 集团军的指令",
+    "url": "https://docs.historyrussia.org/ru/nodes/333154",
+    "kind": "当时档案命令",
+    "note": "ЦАМО Ф. 208. Оп. 2513. Д. 213. Л. 454，原件。"
+  },
+  {
+    "id": "stavka-5794",
+    "title": "最高统帅部转隶第 30 集团军的第 005794 号指令",
+    "url": "https://docs.historyrussia.org/ru/nodes/253704",
+    "kind": "当时档案命令",
+    "note": "1941 年 12 月 16 日，从西方面军转隶加里宁方面军。"
+  },
+  {
+    "id": "army16-ammo-27dec",
+    "title": "第 16 集团军军事委员会委员 12 月 27 日关于弹药不足的报告",
+    "url": "https://docs.historyrussia.org/ru/nodes/274086",
+    "kind": "当时档案报告",
+    "note": "西方面军收件。ЦАМО Ф. 208. Оп. 2513. Д. 33. Л. 697。"
+  },
+  {
+    "id": "central-september-map",
+    "title": "西点军校《东欧战争》1949 年版，图 3b，PDF 第 151 页",
+    "url": "https://www.ibiblio.org/hyperwar/NHC/NewPDFs/USArmy/United%20States%20Military%20Academy/USMA%20The%20War%20in%20Eastern%20Europe%20%28June%201941%20to%20May%201945%29%201949.pdf#page=151",
+    "kind": "官方历史地图",
+    "note": "采用图 3b 标注为 9 月 1 日的实线中段，未将 8 月 16 日线、进军箭头或图外区域接入。"
+  },
+  {
+    "id": "moscow-october-map",
+    "title": "西点军校《东欧战争》1949 年版，图 5a，PDF 第 153 页",
+    "url": "https://www.ibiblio.org/hyperwar/NHC/NewPDFs/USArmy/United%20States%20Military%20Academy/USMA%20The%20War%20in%20Eastern%20Europe%20%28June%201941%20to%20May%201945%29%201949.pdf#page=153",
+    "kind": "官方历史地图",
+    "note": "采用图 5a 左图标注为 10 月 15 日的连续实线，保留莫斯科西侧至奥廖尔方向局部；与 10 月 7 日的点线分开。"
+  },
+  {
+    "id": "army52-formations",
+    "title": "俄罗斯国防部：第 52 集团军的两次编成",
+    "url": "https://pamyat-naroda.ru/warunit/id4435/",
+    "kind": "官方档案目录",
+    "note": "第一编成到 1941 年 9 月 26 日结束，第二编成自 9 月 28 日列入现役部队。"
+  },
+  {
+    "id": "stavka-316-5oct",
+    "title": "最高统帅部 10 月 5 日关于第 316 和第 312 步兵师转隶的命令",
+    "url": "https://docs.historyrussia.org/ru/nodes/223294",
+    "kind": "当时档案命令",
+    "note": "发给第 52 集团军司令员，明确两师调离。"
+  },
+  {
+    "id": "stavka-5581",
+    "title": "最高统帅部第 005581 号关于组建沃尔霍夫方面军的指令",
+    "url": "https://docs.historyrussia.org/ru/nodes/298285",
+    "kind": "当时档案命令",
+    "note": "12 月 11 日签发，指令列出集团军编成与转隶时间。"
+  },
+  {
+    "id": "ba-air-1941",
+    "title": "德国联邦档案馆：巴巴罗萨行动的德国空军档案",
+    "url": "https://www.bundesarchiv.de/im-archiv-recherchieren/archivgut-recherchieren/nach-themen/unternehmen-barbarossa-der-deutsche-ueberfall-auf-die-sowjetunion-in-den-quellen-der-luftwaffe/",
+    "kind": "官方档案指南",
+    "note": "列出各航空队、直属航空军、指挥官及部分转调日期；条目链接到具体馆藏。"
+  },
+  {
+    "id": "plocher-deployment",
+    "title": "赫尔曼·普洛赫尔：《德国空军对苏作战，1941》",
+    "url": "https://www.dafhistory.af.mil/Portals/16/documents/Studies/151-200/AFD-090515-102.pdf#page=39",
+    "kind": "美国空军战史",
+    "note": "美国空军历史研究第 153 号，第 30–34 页记载开战部署和司令部所在区域。"
+  },
+  {
+    "id": "air-balance-table",
+    "title": "美国空军战史：1941 年 6 月东线航空实力",
+    "url": "https://media.defense.gov/2025/Jun/10/2003736254/-1/-1/0/AIR%20WARFARE%20%26%20AB%20DEFENSE.PDF#page=206",
+    "kind": "官方战史",
+    "note": "表 22 和表 23 的统计口径不同；德方为航空队汇编估算，苏方按军区列轰炸与战斗机。"
+  },
+  {
+    "id": "sea-baltic-tallinn",
+    "title": "波罗的海舰队塔林至喀琅施塔得撤离报告",
+    "url": "https://www.prlib.ru/item/1874692",
+    "kind": "档案报告",
+    "note": "1942 年 4 月 13 日编成，ЦА МО РФ. Ф. 2. Оп. 1. Д. 519. Л. 1–96。"
+  },
+  {
+    "id": "sea-baltic-tributs",
+    "title": "波罗的海舰队司令特里布茨的战前会议发言",
+    "url": "https://docs.historyrussia.org/ru/nodes/140782",
+    "kind": "当时档案记录",
+    "note": "原件载于俄罗斯国家海军档案馆。发言标题列有当时军衔及指挥职务。"
+  },
+  {
+    "id": "sea-kronstadt-fort",
+    "title": "喀琅施塔得海军要塞 1941 年下半年战斗报告",
+    "url": "https://docs.historyrussia.org/ru/nodes/318865",
+    "kind": "档案报告",
+    "note": "报告依据时段为 1941 年 6 月 22 日至 12 月 31 日，1942 年 3 月整理。"
+  },
+  {
+    "id": "sea-blacksea-main",
+    "title": "塞瓦斯托波尔主基地防御工事命令",
+    "url": "https://docs.historyrussia.org/ru/nodes/265518",
+    "kind": "当时档案命令",
+    "note": "1941 年 8 月 23 日档案，地名为黑海舰队主基地。"
+  },
+  {
+    "id": "sea-blacksea-journal",
+    "title": "黑海舰队 1941 年 6 月舰队历史日志",
+    "url": "https://docs.historyrussia.org/ru/nodes/216765",
+    "kind": "当时档案记录",
+    "note": "黑海舰队当时战斗纪事，与塞瓦斯托波尔主基地命令交叉校核。"
+  },
+  {
+    "id": "sea-constanta-1941",
+    "title": "黑海舰队轻型部队康斯坦察行动报告",
+    "url": "https://docs.historyrussia.org/ru/nodes/433211",
+    "kind": "档案报告",
+    "note": "ЦВМА. Ф. 2. Оп. 1. Д. 667. Л. 2–3。行动发生于 6 月 25–26 日，报告成于 1942 年。"
+  },
+  {
+    "id": "pinsk-kyiv-1941",
+    "title": "《红海军报》：平斯克区舰队在基辅附近的活动",
+    "url": "https://docs.historyrussia.org/ru/nodes/253262",
+    "kind": "当时报刊",
+    "note": "《红海军报》第 212 号，1941 年 9 月 9 日；地点为该报道所述活动区域。"
+  },
+  {
+    "id": "pinsk-order-361",
+    "title": "苏联海军人民委员第 00361 号解编命令",
+    "url": "https://www.prlib.ru/node/1874652",
+    "kind": "当时档案命令",
+    "note": "1941 年 10 月 6 日。命令将损失舰艇从海军名册除列并解编平斯克区舰队。"
+  },
+  {
+    "id": "air-snw-1941",
+    "title": "苏军西北方面军航空兵作战报告",
+    "url": "https://docs.historyrussia.org/ru/nodes/151966",
+    "kind": "档案报告",
+    "note": "ЦАМО. Ф. 221. Оп. 1374. Д. 8. Л. 1–15。记录 6 月 22 日至 12 月 22 日。"
+  },
+  {
+    "id": "air-ssw-22jun",
+    "title": "苏军西南方面军航空兵司令部第 1 号战报",
+    "url": "https://docs.historyrussia.org/ru/nodes/151971",
+    "kind": "当时档案报告",
+    "note": "ЦАМО. Ф. 229. Оп. 181. Д. 35. Л. 1–2。"
+  },
+  {
+    "id": "air-sw-24jun",
+    "title": "苏军西方面军 6 月 24 日给方面军航空兵司令的命令",
+    "url": "https://docs.historyrussia.org/ru/nodes/249635",
+    "kind": "当时档案命令",
+    "note": "西方面军 6 月 24 日作战命令，文件收件单位为方面军航空兵。"
+  },
+  {
+    "id": "sea-blacksea-12may",
+    "title": "黑海舰队主基地水域勤务手册及奥克佳布里斯基批示",
+    "url": "https://www.prlib.ru/item/1753901",
+    "kind": "当时档案文献",
+    "note": "1941 年 5 月 12 日印发。扉页由黑海舰队司令奥克佳布里斯基签批，与 9 月指令交叉核对。"
+  },
+  {
+    "id": "air-mediterranean-1941",
+    "title": "美国空军战史：1941 年第 2 航空军转往地中海",
+    "url": "https://media.defense.gov/2025/Jun/10/2003736254/-1/-1/0/AIR%20WARFARE%20%26%20AB%20DEFENSE.PDF#page=139",
+    "kind": "官方战史",
+    "note": "记载凯塞林 11 月 28 日抵达新任所，以及第 2 航空军从东线转出。"
+  },
+  {
+    "id": "ship-kirov-museum",
+    "title": "俄罗斯中央海军博物馆：基洛夫号轻巡洋舰舰历",
+    "url": "https://navalmuseum.ru/news/memorable?id=919",
+    "kind": "博物馆舰历",
+    "note": "记载里加锚地、塔林防御、旗舰撤离及舰员损失。"
+  },
+  {
+    "id": "ship-marat-memorial",
+    "title": "喀琅施塔得：马拉号战列舰受损和舰员纪念",
+    "url": "https://milportal.ru/v-kronshtadte-pochtili-pamyat-ekipazha-linkora-marat/",
+    "kind": "官方海军纪念资料",
+    "note": "记载 9 月 16 日进港维修、9 月 23 日受创、326 人死亡，10 月 31 日两座炮塔重新开火。"
+  },
+  {
+    "id": "ship-gorky-salvage",
+    "title": "中央海军博物馆会议论文：海军打捞与救援",
+    "url": "https://navalmuseum.ru/Files/pdf/1617958016viii_konferentsiya_po_programme_more_i_flot._kursom_k_pobede.pdf#page=85",
+    "kind": "档案研究",
+    "note": "论文记载触雷以及转往塔林和喀琅施塔得的过程。"
+  },
+  {
+    "id": "ship-gorky-repair",
+    "title": "波罗的海造船厂：马克西姆·高尔基号战时修复",
+    "url": "https://www.bz.ru/about/bzww/",
+    "kind": "船厂史料",
+    "note": "记载触雷失去舰艏、7 月 20–21 日夜将新舰艏拖到喀琅施塔得，随后在船坞接合。"
+  },
+  {
+    "id": "ship-gorky-repair-dates",
+    "title": "列宁格勒战时造船及修船研究",
+    "url": "https://voenmeh.ru/wp-content/uploads/2024/07/sbornik_blokada_l_v1.pdf#page=351",
+    "kind": "档案研究",
+    "note": "修理工期统计记到 8 月 10 日；该日期不等同于舰船恢复执行任务的确切日期。"
+  },
+  {
+    "id": "ship-moskva-loss",
+    "title": "《军事历史杂志》：康斯坦察行动中的莫斯科号损失",
+    "url": "https://history.milportal.ru/opyt-boevogo-primeneniya-korabelnoj-artillerii-v-nabegovyx-operaciyax-vmf-sssr-1941-1945-gg/",
+    "kind": "档案研究",
+    "note": "第 9 期，2023 年，注 10 及相关正文；记载沉没、沉船发现位置和致沉原因的不同解释。"
+  },
+  {
+    "id": "ship-chervona-report",
+    "title": "苏军战时文书汇编：红色乌克兰号沉没记录",
+    "url": "https://nurembergtrial.histrf.ru/books/pdf/docs/sb_vov-docs9_01.pdf#page=81",
+    "kind": "当时档案汇编",
+    "note": "收录塞瓦斯托波尔战斗报告，记录该舰受创后的沉没。"
+  },
+  {
+    "id": "ship-chervona-salvage",
+    "title": "《军事历史杂志》：红色乌克兰号打捞技术档案研究",
+    "url": "https://history.milportal.ru/wp-content/uploads/2025/06/%D0%92%D0%98%D0%967-2025.pdf#page=60",
+    "kind": "档案研究",
+    "note": "技术报告研究确定沉没地点为塞瓦斯托波尔南湾，日期为 1941 年 11 月 13 日。"
+  },
+  {
+    "id": "ship-ilmarinen-date",
+    "title": "芬兰政府：伊尔玛利宁号沉船调查",
+    "url": "https://valtioneuvosto.fi/en/-/1410903/the-ilmarinen-shipwreck-is-being-investigated-to-avoid-potential-oil-spills",
+    "kind": "政府调查",
+    "note": "确定 1941 年 9 月 13 日触雷，沉船在乌特岛以南约 40 千米。"
+  },
+  {
+    "id": "ship-ilmarinen-count",
+    "title": "芬兰政府与海军：伊尔玛利宁号沉船与舰员名单统计",
+    "url": "https://valtioneuvosto.fi/en/-/1410903/60-000-litres-of-oil-removed-from-wreck-of-coastal-defence-ship-ilmarinen",
+    "kind": "政府调查",
+    "note": "官方材料记载 271 名舰员随舰遇难。"
+  },
+  {
+    "id": "fleet-soviet-june-count",
+    "title": "中央海军博物馆论文集：苏联舰艇按舰队和舰种统计",
+    "url": "https://navalmuseum.ru/Files/pdf/17799673621115-2026_konferentsiya_15_blok.pdf#page=20",
+    "kind": "档案研究",
+    "note": "PDF 第 20 页，开战日在册舰种数量，依该表船型分类。"
+  },
+  {
+    "id": "kbf-air-snapshot",
+    "title": "波罗的海舰队航空兵实力简报，1941 年 8 月 14 日签发",
+    "url": "https://tallinskij-perehod.ru/upload_files/pdf/zubkov_proriv_kbf.pdf#page=199",
+    "kind": "当时档案简报",
+    "note": "第 219 号原件转录。比较 6 月 22 日实力与 8 月 13 日在册、完好和故障，区分调离、补入与损耗。"
+  },
+  {
+    "id": "kbf-air-group-order",
+    "title": "西北方向军事委员会关于组建独立航空群的第 0020 号命令",
+    "url": "https://tallinskij-perehod.ru/upload_files/pdf/zubkov_proriv_kbf.pdf#page=199",
+    "kind": "当时档案命令",
+    "note": "第 220 号文书，1941 年 8 月 14 日。原件载于俄罗斯海军档案馆。"
+  },
+  {
+    "id": "black-sea-air-22jun",
+    "title": "黑海地区苏联海军航空侦察，1941 年 6–8 月",
+    "url": "https://sn-histor.cfuv.ru/vozdushnaya-razvedka-sovetskogo-flota-v-chernomorskom-regione-v-iyune-avguste-1941-goda/",
+    "kind": "学术档案研究",
+    "note": "引用不同统计口径的海军航空兵报告。开战日 794 架为全机种，639 架为作战机种。"
+  },
+  {
+    "id": "black-sea-air-dec",
+    "title": "S. Tkachenko：《克里米亚海上登陆：1941–1942 年航空保障》",
+    "url": "https://loveread.ec/read_book.php?id=103436&p=36",
+    "kind": "档案研究",
+    "note": "高加索沿岸可投入飞机为战区子集，军种、地域和日期范围都有限定。"
+  },
+  {
+    "id": "su-air-39bap-history",
+    "title": "V. E. Polyakov：苏军第 39 轻轰炸航空团在开战初期",
+    "url": "https://history.milportal.ru/39-j-aviacionnyj-polk-zapadnogo-fronta-v-pervye-dni-velikoj-otechestvennoj-vojny/",
+    "kind": "档案研究",
+    "note": "基于作战报告与亲历者回忆；记录不同来源对 6 月 22 日战损的差异。"
+  },
+  {
+    "id": "luftwaffe-air-months",
+    "title": "Dan Zamansky：德军航空档案月度损耗整理",
+    "url": "https://www.ww2.dk/Dan%20Zamansky%20-%20The%20Study.pdf#page=47",
+    "kind": "原始记录汇编研究",
+    "note": "表 B-1 分列已知损伤率至少 60% 的记录，以及含损伤率未知的宽口径。两列重叠。"
+  },
+  {
+    "id": "cmh-winter-map7",
+    "title": "美国陆军军事史中心：《从莫斯科到斯大林格勒》图 7",
+    "url": "https://www.ibiblio.org/hyperwar/USA/USA-EF-Decision/maps/USA-EF-Decision-7.jpg",
+    "kind": "官方战史地图",
+    "note": "图例明确区分 12 月 16 日线、1 月 1 日线，以及德军拟设防线和双方作战箭头。"
+  },
+  {
+    "id": "glantz-winter-map",
+    "title": "美国陆军合成兵种中心：格兰茨莫斯科战役示意图",
+    "url": "https://www.glscott.org/uploads/2/1/3/3/21330938/the_great_patriotic_war_and_the_maturation_of_soviet_operational_art_1941-1945.pdf#page=27",
+    "kind": "官方研究地图",
+    "note": "DTIC AD-A194152，第 24 页手绘图。细虚线表示 12 月 25 日，粗虚线表示翌年 1 月 7–10 日。"
+  },
+  {
+    "id": "cmh-winter-ch5",
+    "title": "美国陆军军事史中心：《从莫斯科到斯大林格勒》第 5 章",
+    "url": "https://www.ibiblio.org/hyperwar/USA/USA-EF-Decision/USA-EF-Decision-5.html",
+    "kind": "官方战史",
+    "note": "第 88–107 页，莫斯科冬季反攻第二阶段部队活动。"
+  },
+  {
+    "id": "kalinin-16-telegram",
+    "title": "加里宁方面军 12 月 16 日关于收复加里宁的电报",
+    "url": "https://www.docs.historyrussia.org/ru/nodes/267299",
+    "kind": "当时档案电报",
+    "note": "Архив МО СССР. Ф. 213. Оп. 2002. Д. 1. Л. 43。1941 年 12 月 16 日 18 时。"
+  },
+  {
+    "id": "army39-dec26",
+    "title": "加里宁方面军 12 月 26 日第 035 号报告",
+    "url": "https://www.docs.historyrussia.org/ru/nodes/274111",
+    "kind": "当时档案报告",
+    "note": "关于第 39 集团军转入进攻的报告。报告日期用于事件与原文核对。"
+  },
+  {
+    "id": "kaluga-31-bulletin",
+    "title": "苏联新闻局关于收复卡卢加的 12 月 31 日公报",
+    "url": "https://docs.historyrussia.org/ru/nodes/336262",
+    "kind": "当时新闻公报",
+    "note": "《苏联新闻局公报》卷一，第 449 页。次日公报回顾 12 月 30 日的战斗。"
+  },
+  {
+    "id": "central-front-24jul",
+    "title": "西部方向总司令部 7 月 24 日拆分西方面军的指令",
+    "url": "https://docs.historyrussia.org/ru/nodes/250041",
+    "kind": "当时档案",
+    "note": "指令签发于 7 月 24 日 23 时，规定自当日 24 时拆分，第 13、第 21 集团军转隶，中央方面军司令部暂留戈梅利。"
+  },
+  {
+    "id": "bryansk-front-16aug",
+    "title": "布良斯克方面军组建命令第 1 号",
+    "url": "https://docs.historyrussia.org/ru/nodes/251466",
+    "kind": "当时档案",
+    "note": "确认 8 月 16 日方面军编成及第 13 集团军转隶，记载预设驻地。"
+  },
+  {
+    "id": "central-front-26aug",
+    "title": "布良斯克方面军接收中央方面军部队的第 04/оп 号命令",
+    "url": "https://docs.historyrussia.org/ru/nodes/251479",
+    "kind": "当时档案",
+    "note": "执行最高统帅部第 001255 号命令，部队自 8 月 26 日零时转隶。"
+  },
+  {
+    "id": "bryansk-front-1-official",
+    "title": "俄罗斯国防部：布良斯克方面军第一编成",
+    "url": "https://pamyat-naroda.ru/warunit/id11231/",
+    "kind": "官方战史",
+    "note": "官方条目记录 11 月 10 日撤编。"
+  },
+  {
+    "id": "bryansk-13-9nov",
+    "title": "最高统帅部第 004727 号命令：第 3、第 13 集团军转隶",
+    "url": "https://docs.historyrussia.org/ru/nodes/253673",
+    "kind": "当时档案",
+    "note": "规定集团军转入西南方面军，情景以 11 月 10 日布良斯克方面军撤编日切换。"
+  },
+  {
+    "id": "bryansk-22aug-08",
+    "title": "布良斯克方面军 8 月 22 日第 08 号战报",
+    "url": "https://docs.historyrussia.org/ru/nodes/251476",
+    "kind": "当时档案",
+    "note": "20 时报告，区分已占阵地与尚待执行的任务。"
+  },
+  {
+    "id": "army22-21jul-07",
+    "title": "第 22 集团军 7 月 21 日第 07 号命令",
+    "url": "https://docs.historyrussia.org/ru/nodes/250236",
+    "kind": "当时档案",
+    "note": "命令签发地为纳济莫沃。"
+  },
+  {
+    "id": "army22-26jul",
+    "title": "第 22 集团军 7 月 26 日大卢基防御命令",
+    "url": "https://docs.historyrussia.org/ru/nodes/250240",
+    "kind": "当时档案",
+    "note": "命令发给第 29、第 62 步兵军。"
+  },
+  {
+    "id": "army22-21-25aug",
+    "title": "第 22 集团军军事委员会关于 8 月 21—25 日战况的报告",
+    "url": "https://docs.historyrussia.org/ru/nodes/279737",
+    "kind": "当时档案",
+    "note": "记载大卢基—托罗佩茨方向作战、8 月 24 日夜突围及各部队的行动。"
+  },
+  {
+    "id": "west-journal-jul41",
+    "title": "苏军西方面军 1941 年 7 月作战日志",
+    "url": "https://www.pribfront.ru/5564.html",
+    "kind": "当时档案",
+    "note": "公开转录的原始日志。第 29 步兵军名单和作战地段以当日为据。"
+  },
+  {
+    "id": "army21-gorodnya",
+    "title": "最高统帅部第 001374 号指令：戈罗德尼亚方向",
+    "url": "https://docs.historyrussia.org/ru/nodes/198537",
+    "kind": "当时档案",
+    "note": "记载第 21 集团军在戈罗德尼亚方向的任务。"
+  },
+  {
+    "id": "army21-6sep-transfer",
+    "title": "最高统帅部第 001697 号指令：第 21 集团军转隶",
+    "url": "https://docs.historyrussia.org/ru/nodes/198572",
+    "kind": "当时档案",
+    "note": "第 21 集团军转入西南方面军。"
+  },
+  {
+    "id": "central-efremov-14aug",
+    "title": "中央方面军军事委员关于叶夫列莫夫的电报",
+    "url": "https://docs.historyrussia.org/ru/nodes/328087",
+    "kind": "当时档案",
+    "note": "该日期明确称叶夫列莫夫为方面军司令。"
+  },
+  {
+    "id": "army50-23oct",
+    "title": "第 50 集团军司令部 1941 年 10 月 23 日情况报告",
+    "url": "https://docs.historyrussia.org/ru/nodes/251696",
+    "note": "12:30 呈报。统计范围为战后集结中已掌握的单位和分队。部分数字为估计或未经证实。俄文排印版见《伟大卫国战争战斗文献汇编》第 43 辑。",
+    "kind": "当时档案"
+  },
+  {
+    "id": "army50-10nov",
+    "title": "最高统帅部关于第 50 集团军转隶的命令",
+    "url": "https://docs.historyrussia.org/ru/nodes/223596",
+    "note": "命令签发于 11 月 9 日，10 日起第 50 集团军转入西方面军。",
+    "kind": "当时档案"
+  },
+  {
+    "id": "army50-official",
+    "title": "俄罗斯国防部档案：第 50 集团军",
+    "url": "https://pamyat-naroda.ru/warunit/id4433/",
+    "note": "可核对主要隶属、所属部队和时间区间。",
+    "kind": "官方档案索引"
+  },
+  {
+    "id": "soviet-278-i-official",
+    "title": "俄罗斯国防部档案：第 278 步兵师第一编成",
+    "url": "https://pamyat-naroda.ru/warunit/id10664/",
+    "note": "该编成现役期止于 1941 年 12 月 27 日。记载 8 月 16 日至 10 月 28 日隶属第 50 集团军。",
+    "kind": "官方档案索引"
+  },
+  {
+    "id": "west-24jul-smolensk",
+    "title": "西部方向军事委员会 7 月 24 日斯摩棱斯克战况报告",
+    "url": "https://docs.historyrussia.org/ru/nodes/250042",
+    "note": "原件。记载斯摩棱斯克市内双方所处区段。",
+    "kind": "当时档案"
+  },
+  {
+    "id": "army20-27jul",
+    "title": "第 20 集团军军事委员会 7 月 27 日兵力与补给报告",
+    "url": "https://docs.historyrussia.org/ru/nodes/250210",
+    "note": "报告中的坦克数明确以 7 月 26 日为基准。火炮和补给列在 7 月 27 日报告。",
+    "kind": "当时档案"
+  },
+  {
+    "id": "army20-4aug",
+    "title": "第 20 集团军关于第 20、第 16 集团军战况的报告",
+    "url": "https://docs.historyrussia.org/ru/nodes/250213",
+    "note": "档案目录题名为 8 月 4 日，文末署 8 月 3 日。两个步兵团的人数及装备明确是 8 月 2 日状态。",
+    "kind": "当时档案"
+  },
+  {
+    "id": "army20-5aug",
+    "title": "第 20 集团军司令 8 月 5 日第 010 号渡河报告",
+    "url": "https://docs.historyrussia.org/ru/nodes/250214",
+    "note": "凌晨 1:30 签发，回顾 8 月 4 日全天和日终态势。",
+    "kind": "当时档案"
+  },
+  {
+    "id": "army20-first-official",
+    "title": "俄罗斯国防部档案：第 20 集团军第一编成",
+    "url": "https://pamyat-naroda.ru/warunit/id11294/",
+    "note": "该条目列出该集团军的不同编成和现役期。",
+    "kind": "官方档案索引"
+  },
+  {
+    "id": "west-front-official-16",
+    "title": "俄罗斯国防部档案：西方面军",
+    "url": "https://pamyat-naroda.ru/warunit/id4366/",
+    "note": "索引列出第 16 集团军于 7 月 14 日转入西方面军。",
+    "kind": "官方档案索引"
+  },
+  {
+    "id": "stolfi-7panzer-smolensk",
+    "title": "斯托尔菲：第 7 装甲师在斯摩棱斯克战役中",
+    "url": "https://files.core.ac.uk/download/pdf/36736382.pdf#page=89",
+    "kind": "档案研究",
+    "note": "美国海军陆战队大学《Perspectives on Warfighting》第 1 辑。正文引用第 7 装甲师日志；附图 7–9 标出 7 月 24、25、28 日态势。"
+  },
+  {
+    "id": "dnieper-order-52",
+    "title": "苏军第 20 集团军 8 月 7 日第 52 号防御命令",
+    "url": "https://docs.historyrussia.org/ru/nodes/250216",
+    "kind": "当时档案命令",
+    "note": "1:20 签发。开头报告已形成的战况，后续条目指定部队继续防守的地段及后续任务。"
+  },
+  {
+    "id": "153rd-aug8-bridgehead",
+    "title": "第 153 步兵师 8 月 8 日桥头堡战报",
+    "url": "https://docs.historyrussia.org/ru/nodes/279685",
+    "kind": "当时档案战报",
+    "note": "档案题名明确记载第 153 步兵师部队在第聂伯河西岸夺取桥头堡。"
+  },
+  {
+    "id": "153rd-aug10-order",
+    "title": "第 153 步兵师 8 月 10 日第 20 号命令",
+    "url": "https://docs.historyrussia.org/ru/nodes/279689",
+    "kind": "当时档案命令",
+    "note": "记录拉奇诺、戈洛维诺方向的行动任务。"
+  },
+  {
+    "id": "t313-r86-aug22",
+    "title": "第 2 装甲集群 1941 年 8 月 22 日坦克状态报告",
+    "url": "https://www.operationbarbarossa.net/wp-content/uploads/2022/10/The-state-of-tanks-in-AGCs-Pz-Grps-in-Aug-1941-final-1.pdf#page=13",
+    "kind": "当时档案影印件",
+    "note": "第 2 装甲集群战斗日志原页影印。区分出动时基数与报告中的可战状态。第 24 军同页另报车辆仅具有限可用性。"
+  },
+  {
+    "id": "funck-nara-315",
+    "title": "美国国家档案馆第 63 号微缩胶卷指南：第 7 装甲师",
+    "url": "https://www.maparchive.ru/division/part3/T315-Part%20III.pdf#page=28",
+    "kind": "官方档案指南",
+    "note": "第 7 装甲师记录条目覆盖汉斯·冯·丰克担任师长的 1941 年日期。"
+  },
+  {
+    "id": "army22-4aug-defense",
+    "title": "第22集团军 8 月 4 日第 13 号命令",
+    "url": "https://docs.historyrussia.org/ru/nodes/250244",
+    "kind": "当时档案",
+    "note": "给第 62 步兵军的命令，指定重新部署及萨温斯科耶湖、别列兹尼亚基、别柳希纳方向防区。"
+  },
+  {
+    "id": "army22-5aug-kamenka",
+    "title": "第22集团军 8 月 5 日第 14/оп 号命令",
+    "url": "https://docs.historyrussia.org/ru/nodes/250245",
+    "kind": "当时档案",
+    "note": "命令在纳济莫沃签发，指向卡缅卡方向的作战任务。"
+  },
+  {
+    "id": "army22-7aug-order",
+    "title": "第22集团军司令部 8 月 7 日第 25 号命令",
+    "url": "https://docs.historyrussia.org/ru/nodes/250246",
+    "kind": "当时档案",
+    "note": "纳济莫沃签发，收件单位为第 62 步兵军，内容为修筑障碍地带。"
+  },
+  {
+    "id": "army22-28aug-rearguard",
+    "title": "西方面军参谋长 8 月 28 日关于第22集团军的报告",
+    "url": "https://docs.historyrussia.org/ru/nodes/279501",
+    "kind": "当时档案",
+    "note": "记载 28 日日终苏军撤至托罗佩茨附近，其中第 126、第 186 步兵师防区见报告第二项。"
+  },
+  {
+    "id": "yel-d100-artillery",
+    "title": "第100步兵师 7 月 28 日炮兵清点",
+    "url": "https://docs.historyrussia.org/ru/nodes/279345",
+    "kind": "当时档案",
+    "note": "分列炮型、迫击炮和拖拉机。炮兵装备性能状况取原报告。"
+  },
+  {
+    "id": "yel-d100-4aug",
+    "title": "第100步兵师 8 月 4 日战况报告",
+    "url": "https://docs.historyrussia.org/ru/nodes/279348",
+    "kind": "当时档案",
+    "note": "鲁西亚诺夫报告接管叶利尼亚北部作战集群及师属部队位置。"
+  },
+  {
+    "id": "yel-plan-12aug",
+    "title": "西方面军司令部 8 月 12 日提交的作战计划报告",
+    "url": "https://docs.historyrussia.org/ru/nodes/279400",
+    "kind": "当时档案",
+    "note": "记载拟议的杜霍夫希纳—斯摩棱斯克和叶利尼亚—罗斯拉夫尔方向作战。"
+  },
+  {
+    "id": "yel-stavka-18aug",
+    "title": "最高统帅部 8 月 18 日第 001043 号指令",
+    "url": "https://docs.historyrussia.org/ru/nodes/198502",
+    "kind": "当时档案",
+    "note": "关于调整叶利尼亚作战计划。"
+  },
+  {
+    "id": "yel-reserve-21aug",
+    "title": "预备方面军 8 月 21 日叶利尼亚战况报告",
+    "url": "https://docs.historyrussia.org/ru/nodes/198909",
+    "kind": "当时档案",
+    "note": "截至 8 月 20 日，第 24 集团军未能完成对叶利尼亚方向德军的包围。"
+  },
+  {
+    "id": "yel-d100-30aug",
+    "title": "第100步兵师 8 月 30 日 13 时第 1 号战报",
+    "url": "https://docs.historyrussia.org/ru/nodes/279352",
+    "kind": "当时档案",
+    "note": "报告各团当日已经抵达的位置及随后布置的任务。"
+  },
+  {
+    "id": "nko-308-guards",
+    "title": "苏联国防人民委员部第 308 号命令",
+    "url": "https://docs.historyrussia.org/ru/nodes/278285",
+    "kind": "当时档案",
+    "note": "第 100、127、153、161 步兵师依次改称第 1 至第 4 近卫步兵师。"
+  },
+  {
+    "id": "yel-isaev-strength",
+    "title": "伊萨耶夫《朱可夫：国王的最后论据》",
+    "url": "https://djvu.online/file/3AYFggvjsAdD9",
+    "kind": "历史研究",
+    "note": "2006 年版，第 237–239 页。表 1 对照第 24 集团军两期兵力，脚注列出档案号。"
+  },
+  {
+    "id": "yel-rosguard-operation",
+    "title": "俄罗斯国民近卫军网站：1941 年叶利尼亚进攻作战",
+    "url": "https://82.rosguard.gov.ru/page/index/elninskaya-nastupatelnaya-operaciya-1941-goda",
+    "kind": "历史研究",
+    "note": "转载战役研究，用于核对部队参战、战区及近卫改称。"
+  },
+  {
+    "id": "yel-lopukhovsky-deployment",
+    "title": "洛普霍夫斯基《1941 年维亚济马灾难》：叶利尼亚部署",
+    "url": "https://www.litres.ru/book/lev-lopuhovskiy/vyazemskaya-katastrofa-41-go-goda-3140495/chitat-onlayn/",
+    "kind": "历史研究",
+    "note": "第一章叶利尼亚作战部分及图 2，列出 8 月 30 日德军防区与预备队。第 4 集团军预备队见注 14。"
+  },
+  {
+    "id": "yel-rakutin-028",
+    "title": "第24集团军第028/оп号作战命令，1941年9月6日",
+    "url": "https://ru.wikisource.org/wiki/Сборник_боевых_документов/31/016",
+    "kind": "当时档案",
+    "note": "《伟大卫国战争战斗文件汇编》第31辑转录。命令第1条报告德军向西撤退，第3、12条分别下达集团军和第100步兵师后续任务。"
+  },
+  {
+    "id": "yel-zhukov-sep7",
+    "title": "朱可夫关于叶利尼亚战果的命令，1941年9月7日",
+    "url": "https://docs.historyrussia.org/ru/nodes/300295",
+    "kind": "当时档案",
+    "note": "俄罗斯国防部中央档案馆藏签名打字原件，电子历史文献图书馆提供目录。"
+  },
+  {
+    "id": "yel-reserve-command",
+    "title": "《人民记忆》预备方面军档案索引",
+    "url": "https://pamyat-naroda.ru/warunit/id4373/",
+    "kind": "历史研究或档案索引",
+    "note": "使用 1941 年第一编成的指挥官栏目。"
+  },
+  {
+    "id": "yel-rodionov-d120",
+    "title": "罗季奥诺夫《第6近卫步兵师战斗历程（1941–1943）》",
+    "url": "https://www.journalgmu.ru/index.php/journalgmu/article/view/24",
+    "kind": "历史研究或档案索引",
+    "note": "2024 年，第 2 期，第 139–149 页。"
+  },
+  {
+    "id": "yel-rodionov-formation",
+    "title": "罗季奥诺夫：第120步兵师的组建",
+    "url": "https://www.journalgmu.ru/index.php/journalgmu/article/download/140/112/224#page=11",
+    "kind": "历史研究或档案索引",
+    "note": "论文组建部分列出三个步兵团番号。"
+  },
+  {
+    "id": "yel-mironov-library",
+    "title": "比斯克区图书馆：第107步兵师战斗历程",
+    "url": "https://bibl-srostki.ru/knizhnaya-podborka-o-boevom-puti-107-oj-strelkovoj-divizii/",
+    "kind": "历史研究或档案索引",
+    "note": "列该师第一编成师长。"
+  },
+  {
+    "id": "yel-petrov-record",
+    "title": "《人民记忆》第6近卫步兵师档案索引",
+    "url": "https://pamyat-naroda.ru/warunit/id3015/",
+    "kind": "历史研究或档案索引",
+    "note": "列彼得罗夫任职，改称前的职务及军衔另见罗季奥诺夫论文。"
+  },
+  {
+    "id": "yel-nekrasov-record",
+    "title": "《人民记忆》涅克拉索夫传记",
+    "url": "https://pamyat-naroda.ru/heroes/pamyat-commander4413/",
+    "kind": "历史研究或档案索引",
+    "note": "记载涅克拉索夫上校率第586步兵团参加叶利尼亚攻势。"
+  },
+  {
+    "id": "yel-lopukhovsky-xlvi-report",
+    "title": "洛普霍夫斯基转录的德国第46摩托化军损失报告",
+    "url": "https://s.militera.org/books/pdf/h/lopuhovsky_ln01.pdf#page=87",
+    "kind": "历史研究",
+    "note": "著作转录德国第46摩托化军 1941 年 7 月 20 日至 8 月 9 日自报伤亡。"
+  },
+  {
+    "id": "yel-glantz-sep5-retreat",
+    "title": "格兰茨《巴巴罗萨计划的失败》第二卷：9月4–5日德军撤退",
+    "url": "https://document.wikireading.ru/28880",
+    "kind": "历史研究",
+    "note": "本节按 9 月 5 日过程记录德国第20军各师撤退顺序及北翼掩护。"
+  },
+  {
+    "id": "yel-lopukhovsky-jul28",
+    "title": "洛普霍夫斯基：7月末叶利尼亚防区",
+    "url": "https://www.militera.org/books/pdf/h/lopuhovsky_ln01.pdf#page=57",
+    "note": "记载两师进入突出部南翼及后续换防。",
+    "kind": "历史研究"
+  },
+  {
+    "id": "yel-wray-divisions",
+    "title": "美国陆军战斗研究所：德军叶利尼亚师级伤亡",
+    "url": "https://www.armyupress.army.mil/Portals/7/combat-studies-institute/csi-books/wray.pdf#page=56",
+    "note": "Wray 研究的师级数字缺明确起讫日。第78师与格兰茨转录数有差异。",
+    "kind": "历史研究"
+  },
+  {
+    "id": "yel-glantz-aug-loss",
+    "title": "格兰茨：8月德军伤亡与叶利尼亚攻防",
+    "url": "https://document.wikireading.ru/27169",
+    "note": "该章两处对 2254 人的层级及人员范围表述不同。",
+    "kind": "历史研究"
+  },
+  {
+    "id": "yel-soviet-op-losses",
+    "title": "洛普霍夫斯基引录的苏军叶利尼亚战役损失",
+    "url": "https://s.militera.org/books/pdf/h/lopuhovsky_ln01.pdf#page=87",
+    "note": "页内注 19 引官方统计。范围为 8 月 30 日至 9 月 8 日。",
+    "kind": "历史研究"
+  },
+  {
+    "id": "yel-nara137-finding-aid",
+    "title": "NARA T315 第137步兵师档案目录",
+    "url": "https://www.maparchive.ru/division/part7/T315-Part%20VII.pdf#page=135",
+    "note": "卷 1416 帧 181 为 9 月 6 日至 10 月 12 日作战日报、命令和编制表档案入口。目录不含实有兵力数字。",
+    "kind": "档案目录"
+  },
+  {
+    "id": "yel-front-order-aug3",
+    "title": "预备方面军 8 月 3 日叶利尼亚作战命令",
+    "url": "https://docs.historyrussia.org/ru/nodes/250119",
+    "note": "第24集团军受令在叶利尼亚地区组织围攻。",
+    "kind": "当时档案"
+  },
+  {
+    "id": "yel-stavka-00334",
+    "title": "苏军统帅部第00334号命令",
+    "url": "https://docs.historyrussia.org/ru/nodes/250014",
+    "note": "7 月 14 日组建预备集团军方面军总部，第24集团军在所列序列。分配防区属于命令记录。",
+    "kind": "当时档案"
+  },
+  {
+    "id": "yel-stavka-00583",
+    "title": "苏军统帅部第00583号命令",
+    "url": "https://docs.historyrussia.org/ru/nodes/198469",
+    "note": "7 月 30 日组建预备方面军。",
+    "kind": "当时档案"
+  },
+  {
+    "id": "yel-reserve-order-jul21",
+    "title": "预备集团军方面军第03号作战命令",
+    "url": "https://docs.historyrussia.org/ru/nodes/250106",
+    "note": "7 月 21 日在莫扎伊斯克签发，向第24集团军布置叶利尼亚方向作战任务。",
+    "kind": "当时档案"
+  },
+  {
+    "id": "yel-32-army-index",
+    "title": "《人民记忆》第32集团军第一编成索引",
+    "url": "https://pamyat-naroda.ru/warunit/id4424/",
+    "note": "第一编成自 7 月 30 日列入预备方面军。",
+    "kind": "档案目录"
+  },
+  {
+    "id": "yel-31-army-index",
+    "title": "《人民记忆》第31集团军索引",
+    "url": "https://pamyat-naroda.ru/warunit/id4422/?device=desktop",
+    "note": "记录自 7 月 30 日在预备方面军部署于奥斯塔什科夫方向，并于 10 月 7 日在西方面军序列作战。",
+    "kind": "档案目录"
+  },
+  {
+    "id": "yel-33-army-index",
+    "title": "《人民记忆》第33集团军索引",
+    "url": "https://pamyat-naroda.ru/warunit/id4425/",
+    "note": "用于复核第33集团军冬季连续编制。",
+    "kind": "档案目录"
+  },
+  {
+    "id": "reserve-oct-merger",
+    "title": "统帅部第002844号合并指令",
+    "url": "https://docs.historyrussia.org/ru/nodes/253624",
+    "note": "10 月 10 日发布。解散预备方面军司令部，朱可夫于 11 日 18 时接任西方面军。",
+    "kind": "当时档案"
+  },
+  {
+    "id": "reserve-oct4-report",
+    "title": "预备方面军第48/оп号战报",
+    "url": "https://docs.historyrussia.org/ru/nodes/273952",
+    "note": "10 月 4 日第43、第33集团军在斯帕斯-杰缅斯克和基洛夫方向作战。",
+    "kind": "当时档案"
+  },
+  {
+    "id": "army24-oct12-breakout",
+    "title": "西方面军关于第19、第24集团军部队突围的报告",
+    "url": "https://docs.historyrussia.org/ru/nodes/189158",
+    "note": "10 月 12 日报告维亚济马方向两军部队突围。",
+    "kind": "当时档案"
+  },
+  {
+    "id": "army24-rakutin-service",
+    "title": "《人民记忆》拉库京个人档案",
+    "url": "https://pamyat-naroda.ru/heroes/pamyat-commander1012/",
+    "note": "退出作战序列日期登记为 1941 年 10 月 7 日。",
+    "kind": "档案索引"
+  },
+  {
+    "id": "army24-1941-record",
+    "title": "《人民记忆》第24集团军第一编成索引",
+    "url": "https://pamyat-naroda.ru/warunit/id4417/",
+    "note": "第一编成列入作战部队至 1941 年 10 月 10 日。后续编成另列。",
+    "kind": "档案索引"
+  },
+  {
+    "id": "vyazma-muriev-oct01",
+    "title": "穆里耶夫：1941 年 10 月 1 日各步兵师兵力与装备表",
+    "url": "https://militera.org/books/pdf/h/muriev_dz01.pdf#page=39",
+    "note": "正文第39页。依据苏联国防部档案馆第202、208及219全宗汇编。保留原表分类，空栏不录作零。",
+    "kind": "历史研究"
+  },
+  {
+    "id": "medyn-b17-combat-report",
+    "title": "第17坦克旅 1941 年 10 月 6–26 日战斗报告",
+    "url": "https://ru.wikisource.org/w/index.php?oldid=5623229",
+    "note": "第17坦克旅签署的战斗报告转录，列出每日作战、人员与装备损失。",
+    "kind": "当时档案"
+  },
+  {
+    "id": "medyn-army43-report42",
+    "title": "第43集团军关于梅登方向行动的第42号战报",
+    "url": "https://docs.historyrussia.org/ru/nodes/282953",
+    "note": "10 月 13 日手写原件，涉及第53步兵师与第17坦克旅。",
+    "kind": "当时档案"
+  },
+  {
+    "id": "medyn-b17-initial-equipment",
+    "title": "切尔诺夫与格林：第17坦克旅抵达华沙公路时的装备",
+    "url": "https://loveread.ec/read_book.php?id=93931&p=41",
+    "note": "作者列出该旅抵达时的坦克编成，实际战备情况并未随车型总数列出。",
+    "kind": "历史研究"
+  },
+  {
+    "id": "medyn-b17-subordination",
+    "title": "格卢哈列夫：第17坦克旅隶属与指挥",
+    "url": "https://www.borovskold.ru/files/Vestnik_Garmonija_4.pdf#page=20",
+    "note": "文章依据旅部命令与报告，列出 10 月 6 日、12 日隶属和旅长。",
+    "kind": "历史研究"
+  },
+  {
+    "id": "borovsk-west-order15",
+    "title": "西方面军向第43集团军下达坦克旅调动命令",
+    "url": "https://docs.historyrussia.org/ru/nodes/283001",
+    "note": "10 月 15 日 10:40 发电，令该军将第9与第17坦克旅调往博罗夫斯克。",
+    "kind": "当时档案"
+  },
+  {
+    "id": "borovsk-110-order16",
+    "title": "第110步兵师第31号作战命令",
+    "url": "https://docs.historyrussia.org/ru/nodes/283024",
+    "note": "10 月 16 日 09:00 签发，博罗夫斯克方向作战任务。",
+    "kind": "当时档案"
+  },
+  {
+    "id": "borovsk-transfer-18",
+    "title": "博罗夫斯克战史资料：第33与第43集团军防区调整",
+    "url": "https://www.borovskold.ru/files/Repinka_T_1_el_izd.pdf#page=159",
+    "note": "10 月 18 日调整防区及第110、第113步兵师隶属。",
+    "kind": "历史研究"
+  },
+  {
+    "id": "borovsk-g57-order14",
+    "title": "德军第57摩托化军第1847号指令",
+    "url": "https://docs.historyrussia.org/ru/nodes/282988",
+    "note": "10 月14 日 14:10 向第3摩托化步兵师发出。俄译录。",
+    "kind": "当时档案"
+  },
+  {
+    "id": "borovsk-g57-order20",
+    "title": "德军第57摩托化军第54号命令",
+    "url": "https://docs.historyrussia.org/ru/nodes/283131",
+    "note": "10 月20 日命令记载第263步兵师投入作战和纳拉河渡口目标。俄译录。",
+    "kind": "当时档案"
+  },
+  {
+    "id": "borovsk-g21-report13",
+    "title": "德军第21装甲团作战报告：10月13日摘录",
+    "url": "https://docs.historyrussia.org/ru/nodes/282964",
+    "note": "第20装甲师第21团在10月8–18日配属第3摩托化步兵师作战的报告。",
+    "kind": "当时档案"
+  },
+  {
+    "id": "borovsk-g21-report15",
+    "title": "德军第21装甲团作战报告：10月15日摘录",
+    "url": "https://docs.historyrussia.org/ru/nodes/283014",
+    "note": "报告的10月15日部分。俄译录。",
+    "kind": "当时档案"
+  },
+  {
+    "id": "borovsk-s113-formation",
+    "title": "《人民记忆》第113步兵师第二编成",
+    "url": "https://pamyat-naroda.ru/warunit/id10501/",
+    "note": "由莫斯科第5民兵师改编，区别于开战时同番号的第一编成。",
+    "kind": "档案目录"
+  },
+  {
+    "id": "tarutino-army43-oct22",
+    "title": "第43集团军第36/оп号作战命令",
+    "url": "https://docs.historyrussia.org/ru/nodes/273877",
+    "note": "文献为作战命令。坐标为任务所及塔鲁季诺。",
+    "kind": "当时档案"
+  },
+  {
+    "id": "tarutino-army43-oct25",
+    "title": "第43集团军关于戈尔基等地的战报",
+    "url": "https://docs.historyrussia.org/ru/nodes/273881",
+    "note": "上午10时40分上报西方面军，坐标为塔鲁季诺周边战区锚点。",
+    "kind": "当时档案"
+  },
+  {
+    "id": "tarutino-army43-oct27",
+    "title": "第43集团军关于第17及第53步兵师撤退的战报",
+    "url": "https://docs.historyrussia.org/ru/nodes/273884",
+    "note": "9时20分战报记载第17和第53步兵师撤退并放弃塔鲁季诺。撤出后的具体阵位待核。",
+    "kind": "当时档案"
+  },
+  {
+    "id": "borovsk-s312-report2-doc",
+    "title": "第312步兵师向第43集团军递交第2号战报",
+    "url": "https://docs.historyrussia.org/ru/nodes/282971",
+    "note": "14时10分签发。地图点为博罗夫斯克档案集所涉区域。",
+    "kind": "当时档案"
+  },
+  {
+    "id": "borovsk-g3-radio21-doc",
+    "title": "德军第3摩托化步兵师递交10月21日无线电战报",
+    "url": "https://docs.historyrussia.org/ru/nodes/283153",
+    "note": "10时30分发往第57摩托化军。坐标为区域示意。",
+    "kind": "当时档案"
+  },
+  {
+    "id": "borovsk-g3-radio22-doc",
+    "title": "德军第3摩托化步兵师递交10月22日无线电战报",
+    "url": "https://docs.historyrussia.org/ru/nodes/283166",
+    "note": "09时30分发往第57摩托化军。坐标为区域示意。",
+    "kind": "当时档案"
+  }
+]

@@ -51,3 +51,23 @@ cache
 
 # Local research notes
 docs/research/
+
+# Local secrets, runtime state and build caches
+.env
+.env.*
+!.env.example
+!.env.sample
+*.sqlite
+*.sqlite3
+*.sqlite-wal
+*.sqlite-shm
+*.db
+*.db-wal
+*.db-shm
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.cache/
+.vite/
+*.tmp
+*.temp

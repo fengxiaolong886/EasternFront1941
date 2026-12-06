@@ -1,0 +1,286 @@
+[
+  {
+    "id": "opening-map",
+    "campaigns": [
+      "barbarossa",
+      "minsk"
+    ],
+    "date": "1941-06-22 至 08-25",
+    "title": "开战与夏季攻势",
+    "description": "西点第 19 图标出了开战部署和最初数月的主要推进方向。",
+    "credit": "美国西点军校历史系 · 二战欧洲战场第 19 图",
+    "license": "美国政府作品",
+    "source": "https://dhc.westpoint.edu/wp-content/uploads/sites/6/2025/01/WWIIEurope19.jpg"
+  },
+  {
+    "id": "july-map",
+    "campaigns": [
+      "smolensk",
+      "minsk"
+    ],
+    "date": "1941-07-19",
+    "title": "7 月 19 日东线态势",
+    "description": "由北向南可对照卢加、斯摩棱斯克和乌曼方向的双方部署。",
+    "credit": "美国陆军军事史中心 · 地图 7",
+    "license": "美国政府作品",
+    "source": "https://history.army.mil/portals/143/Images/Publications/catalog/104-21.pdf"
+  },
+  {
+    "id": "leningrad-aa",
+    "campaigns": [
+      "leningrad"
+    ],
+    "units": [],
+    "date": "1941-11-24",
+    "title": "列宁格勒的夜间防空",
+    "description": "圣以撒大教堂附近的高射炮在夜间开火。",
+    "credit": "鲍里斯·库多亚罗夫",
+    "license": "公有领域",
+    "source": "https://commons.wikimedia.org/wiki/File:Anti_aircraft_Leningrad_1941.JPG"
+  },
+  {
+    "id": "leningrad-german",
+    "campaigns": [
+      "leningrad"
+    ],
+    "units": [],
+    "date": "1941-09",
+    "title": "东线北段的德军坦克",
+    "description": "德国联邦档案馆记录的士兵与坦克。照片的具体位置未注明。",
+    "credit": "Bundesarchiv, Bild 101I-212-0209-32 / Koch",
+    "license": "CC BY-SA 3.0 DE",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/",
+    "source": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_101I-212-0209-32%2C_Russland-Nord%2C_Panzer_und_Soldat.jpg"
+  },
+  {
+    "id": "kyiv-watch",
+    "campaigns": [
+      "kyiv"
+    ],
+    "units": [],
+    "date": "1941-09-20",
+    "title": "占领后的基辅",
+    "description": "档案照片记录了基辅堡垒一带的德军哨兵。",
+    "credit": "Bundesarchiv, Bild 183-L20208 / Schmidt",
+    "license": "CC BY-SA 3.0 DE",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/",
+    "source": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-L20208%2C_Ukraine%2C_Kiew%2C_deutscher_Wachposten_auf_der_Zitadelle.jpg"
+  },
+  {
+    "id": "moscow-map",
+    "campaigns": [
+      "typhoon",
+      "moscow",
+      "kyiv"
+    ],
+    "date": "1941-08-26 至 12-05",
+    "title": "德军向莫斯科推进",
+    "description": "西点第 20 图可对照基辅合围、莫斯科方向的推进以及 12 月 5 日态势。",
+    "credit": "美国西点军校历史系 · 二战欧洲战场第 20 图",
+    "license": "美国政府作品",
+    "source": "https://dhc.westpoint.edu/wp-content/uploads/sites/6/2025/01/WWIIEurope20.jpg"
+  },
+  {
+    "id": "moscow-parade",
+    "campaigns": [
+      "moscow",
+      "typhoon"
+    ],
+    "units": [],
+    "date": "1941-11-07",
+    "title": "从红场开赴前线",
+    "description": "照片拍摄于莫斯科红场阅兵后。",
+    "credit": "RIA Novosti archive, image #669663 / Anatoliy Garanin",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:RIAN_archive_669663_Soviet_troops_head_to_front_lines_after_1941_Red_Square_parade.jpg"
+  },
+  {
+    "id": "soviet-16-command",
+    "campaigns": [
+      "moscow"
+    ],
+    "units": [
+      "s16mos"
+    ],
+    "date": "1941-11-13",
+    "title": "苏军第16集团军指挥人员",
+    "description": "摄于莫斯科州乌斯季诺沃。画面包括参谋长马利宁和军事委员会委员洛巴乔夫。",
+    "credit": "摄影者未署名 · Wikimedia Commons 档案",
+    "license": "公有领域",
+    "source": "https://commons.wikimedia.org/wiki/File:Soviet_16th_Army_command_in_1941.jpg"
+  },
+  {
+    "id": "naro-fominsk",
+    "campaigns": [
+      "winter"
+    ],
+    "units": [],
+    "date": "1941-12-28",
+    "title": "纳罗-福明斯克的排雷",
+    "description": "苏军士兵在纳罗-福明斯克收复后搜寻地雷。",
+    "credit": "RIA Novosti archive, image #382 / Aleksandr Ustinov",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:RIAN_archive_382_Soviet_soldiers_looking_for_mines_after_the_liberation_of_Naro-Fominsk.jpg"
+  },
+  {
+    "id": "winter-map",
+    "campaigns": [
+      "winter"
+    ],
+    "date": "1941-12-05 至 1942-05-07",
+    "title": "苏军冬季攻势",
+    "description": "西点第 21 图提供反攻的战区概览。图中包含本项目时间范围之后的作战阶段。",
+    "credit": "美国西点军校历史系 · 二战欧洲战场第 21 图",
+    "license": "美国政府作品",
+    "source": "https://dhc.westpoint.edu/wp-content/uploads/sites/6/2025/01/WWIIEurope21.jpg"
+  },
+  {
+    "id": "moscow-november-map",
+    "campaigns": [
+      "moscow-november",
+      "moscow"
+    ],
+    "date": "1941-11-16 至 12-05",
+    "title": "莫斯科方向历史地图",
+    "description": "西点军校战史图 6。主图标记 11 月 16 日及 12 月 5 日部分战线。",
+    "credit": "美国西点军校 · 《东欧战争》图 6",
+    "license": "美国政府作品",
+    "source": "https://www.ibiblio.org/hyperwar/NHC/NewPDFs/USArmy/United%20States%20Military%20Academy/USMA%20The%20War%20in%20Eastern%20Europe%20%28June%201941%20to%20May%201945%29%201949.pdf#page=154"
+  },
+  {
+    "id": "central-september-map",
+    "campaigns": [
+      "central-september-map",
+      "smolensk",
+      "central-16aug-front"
+    ],
+    "date": "1941-09-01",
+    "title": "9 月 1 日 · 东线中段战线",
+    "description": "采用图 3b 标注为 9 月 1 日的实线中段，未将 8 月 16 日线、进军箭头或图外区域接入。",
+    "credit": "美国西点军校 · 《东欧战争》图 3b",
+    "license": "美国政府作品",
+    "source": "https://www.ibiblio.org/hyperwar/NHC/NewPDFs/USArmy/United%20States%20Military%20Academy/USMA%20The%20War%20in%20Eastern%20Europe%20%28June%201941%20to%20May%201945%29%201949.pdf#page=151"
+  },
+  {
+    "id": "moscow-october-map",
+    "campaigns": [
+      "moscow-october-map",
+      "typhoon"
+    ],
+    "date": "1941-10-15",
+    "title": "10 月 15 日 · 莫斯科西侧战线",
+    "description": "采用图 5a 左图标注为 10 月 15 日的连续实线，保留莫斯科西侧至奥廖尔方向局部；与 10 月 7 日的点线分开。",
+    "credit": "美国西点军校 · 《东欧战争》图 5a",
+    "license": "美国政府作品",
+    "source": "https://www.ibiblio.org/hyperwar/NHC/NewPDFs/USArmy/United%20States%20Military%20Academy/USMA%20The%20War%20in%20Eastern%20Europe%20%28June%201941%20to%20May%201945%29%201949.pdf#page=153"
+  },
+  {
+    "id": "tallinn-kirov",
+    "title": "撤离中的基洛夫号巡洋舰",
+    "date": "1941-08",
+    "campaigns": [
+      "tallinn-evac"
+    ],
+    "units": [
+      "su-baltic",
+      "su-ship-kirov"
+    ],
+    "description": "照片档案说明为 1941 年 8 月，基洛夫号在烟幕掩护下参与塔林撤离。",
+    "source": "https://commons.wikimedia.org/wiki/File:Kirov_1941.jpg",
+    "credit": "作者不详 · Wikimedia Commons",
+    "license": "公有领域"
+  },
+  {
+    "id": "kesselring-airfield",
+    "title": "凯塞林在东线野战机场",
+    "date": "1941-07",
+    "campaigns": [
+      "smolensk"
+    ],
+    "units": [
+      "de-air-2"
+    ],
+    "description": "右为第 2 航空队指挥官阿尔贝特·凯塞林，后方可见 Ju 52 运输机。预览仅做 WebP 转码。",
+    "source": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_101I-265-0041-10%2C_Russland%2C_Albert_Kesselring_%28r.%29.jpg",
+    "credit": "Bundesarchiv, Bild 101I-265-0041-10 / Vorpahl",
+    "license": "CC BY-SA 3.0 DE",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.zh"
+  },
+  {
+    "id": "gorky-repair",
+    "title": "马克西姆·高尔基号接装新舰艏",
+    "date": "1941-07",
+    "campaigns": [
+      "gorky-mine"
+    ],
+    "units": [
+      "su-ship-gorky"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:MaksimGor%27kiy1941Kronstadt.jpg",
+    "credit": "作者不详 · 俄苏海军舰艇照片档案",
+    "license": "公有领域",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "description": "喀琅施塔得船坞，舰体与新舰艏接合。已缩放并转码。"
+  },
+  {
+    "id": "chervona-before-war",
+    "title": "红色乌克兰号战前照片",
+    "date": "1935",
+    "campaigns": [
+      "chervona-sinking"
+    ],
+    "units": [
+      "su-ship-chervona"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Chervona_Ukraina.jpg",
+    "credit": "作者不详 · 俄苏海军舰艇照片档案",
+    "license": "公有领域",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "description": "1935 年同舰图像，供辨识舰型。已缩放并转码。"
+  },
+  {
+    "id": "ilmarinen-1941",
+    "title": "伊尔玛利宁号档案照片",
+    "date": "1941-07-28",
+    "campaigns": [
+      "ilmarinen-sinking"
+    ],
+    "units": [
+      "fi-ship-ilmarinen"
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Panssarilaiva_Ilmarinen_%28SA-kuva_30218%29.jpg",
+    "credit": "Armas Jokinen / 芬兰战时照片档案 SA-kuva 30218",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "description": "沉没前拍摄的岸防舰照片。已缩放并转码。"
+  },
+  {
+    "id": "winter-ziemke-original",
+    "campaigns": [
+      "winter-16-dec",
+      "winter-01-jan",
+      "winter"
+    ],
+    "date": "1941-12-16 至 1942-01-01",
+    "title": "美国陆军战史图 7 · 莫斯科反攻第二阶段",
+    "description": "图例标明 12 月 16 日短虚线和 1 月 1 日空心点线。",
+    "credit": "美国陆军军事史中心 · CMH Pub 30-12，第 89 页",
+    "license": "美国政府作品",
+    "source": "https://www.ibiblio.org/hyperwar/USA/USA-EF-Decision/maps/USA-EF-Decision-7.jpg"
+  },
+  {
+    "id": "winter-glantz-original",
+    "campaigns": [
+      "winter-25-dec",
+      "winter"
+    ],
+    "date": "1941-12-25",
+    "title": "格兰茨战史示意图 · 莫斯科反攻",
+    "description": "细虚线为 12 月 25 日，粗虚线为翌年 1 月 7–10 日。",
+    "credit": "美国陆军合成兵种中心 · DTIC AD-A194152",
+    "license": "美国政府作品",
+    "source": "https://www.glscott.org/uploads/2/1/3/3/21330938/the_great_patriotic_war_and_the_maturation_of_soviet_operational_art_1941-1945.pdf#page=27"
+  }
+]

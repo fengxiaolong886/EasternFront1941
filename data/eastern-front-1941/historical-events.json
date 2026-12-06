@@ -1,0 +1,1793 @@
+[
+  {
+    "id": "barbarossa",
+    "date": "1941-06-22",
+    "title": "巴巴罗萨行动",
+    "detail": "德国及其盟国对苏联发动大规模入侵。开战部署按史料给出的集结区域标记。",
+    "point": [
+      23.69,
+      52.1
+    ],
+    "place": "布列斯特方向",
+    "source": "cmh",
+    "locator": "第 44 页",
+    "grade": "B"
+  },
+  {
+    "id": "su-39bap-opening",
+    "date": "1941-06-22",
+    "title": "平斯克方向第39轻轰炸航空团",
+    "place": "平斯克以西",
+    "point": [
+      26.0,
+      52.12
+    ],
+    "detail": "第 39 轻轰炸航空团在平斯克以西遭空袭，随后转移。两次空袭的当时报表有 14 架烧毁的记录。",
+    "units": [
+      "su-39bap",
+      "su-10sad"
+    ],
+    "source": "su-air-39bap-history",
+    "locator": "《军事历史杂志》2017 年第 6 期，6 月 22 日段落与注 4",
+    "grade": "B"
+  },
+  {
+    "id": "gorky-mine",
+    "date": "1941-06-23",
+    "title": "马克西姆·高尔基号触雷",
+    "place": "穆胡海峡外海",
+    "point": [
+      22.03,
+      59.3
+    ],
+    "detail": "巡洋舰受损后获救，转入修理。",
+    "units": [
+      "su-ship-gorky"
+    ],
+    "source": "ship-gorky-salvage",
+    "locator": "海军博物馆第八届会议论文集，PDF 第 85 页",
+    "grade": "B"
+  },
+  {
+    "id": "constanta-raid",
+    "date": "1941-06-26",
+    "title": "康斯坦察海战",
+    "place": "康斯坦察港",
+    "point": [
+      28.66,
+      44.16
+    ],
+    "detail": "6 月 25 日至 26 日夜间，黑海舰队轻型舰艇部队在康斯坦察港外行动。海军档案保留有关报告。 莫斯科号驱逐领舰在当日沉没。",
+    "units": [
+      "s-blacksea",
+      "su-ship-moskva"
+    ],
+    "source": "sea-constanta-1941",
+    "locator": "ЦВМА. Ф. 2. Оп. 1. Д. 667. Л. 2–3",
+    "grade": "A"
+  },
+  {
+    "id": "minsk",
+    "date": "1941-06-30",
+    "title": "明斯克战役",
+    "detail": "月底，德军两个装甲集群在明斯克一带会合，明斯克以西的包围圈已经闭合。",
+    "point": [
+      27.56,
+      53.9
+    ],
+    "place": "明斯克",
+    "source": "cmh",
+    "locator": "第 44 页，6 月 30 日形势",
+    "grade": "B"
+  },
+  {
+    "id": "yel-reserve-armies-jul14",
+    "date": "1941-07-14",
+    "title": "统帅部下令组建预备集团军方面军",
+    "place": "多罗戈布日方向",
+    "point": [
+      33.3,
+      54.85
+    ],
+    "detail": "第00334号命令将第24集团军等部编入新设方面军。",
+    "units": [
+      "sreserve-armies-1941",
+      "s24-yelnya"
+    ],
+    "source": "yel-stavka-00334",
+    "locator": "Ф. 219, оп. 36549сс, д. 1, лл. 23–25",
+    "grade": "A"
+  },
+  {
+    "id": "smolensk",
+    "date": "1941-07-19",
+    "title": "斯摩棱斯克战役",
+    "detail": "此日期对应美军战史《7 月 19 日形势》图。斯摩棱斯克一带仍在作战。",
+    "point": [
+      32.05,
+      54.78
+    ],
+    "place": "斯摩棱斯克",
+    "source": "cmh",
+    "locator": "地图 7，第 48 页对页",
+    "grade": "B"
+  },
+  {
+    "id": "yel-army24-order-jul21",
+    "date": "1941-07-21",
+    "title": "第24集团军收到叶利尼亚作战命令",
+    "place": "叶利尼亚方向",
+    "point": [
+      33.18,
+      54.57
+    ],
+    "detail": "作战命令在莫扎伊斯克签发，地图点代表任务所涉地区。",
+    "units": [
+      "sreserve-armies-1941",
+      "s24-yelnya"
+    ],
+    "source": "yel-reserve-order-jul21",
+    "locator": "Ф. 219, оп. 36549сс, д. 3, л. 39",
+    "grade": "A"
+  },
+  {
+    "id": "central-front-creation",
+    "date": "1941-07-24",
+    "title": "统帅部下令拆分西方面军",
+    "place": "戈梅利",
+    "point": [
+      30.99,
+      52.43
+    ],
+    "detail": "23 时发出的指令规定自当日 24 时生效。第 13、第 21 集团军转隶新成立的中央方面军。",
+    "units": [
+      "sw",
+      "s13"
+    ],
+    "source": "central-front-24jul",
+    "locator": "Ф. 208, оп. 2454сс, д. 32, л. 63",
+    "grade": "A"
+  },
+  {
+    "id": "smolensk-24jul-report",
+    "date": "1941-07-24",
+    "title": "第16集团军在斯摩棱斯克市区继续作战",
+    "place": "斯摩棱斯克",
+    "point": [
+      32.05,
+      54.81
+    ],
+    "detail": "西部方向军事委员会报告记载，第 16 集团军一部仍在城市北部、西北部和东部作战。",
+    "units": [
+      "s16mos"
+    ],
+    "source": "west-24jul-smolensk",
+    "locator": "Ф. 246, оп. 12928сс, д. 2, лл. 38–41",
+    "grade": "A"
+  },
+  {
+    "id": "lovat-jul25-front",
+    "date": "1941-07-25",
+    "title": "7 月 25 日 · 大卢基与洛瓦季河防御地段",
+    "place": "大卢基",
+    "point": [
+      30.51,
+      56.35
+    ],
+    "detail": "依据西方面军日志第 59 号摘要，以佩斯托沃、大卢基和谢鲁特湖等可定位地名连成第 22 集团军防御示意。线段表示战区规模的位置，村落之间的实际阵地待核。",
+    "units": [
+      "s22-summer"
+    ],
+    "source": "west-journal-jul41",
+    "locator": "7 月 25 日条，第 59 号情况摘要",
+    "grade": "A"
+  },
+  {
+    "id": "velikiye-luki-26jul",
+    "date": "1941-07-26",
+    "title": "第22集团军下达大卢基防御命令",
+    "place": "大卢基",
+    "point": [
+      30.6,
+      56.34
+    ],
+    "detail": "原始命令发给第 29、第 62 步兵军。",
+    "units": [
+      "s22-summer",
+      "s29r-summer",
+      "s62r-summer"
+    ],
+    "source": "army22-26jul",
+    "locator": "Ф. 376, оп. 91190сс, д. 4, л. 152",
+    "grade": "A"
+  },
+  {
+    "id": "army20-27jul-strength",
+    "date": "1941-07-27",
+    "title": "第20集团军上报兵力、余存坦克和补给",
+    "place": "卡尔德莫沃方向",
+    "point": [
+      32.43,
+      54.89
+    ],
+    "detail": "报告列出 7 月 26 日余存坦克和集团军多支部队的火炮数量，并记录弹药和燃料基数。",
+    "units": [
+      "s20-first",
+      "s20-m5"
+    ],
+    "source": "army20-27jul",
+    "locator": "Ф. 208, оп. 3038сс, д. 24, лл. 83–85",
+    "grade": "A"
+  },
+  {
+    "id": "german-armored-link-jul28",
+    "date": "1941-07-28",
+    "title": "德军第7、第17装甲师在亚尔采沃以南会合",
+    "place": "亚尔采沃以南",
+    "point": [
+      32.67,
+      55.0
+    ],
+    "detail": "7 月 28 日史料已记录两师形成联系。第 7 装甲师在该地段分向东西两侧布防。",
+    "units": [
+      "g39-d7",
+      "g47-d17"
+    ],
+    "source": "stolfi-7panzer-smolensk",
+    "locator": "《A Bias for Action》，第 73–78 页及附图 7–9，附图 8",
+    "grade": "B"
+  },
+  {
+    "id": "yel-german-jul28-infantry",
+    "date": "1941-07-28",
+    "title": "德国第263与第292步兵师进入突出部南翼",
+    "detail": "史料所记截至日期为 7 月 28 日。两师后来在叶利尼亚方向调整了部署。",
+    "units": [
+      "g-corps-9-d263",
+      "g-corps-9-d292"
+    ],
+    "place": "叶利尼亚方向",
+    "point": [
+      33.18,
+      54.57
+    ],
+    "source": "yel-lopukhovsky-jul28",
+    "locator": "PDF 第 57 页，7 月 28 日部署",
+    "grade": "B"
+  },
+  {
+    "id": "yel-reserve-formed-jul30",
+    "date": "1941-07-30",
+    "title": "预备方面军组建",
+    "place": "格扎茨克",
+    "point": [
+      35.0,
+      55.55
+    ],
+    "detail": "第00583号命令组建预备方面军，第24集团军转隶。",
+    "units": [
+      "sreserve-1941",
+      "s24-yelnya",
+      "s31-1941",
+      "s32-1941",
+      "s33",
+      "s43"
+    ],
+    "source": "yel-stavka-00583",
+    "locator": "ЦАМО, ф. 148а, оп. 3763, д. 90, лл. 35–36",
+    "grade": "A"
+  },
+  {
+    "id": "yel-aug3-front-order",
+    "date": "1941-08-03",
+    "title": "预备方面军下达对叶利尼亚的围攻命令",
+    "detail": "档案记录第24集团军收到围攻任务。具体行动进度另见各日战报。",
+    "units": [
+      "sreserve-1941",
+      "s24-yelnya"
+    ],
+    "place": "叶利尼亚方向",
+    "point": [
+      33.18,
+      54.57
+    ],
+    "source": "yel-front-order-aug3",
+    "locator": "Ф. 816, оп. 3120сс, д. 1, л. 22",
+    "grade": "A"
+  },
+  {
+    "id": "army20-dnieper-crossing",
+    "date": "1941-08-04",
+    "title": "第20集团军部队继续渡过第聂伯河",
+    "place": "索洛维约沃一带",
+    "point": [
+      32.71,
+      54.92
+    ],
+    "detail": "8 月 5 日凌晨报告追记前一日渡河。已有部分部队集结，重型装备和掉队人员仍在陆续渡河。",
+    "units": [
+      "s20-first",
+      "s20-m5",
+      "s20-r69"
+    ],
+    "source": "army20-5aug",
+    "locator": "Ф. 208, оп. 3038сс, д. 24, л. 96；第 010 号",
+    "grade": "A"
+  },
+  {
+    "id": "army22-savinskoye-order",
+    "date": "1941-08-04",
+    "title": "第62步兵军接到萨温斯科耶湖防区命令",
+    "place": "萨温斯科耶湖",
+    "point": [
+      30.676,
+      56.229
+    ],
+    "detail": "第 13 号命令指定重新部署和防御地段。",
+    "units": [
+      "s62r-summer"
+    ],
+    "source": "army22-4aug-defense",
+    "locator": "第 13 号；《伟大卫国战争战斗文献汇编》第 37 辑",
+    "grade": "A"
+  },
+  {
+    "id": "yel-northern-group",
+    "date": "1941-08-04",
+    "title": "第100步兵师报告接管叶利尼亚北部作战集群",
+    "place": "叶利尼亚北侧",
+    "point": [
+      33.18,
+      54.67
+    ],
+    "detail": "任命于 8 月 3 日传达，次日上报师属部队集结情况。",
+    "units": [
+      "s2r-d100",
+      "s24-yelnya"
+    ],
+    "source": "yel-d100-4aug",
+    "grade": "A",
+    "locator": "Ф. 246, оп. 12928сс, д. 6, л. 116"
+  },
+  {
+    "id": "army22-kamenka-order",
+    "date": "1941-08-05",
+    "title": "第22集团军签发卡缅卡方向作战命令",
+    "place": "纳济莫沃",
+    "point": [
+      31.08,
+      56.4
+    ],
+    "detail": "地图标注命令签发地。",
+    "units": [
+      "s22-summer"
+    ],
+    "source": "army22-5aug-kamenka",
+    "locator": "第 14/оп 号；《伟大卫国战争战斗文献汇编》第 37 辑",
+    "grade": "A"
+  },
+  {
+    "id": "uman",
+    "date": "1941-08-07",
+    "title": "乌曼包围战",
+    "place": "乌曼周边",
+    "point": [
+      30.22,
+      48.75
+    ],
+    "detail": "苏军第 6、第 12 集团军第一编成在包围圈内的成建制抵抗至 8 月 7 日大体结束。两军后续在南方面军另行重建。",
+    "units": [
+      "s6",
+      "s12"
+    ],
+    "source": "uman-ran-1998",
+    "locator": "印刷第 188–189 页，8 月 7 日最后一次突围",
+    "grade": "B"
+  },
+  {
+    "id": "dnieper-defense-aug7",
+    "date": "1941-08-07",
+    "title": "8 月 7 日 · 第聂伯河与乌扎河防区",
+    "place": "索洛维约沃渡口",
+    "point": [
+      32.71,
+      54.92
+    ],
+    "detail": "苏军第 52 号命令记录第 144 步兵师继续守备索洛维约沃渡口至扎博里耶北弯，以及第 16 集团军加固多罗戈布日—乌斯维亚季耶一带。用可核地名示意两段防区，保留中间缺口。线条表示苏军防御地段，按区域尺度近似定位。",
+    "units": [
+      "s20-first",
+      "s20-d144",
+      "s16mos"
+    ],
+    "source": "dnieper-order-52",
+    "locator": "Ф. 208, оп. 3038сс, д. 24, л. 110；第 52 号",
+    "grade": "A"
+  },
+  {
+    "id": "army22-obstacle-order",
+    "date": "1941-08-07",
+    "title": "第22集团军向第62步兵军发出工事命令",
+    "place": "纳济莫沃",
+    "point": [
+      31.08,
+      56.4
+    ],
+    "detail": "第 25 号命令规定修筑障碍地带。地图标注发文地点。",
+    "units": [
+      "s62r-summer"
+    ],
+    "source": "army22-7aug-order",
+    "locator": "Ф. 376, оп. 3735сс, д. 10；第 25 号",
+    "grade": "A"
+  },
+  {
+    "id": "153rd-west-bank-aug8",
+    "date": "1941-08-08",
+    "title": "第153步兵师报告夺取第聂伯河西岸桥头堡",
+    "place": "索洛维约沃以南、第聂伯河",
+    "point": [
+      32.65,
+      54.88
+    ],
+    "detail": "当日战报确认该师夺取西岸桥头堡。地图点仅表示渡河方向。",
+    "units": [
+      "s20-d153"
+    ],
+    "source": "153rd-aug8-bridgehead",
+    "locator": "Ф. 766, оп. 154852с, д. 5, л. 29",
+    "grade": "A"
+  },
+  {
+    "id": "153rd-ratchino-order-aug10",
+    "date": "1941-08-10",
+    "title": "第153步兵师下达拉奇诺方向作战命令",
+    "place": "拉奇诺、戈洛维诺方向",
+    "point": [
+      32.65,
+      54.87
+    ],
+    "detail": "第 20 号命令记录在第聂伯河西岸的任务，坐标为索洛维约沃以南的战区锚点。",
+    "units": [
+      "s20-d153"
+    ],
+    "source": "153rd-aug10-order",
+    "locator": "Ф. 766, оп. 154852с, д. 2, л. 27",
+    "grade": "A"
+  },
+  {
+    "id": "yel-plan-aug12",
+    "date": "1941-08-12",
+    "title": "西方面军向总参谋部提交叶利尼亚方向作战计划",
+    "place": "叶利尼亚方向",
+    "point": [
+      33.18,
+      54.57
+    ],
+    "detail": "报告为拟议计划。地图标记表示计划所述战区。",
+    "units": [],
+    "source": "yel-plan-12aug",
+    "grade": "A",
+    "locator": "1941 年 8 月 12 日，呈总参谋部"
+  },
+  {
+    "id": "kbf-air-return",
+    "date": "1941-08-13",
+    "title": "波罗的海舰队航空兵实力清点",
+    "place": "塔林方向",
+    "point": [
+      24.76,
+      59.46
+    ],
+    "detail": "8 月 14 日签发的原件回列 8 月 13 日在册 371 架，其中完好 265 架、故障 106 架。地图以该舰队当时主基地为档案定位。",
+    "units": [
+      "su-baltic",
+      "su-baltic-air"
+    ],
+    "source": "kbf-air-snapshot",
+    "locator": "《塔林突围》档案汇编第 219 号，АО ЦВМА. Ф. 217. Д. 7423. Л. 33",
+    "grade": "A"
+  },
+  {
+    "id": "kbf-air-group-formation",
+    "date": "1941-08-14",
+    "title": "波罗的海舰队独立航空群组建",
+    "place": "列宁格勒方向",
+    "point": [
+      30.31,
+      59.94
+    ],
+    "detail": "第 0020 号命令将若干海军航空分队编为独立航空群，命令列入 126 架飞机并指定作战指挥关系。",
+    "units": [
+      "su-baltic-air-group",
+      "su-baltic-air"
+    ],
+    "source": "kbf-air-group-order",
+    "locator": "第 0020 号命令；АО ЦВМА. Ф. 2. Д. 10252. Л. 160",
+    "grade": "A"
+  },
+  {
+    "id": "central-16aug-front",
+    "date": "1941-08-16",
+    "title": "8 月 16 日 · 罗加乔夫至罗斯拉夫尔方向",
+    "place": "东线中部南段",
+    "point": [
+      32.63,
+      53.39
+    ],
+    "detail": "描录图 3b 的 8 月 16 日点线在罗加乔夫以东至罗斯拉夫尔西南的可辨局部。采用城镇控制点近似配准，适合战区尺度阅读。",
+    "source": "central-september-map",
+    "locator": "西点军校《东欧战争》1949 年版，图 3b，PDF 第 151 页，8 月 16 日点线",
+    "grade": "C"
+  },
+  {
+    "id": "bryansk-front-created",
+    "date": "1941-08-16",
+    "title": "布良斯克方面军发布组建命令",
+    "place": "布良斯克",
+    "point": [
+      34.36,
+      53.24
+    ],
+    "detail": "第 1 号命令明确方面军编成及与友邻的分界。",
+    "units": [
+      "sbryansk-first",
+      "s13"
+    ],
+    "source": "bryansk-front-16aug",
+    "locator": "Ф. 202, оп. 5, д. 6, лл. 1–2",
+    "grade": "A"
+  },
+  {
+    "id": "yel-amended-plan-aug18",
+    "date": "1941-08-18",
+    "title": "最高统帅部调整叶利尼亚作战计划",
+    "place": "叶利尼亚方向",
+    "point": [
+      33.18,
+      54.57
+    ],
+    "detail": "对应 8 月 18 日第 001043 号指令。",
+    "units": [
+      "s24-yelnya"
+    ],
+    "source": "yel-stavka-18aug",
+    "grade": "A",
+    "locator": "第 001043 号指令"
+  },
+  {
+    "id": "army22-21aug-fighting",
+    "date": "1941-08-21",
+    "title": "第22集团军报告大卢基方向部队行动",
+    "place": "大卢基",
+    "point": [
+      30.51,
+      56.35
+    ],
+    "detail": "日后汇报记载当日的数个师级行动，其中第 48 坦克师以步兵方式作战。",
+    "units": [
+      "s22-summer",
+      "s22-t48",
+      "s22-d170",
+      "s22-d174",
+      "s22-d186"
+    ],
+    "source": "army22-21-25aug",
+    "locator": "《伟大卫国战争战斗文献汇编》第 41 辑，第 165 项",
+    "grade": "A"
+  },
+  {
+    "id": "yel-reserve-report-aug21",
+    "date": "1941-08-21",
+    "title": "预备方面军报告叶利尼亚作战情况",
+    "place": "叶利尼亚方向",
+    "point": [
+      33.18,
+      54.57
+    ],
+    "detail": "报告指出截至 8 月 20 日，第 24 集团军未完成对当地德军的包围。",
+    "units": [
+      "s24-yelnya",
+      "sreserve-1941"
+    ],
+    "source": "yel-reserve-21aug",
+    "grade": "A",
+    "locator": "Ф. 219, оп. 178510, д. 29, лл. 10–11"
+  },
+  {
+    "id": "sudost-22aug-front",
+    "date": "1941-08-22",
+    "title": "8 月 22 日 · 苏多斯季河防御地段",
+    "place": "苏多斯季河方向",
+    "point": [
+      33.26,
+      52.55
+    ],
+    "detail": "将第 08 号晚报明确列出的谢姆齐、巴克兰、波加尔、基斯乔尔连接为示意线。地名之间的接触线、具体壕沟位置和双方控制范围仍待考证。",
+    "source": "bryansk-22aug-08",
+    "locator": "Ф. 202, оп. 5, д. 51, лл. 32–33；第 08 号",
+    "grade": "C"
+  },
+  {
+    "id": "pz2-tank-status-aug22",
+    "date": "1941-08-22",
+    "title": "德军第2装甲集群上报坦克可战状态",
+    "place": "中央集团军群南翼",
+    "point": [
+      33.26,
+      52.55
+    ],
+    "detail": "战斗日志汇总五个装甲师和第 100 喷火坦克营的可战数，合计 494 辆。第 24 军另报车辆仅具有限可用性。",
+    "units": [
+      "gp2",
+      "g24-d3",
+      "g24-d4",
+      "g46-d10",
+      "g47-d17",
+      "g47-d18",
+      "g47-flamm-100"
+    ],
+    "source": "t313-r86-aug22",
+    "locator": "NARA RG 242，T313，R86，F7326496；原件第 5 页，影印 PDF 第 13 页",
+    "grade": "A"
+  },
+  {
+    "id": "velikiye-luki-24aug",
+    "date": "1941-08-24",
+    "title": "第22集团军部队在大卢基方向突围",
+    "place": "大卢基东北方向",
+    "point": [
+      30.7,
+      56.4
+    ],
+    "detail": "第 22 集团军报告记载各梯队于 24 日 22 时开始行动。",
+    "units": [
+      "s22-summer",
+      "s29r-summer",
+      "s62r-summer",
+      "s214-summer"
+    ],
+    "source": "army22-21-25aug",
+    "locator": "《伟大卫国战争战斗文献汇编》第 41 辑，第 165 项",
+    "grade": "A"
+  },
+  {
+    "id": "central-front-annexed",
+    "date": "1941-08-25",
+    "title": "布良斯克方面军下令接收中央方面军部队",
+    "place": "布良斯克",
+    "point": [
+      34.36,
+      53.24
+    ],
+    "detail": "第 04/оп 号命令规定所属部队自 26 日零时转隶。",
+    "units": [
+      "scentral-1941",
+      "sbryansk-first",
+      "s21-summer"
+    ],
+    "source": "central-front-26aug",
+    "locator": "第 04/оп 号，1941 年 8 月 25 日",
+    "grade": "A"
+  },
+  {
+    "id": "tallinn-evac",
+    "date": "1941-08-28",
+    "title": "塔林撤离",
+    "place": "塔林",
+    "point": [
+      24.76,
+      59.46
+    ],
+    "detail": "8 月 28–29 日，波罗的海舰队撤出塔林主基地，转往喀琅施塔得。地图位置和移动记录由舰队报告提供。",
+    "units": [
+      "su-baltic",
+      "su-kronstadt",
+      "su-ship-kirov"
+    ],
+    "source": "sea-baltic-tallinn",
+    "locator": "ЦА МО РФ. Ф. 2. Оп. 1. Д. 519. Л. 1–96",
+    "grade": "A"
+  },
+  {
+    "id": "toropets-28aug",
+    "date": "1941-08-28",
+    "title": "8 月 28 日 · 托罗佩茨西侧后方防御地段",
+    "place": "托罗佩茨西侧",
+    "point": [
+      31.5,
+      56.536
+    ],
+    "detail": "西方面军日终报告列第 126 步兵师防守亚克希诺至扎利科维耶。以两处可定位地名连接为局部示意，地名之间的实际阵地走向待核。",
+    "units": [
+      "s22-summer",
+      "s29r-d126",
+      "s22-d186"
+    ],
+    "source": "army22-28aug-rearguard",
+    "locator": "Ф. 208, оп. 4857сс, д. 34, лл. 106–107",
+    "grade": "A"
+  },
+  {
+    "id": "yel-rifle-report-aug30",
+    "date": "1941-08-30",
+    "title": "第100步兵师上报所属各团进展",
+    "place": "叶利尼亚北侧",
+    "point": [
+      33.18,
+      54.67
+    ],
+    "detail": "13 时战报分别记录第 85、331、355 步兵团的当日位置和后续任务。",
+    "units": [
+      "s2r-d100",
+      "s100-r85",
+      "s100-r331",
+      "s100-r355"
+    ],
+    "source": "yel-d100-30aug",
+    "grade": "A",
+    "locator": "Ф. 758, оп. 3133сс, д. 2, л. 84"
+  },
+  {
+    "id": "yel-german-deployment-aug30",
+    "date": "1941-08-30",
+    "title": "叶利尼亚突出部的德军防区与预备队",
+    "place": "叶利尼亚方向",
+    "point": [
+      33.18,
+      54.57
+    ],
+    "detail": "第9军与第20军防守突出部及两翼，第263步兵师为第9军预备队。波奇诺克另有第4集团军预备队。研究估计突出部及两翼守军约 7 万人、火炮与迫击炮约 500 门。这是区域合计，各师实有人数待核。",
+    "units": [
+      "g-corps-9",
+      "g-corps-20",
+      "g-corps-9-d263",
+      "g4-r-grossdeutschland"
+    ],
+    "source": "yel-lopukhovsky-deployment",
+    "locator": "第一章，图 2 前 8 月 30 日德军部署段",
+    "grade": "B"
+  },
+  {
+    "id": "central-september-map",
+    "date": "1941-09-01",
+    "title": "9 月 1 日 · 东线中段战线",
+    "place": "东线中部",
+    "point": [
+      33.5,
+      53.68
+    ],
+    "detail": "采用图 3b 标注为 9 月 1 日的实线中段，未将 8 月 16 日线、进军箭头或图外区域接入。",
+    "source": "central-september-map",
+    "locator": "西点军校《东欧战争》1949 年版，图 3b，PDF 第 151 页",
+    "grade": "B"
+  },
+  {
+    "id": "yel-withdraw-sep3",
+    "date": "1941-09-03",
+    "title": "德军开始撤出叶利尼亚突出部",
+    "place": "叶利尼亚方向",
+    "point": [
+      33.18,
+      54.57
+    ],
+    "detail": "后卫掩护撤退。苏军南北集群继续推进。",
+    "units": [
+      "s24-yelnya",
+      "s24-d107",
+      "s24-d303"
+    ],
+    "source": "yel-rosguard-operation",
+    "locator": "叶利尼亚进攻作战正文",
+    "grade": "B"
+  },
+  {
+    "id": "yel-german-withdrawal-sep5",
+    "date": "1941-09-05",
+    "title": "德军第20军各师分批向西撤离",
+    "place": "叶利尼亚西侧",
+    "point": [
+      33.03,
+      54.57
+    ],
+    "detail": "第78、第292、第268步兵师先后撤离突出部。第263步兵师两个团在第137步兵师部分部队支援下掩护撤退走廊北翼。",
+    "units": [
+      "g-corps-20",
+      "g-corps-13-d78",
+      "g-corps-9-d292",
+      "g-corps-7-d268",
+      "g-corps-9-d263",
+      "g-corps-9-d137"
+    ],
+    "source": "yel-glantz-sep5-retreat",
+    "locator": "第二卷，9 月 5 日撤退经过",
+    "grade": "B"
+  },
+  {
+    "id": "yel-german-divisional-casualty-reports",
+    "date": "1941-09-05",
+    "title": "德军师级伤亡记载的差异",
+    "detail": "美国陆军研究列第263师七天约 1200 人、第137师两周余近 2000 人、第78师两周余 1155 人。格兰茨一处转录第78师为 1115 人。快照日期取撤退日，原统计起讫日待核，数字暂不进入可按日期汇总的损耗表。",
+    "units": [
+      "g-corps-9-d263",
+      "g-corps-9-d137",
+      "g-corps-13-d78"
+    ],
+    "place": "叶利尼亚方向",
+    "point": [
+      33.18,
+      54.57
+    ],
+    "source": "yel-wray-divisions",
+    "locator": "PDF 第 56 页及注 86；对照格兰茨第一卷",
+    "grade": "B"
+  },
+  {
+    "id": "yel-enter-sep6",
+    "date": "1941-09-06",
+    "title": "苏军收复叶利尼亚",
+    "place": "叶利尼亚方向",
+    "point": [
+      33.18,
+      54.57
+    ],
+    "detail": "截至 9 月 5 日晚，第 19 步兵师进入城区，第 100 步兵师占领城北恰普佐沃。次日苏军收复全城。",
+    "units": [
+      "s24-yelnya",
+      "s24-d19",
+      "s2r-d100"
+    ],
+    "source": "yel-rosguard-operation",
+    "locator": "叶利尼亚进攻作战正文",
+    "grade": "B"
+  },
+  {
+    "id": "yel-order-sep6",
+    "date": "1941-09-06",
+    "title": "第24集团军报告德军西撤并下达后续命令",
+    "place": "叶利尼亚方向",
+    "point": [
+      33.18,
+      54.57
+    ],
+    "detail": "11 时 30 分命令报告德军主力向西撤退，两翼仍有火力抵抗。命令要求第100步兵师完成既定任务后转入方面军预备队，次晨向托卡列沃、扎莫希耶、昌佐沃地区集结。实际抵达时间待核。",
+    "units": [
+      "s24-yelnya",
+      "s2r-d100"
+    ],
+    "source": "yel-rakutin-028",
+    "locator": "Ф. 762, оп. 60762с, д. 3, л. 75，第 1、3、12 条",
+    "grade": "A"
+  },
+  {
+    "id": "yel-d120-at-south-edge",
+    "date": "1941-09-06",
+    "title": "第120步兵师抵达叶利尼亚南郊",
+    "place": "叶利尼亚南郊",
+    "point": [
+      33.17,
+      54.56
+    ],
+    "detail": "在德军撤出突出部后，该师接续追击，清晨抵达城市南缘。",
+    "units": [
+      "s24-d120"
+    ],
+    "source": "yel-rodionov-d120",
+    "locator": "第 143 页，9 月 6 日行动",
+    "grade": "B"
+  },
+  {
+    "id": "yel-zhukov-order-sep7",
+    "date": "1941-09-07",
+    "title": "预备方面军发布叶利尼亚战果命令",
+    "place": "叶利尼亚方向",
+    "point": [
+      33.18,
+      54.57
+    ],
+    "detail": "朱可夫签署了关于第24集团军在叶利尼亚地区战果的命令。地图标记为命令所涉战区。",
+    "units": [
+      "s24-yelnya",
+      "sreserve-1941"
+    ],
+    "source": "yel-zhukov-sep7",
+    "locator": "ЦА МО, ф. 219, оп. 679, д. 11, лл. 126–127",
+    "grade": "A"
+  },
+  {
+    "id": "leningrad",
+    "date": "1941-09-08",
+    "title": "列宁格勒方向作战",
+    "detail": "施吕瑟尔堡失守后，列宁格勒陆上交通被切断，拉多加湖仍是通道。",
+    "point": [
+      31.03,
+      59.95
+    ],
+    "place": "施吕瑟尔堡",
+    "source": "cmh",
+    "locator": "第 72–75 页，地图 10",
+    "grade": "B"
+  },
+  {
+    "id": "yel-line-sep8",
+    "date": "1941-09-08",
+    "title": "第24集团军推进至叶利尼亚以西防御线",
+    "place": "新蒂绍沃一带",
+    "point": [
+      32.9833,
+      54.565
+    ],
+    "detail": "截至当日结束，部队抵达新雅科夫列维奇、新蒂绍沃、库库耶沃一线。",
+    "units": [
+      "s24-yelnya"
+    ],
+    "source": "yel-rosguard-operation",
+    "locator": "叶利尼亚进攻作战正文，9 月 8 日推进记录",
+    "grade": "B"
+  },
+  {
+    "id": "ilmarinen-sinking",
+    "date": "1941-09-13",
+    "title": "伊尔玛利宁号沉没",
+    "place": "乌特岛以南海域",
+    "point": [
+      21.08,
+      59.45
+    ],
+    "detail": "芬兰岸防舰在乌特岛以南触雷沉没。芬兰政府统计 271 名舰员遇难。",
+    "units": [
+      "fi-ship-ilmarinen"
+    ],
+    "source": "ship-ilmarinen-date",
+    "locator": "芬兰政府沉船调查简报，历史位置说明",
+    "grade": "B"
+  },
+  {
+    "id": "nko-308-sep18",
+    "date": "1941-09-18",
+    "title": "国防人民委员部下令将四个步兵师改称近卫步兵师",
+    "place": "苏军全线",
+    "point": [
+      33.18,
+      54.57
+    ],
+    "detail": "第 100、127、153、161 步兵师依序改称第 1 至第 4 近卫步兵师。地图标记为本批档案所涉作战地域。",
+    "units": [
+      "s2r-d100",
+      "s20-d153",
+      "s2r-d161"
+    ],
+    "source": "nko-308-guards",
+    "grade": "A",
+    "locator": "1941 年 9 月 18 日，第 308 号"
+  },
+  {
+    "id": "kyiv",
+    "date": "1941-09-19",
+    "title": "基辅战役",
+    "detail": "德军进入基辅。西南方面军所属部队在基辅以东被围，部分部队随后突围。",
+    "point": [
+      30.52,
+      50.45
+    ],
+    "place": "基辅",
+    "source": "cmh",
+    "locator": "第 73–76 页，地图 10",
+    "grade": "B"
+  },
+  {
+    "id": "marat-bombing",
+    "date": "1941-09-23",
+    "title": "马拉号重创坐底",
+    "place": "喀琅施塔得中港",
+    "point": [
+      29.76,
+      59.99
+    ],
+    "detail": "马拉号在喀琅施塔得遭空袭重创。舰艉两座炮塔随后恢复开火。",
+    "units": [
+      "su-ship-marat"
+    ],
+    "source": "ship-marat-memorial",
+    "locator": "9 月 16 日、23 日及 10 月 31 日段落",
+    "grade": "B"
+  },
+  {
+    "id": "yel-guards-sep26",
+    "date": "1941-09-26",
+    "title": "第107及第120步兵师获近卫称号",
+    "place": "叶利尼亚方向",
+    "point": [
+      33.18,
+      54.57
+    ],
+    "detail": "两师分别改称第 5、第 6 近卫步兵师。",
+    "units": [
+      "s24-d107",
+      "s24-d120"
+    ],
+    "source": "yel-rosguard-operation",
+    "locator": "叶利尼亚进攻作战正文",
+    "grade": "B"
+  },
+  {
+    "id": "vyazma-rifle-census-oct01",
+    "date": "1941-10-01",
+    "title": "维亚济马战前步兵师兵力与装备点验",
+    "place": "第43集团军防区",
+    "point": [
+      32.86,
+      53.95
+    ],
+    "detail": "新增第43集团军及布良斯克方面军第50集团军合计六个师的点验。机枪、火炮及迫击炮、高射炮和反坦克炮保留原表分类。",
+    "units": [
+      "s43-d222",
+      "s43-d211",
+      "s43-d53",
+      "s50-d217",
+      "s50-d260",
+      "s50-d279"
+    ],
+    "source": "vyazma-muriev-oct01",
+    "locator": "正文第39页，兵力与装备表",
+    "grade": "B"
+  },
+  {
+    "id": "typhoon",
+    "date": "1941-10-02",
+    "title": "台风行动",
+    "detail": "10 月 2 日是中央集团军群主攻展开的日期，南翼部队已在 9 月 30 日先行。",
+    "point": [
+      34.36,
+      53.24
+    ],
+    "place": "布良斯克方向",
+    "source": "cmh",
+    "locator": "第 77–80 页，地图 11",
+    "grade": "B"
+  },
+  {
+    "id": "reserve-armies-oct4-report",
+    "date": "1941-10-04",
+    "title": "第43和第33集团军在斯帕斯-杰缅斯克与基洛夫方向作战",
+    "place": "斯帕斯-杰缅斯克—基洛夫方向",
+    "point": [
+      34.03,
+      54.22
+    ],
+    "detail": "预备方面军参谋部向总参谋部递交第48/оп号战报。",
+    "units": [
+      "s33",
+      "s43",
+      "sreserve-1941"
+    ],
+    "source": "reserve-oct4-report",
+    "locator": "ЦАМО, ф. 219, оп. 679, д. 30, лл. 191–192",
+    "grade": "A"
+  },
+  {
+    "id": "odessa",
+    "date": "1941-10-05",
+    "title": "敖德萨战役 · 撤离令",
+    "place": "敖德萨",
+    "point": [
+      30.72,
+      46.48
+    ],
+    "detail": "10 月 5 日，苏联海军下令全撤敖德萨防区。罗马尼亚国防部纪念机构的战役统计区间为 8 月 8 日至 10 月 16 日。地图日期对应这份撤离令。",
+    "units": [
+      "ro4",
+      "s-blacksea",
+      "s-odessa-area",
+      "s51"
+    ],
+    "source": "odessa-order-647",
+    "locator": "第 647/ш 号，1941 年 10 月 5 日",
+    "grade": "A"
+  },
+  {
+    "id": "pinsk-disbanded",
+    "date": "1941-10-06",
+    "title": "平斯克区舰队解编",
+    "place": "基辅方向",
+    "point": [
+      30.55,
+      50.46
+    ],
+    "detail": "苏联海军人民委员第 00361 号命令将沉没舰艇除列并解编区舰队。地图标在该舰队最后有资料的活动区域。",
+    "units": [
+      "su-pinsk"
+    ],
+    "source": "pinsk-order-361",
+    "locator": "海军人民委员第 00361 号命令，1941 年 10 月 6 日",
+    "grade": "A"
+  },
+  {
+    "id": "medyn-tank17-oct06",
+    "date": "1941-10-06",
+    "title": "第17坦克旅到达小雅罗斯拉韦茨",
+    "place": "小雅罗斯拉韦茨西南郊",
+    "point": [
+      36.44,
+      54.99
+    ],
+    "detail": "当天卸车并在城外集结，入夜后向梅登进发。",
+    "units": [
+      "s43-b17"
+    ],
+    "source": "medyn-b17-combat-report",
+    "locator": "ЦАМО, ф. 398, оп. 9308, д. 3, лл. 44–49，10 月 6 日段",
+    "grade": "A"
+  },
+  {
+    "id": "reserve-front-oct-merger",
+    "date": "1941-10-10",
+    "title": "统帅部下令合并西方面军与预备方面军",
+    "place": "格扎茨克方向",
+    "point": [
+      35,
+      55.55
+    ],
+    "detail": "第002844号指令要求合并两方面军，朱可夫于 10 月 11 日 18 时接任西方面军。",
+    "units": [
+      "sw",
+      "sreserve-1941"
+    ],
+    "source": "reserve-oct-merger",
+    "locator": "ЦАМО, ф. 3, оп. 11556, д. 3, л. 75",
+    "grade": "A"
+  },
+  {
+    "id": "medyn-tank17-oct10",
+    "date": "1941-10-10",
+    "title": "第17坦克旅在沙尼亚河方向作战",
+    "place": "梅登以西",
+    "point": [
+      35.78,
+      54.96
+    ],
+    "detail": "战报记录部队在华沙公路一带作战，并分列当日人员与装备损失。",
+    "units": [
+      "s43-b17",
+      "s17-r17tank"
+    ],
+    "source": "medyn-b17-combat-report",
+    "locator": "ЦАМО, ф. 398, оп. 9308, д. 3, лл. 44–49，10 月 10 日段",
+    "grade": "A"
+  },
+  {
+    "id": "army24-oct12-breakout-report",
+    "date": "1941-10-12",
+    "title": "西方面军报告第19及第24集团军部队从维亚济马突围",
+    "place": "维亚济马方向",
+    "point": [
+      34.3,
+      55.21
+    ],
+    "detail": "报告涉及两军部分部队。第24集团军第一编成的作战部队登记已于 10 月 10 日截止。",
+    "units": [
+      "s24-yelnya"
+    ],
+    "source": "army24-oct12-breakout",
+    "locator": "ЦАМО, ф. 208, оп. 2513, д. 82, л. 393",
+    "grade": "A"
+  },
+  {
+    "id": "medyn-tank17-oct13",
+    "date": "1941-10-13",
+    "title": "第53步兵师与第17坦克旅在梅登方向行动",
+    "place": "梅登以东",
+    "point": [
+      35.97,
+      54.98
+    ],
+    "detail": "第475步兵团与第17坦克团参与行动。第43集团军于当天上报战况。",
+    "units": [
+      "s43",
+      "s43-d53",
+      "s53-r475",
+      "s43-b17",
+      "s17-r17tank"
+    ],
+    "source": "medyn-army43-report42",
+    "locator": "ЦАМО, ф. 219, оп. 679, д. 43, л. 123",
+    "grade": "A"
+  },
+  {
+    "id": "borovsk-g21-report",
+    "date": "1941-10-13",
+    "title": "德军第21装甲团记录博罗夫斯克方向作战",
+    "place": "博罗夫斯克地区",
+    "point": [
+      36.49,
+      55.2
+    ],
+    "detail": "第21装甲团建制属第20装甲师，报告记载10月8–18日配属第3摩托化步兵师。",
+    "units": [
+      "g20-r21tank",
+      "g57-mot-3",
+      "g39-d20"
+    ],
+    "source": "borovsk-g21-report13",
+    "locator": "NARA T315, R742, F507–508",
+    "grade": "A"
+  },
+  {
+    "id": "borovsk-g57-order",
+    "date": "1941-10-14",
+    "title": "德军第57摩托化军向第3摩托化步兵师发令",
+    "place": "博罗夫斯克方向",
+    "point": [
+      36.49,
+      55.2
+    ],
+    "detail": "档案为军部发往师部的第1847号指令。标记表示文件所涉作战方向。",
+    "units": [
+      "g57",
+      "g57-mot-3"
+    ],
+    "source": "borovsk-g57-order14",
+    "locator": "NARA T315, R1472, F204",
+    "grade": "A"
+  },
+  {
+    "id": "borovsk-s312-report2",
+    "date": "1941-10-14",
+    "title": "第312步兵师向第43集团军递交第2号战报",
+    "place": "博罗夫斯克方向",
+    "point": [
+      36.49,
+      55.2
+    ],
+    "detail": "14时10分签发。地图点为博罗夫斯克档案集所涉区域。",
+    "units": [
+      "s43",
+      "s43-d312"
+    ],
+    "source": "borovsk-s312-report2-doc",
+    "locator": "ЦАМО, ф. 1620, оп. 1, д. 5, л. 27",
+    "grade": "A"
+  },
+  {
+    "id": "moscow-october-map",
+    "date": "1941-10-15",
+    "title": "10 月 15 日 · 莫斯科西侧战线",
+    "place": "莫斯科西侧",
+    "point": [
+      36.17,
+      53.54
+    ],
+    "detail": "采用图 5a 左图标注为 10 月 15 日的连续实线，保留莫斯科西侧至奥廖尔方向局部；与 10 月 7 日的点线分开。",
+    "source": "moscow-october-map",
+    "locator": "西点军校《东欧战争》1949 年版，图 5a，PDF 第 153 页",
+    "grade": "B"
+  },
+  {
+    "id": "borovsk-tank-orders",
+    "date": "1941-10-15",
+    "title": "西方面军调第9、第17坦克旅赴博罗夫斯克",
+    "place": "博罗夫斯克方向",
+    "point": [
+      36.49,
+      55.2
+    ],
+    "detail": "10时40分向第43集团军发出命令。标记为命令所列目的地。",
+    "units": [
+      "s43",
+      "s43-b9",
+      "s43-b17"
+    ],
+    "source": "borovsk-west-order15",
+    "locator": "ЦАМО, ф. 398, оп. 9308, д. 2, л. 531",
+    "grade": "A"
+  },
+  {
+    "id": "borovsk-s110-order",
+    "date": "1941-10-16",
+    "title": "第110步兵师签发博罗夫斯克进攻命令",
+    "place": "博罗夫斯克方向",
+    "point": [
+      36.49,
+      55.2
+    ],
+    "detail": "师部9时签发第31号命令。标记为命令所涉地区。",
+    "units": [
+      "s43-d110"
+    ],
+    "source": "borovsk-110-order16",
+    "locator": "ЦАМО, ф. 208, оп. 2511, д. 34, л. 16–16об.",
+    "grade": "A"
+  },
+  {
+    "id": "medyn-tank17-oct17",
+    "date": "1941-10-17",
+    "title": "第17坦克旅推进到博罗夫斯克西南缘",
+    "place": "博罗夫斯克西南缘",
+    "point": [
+      36.47,
+      55.2
+    ],
+    "detail": "旅部记录傍晚作战及当日阵亡、负伤、失踪人数。",
+    "units": [
+      "s43-b17",
+      "s43"
+    ],
+    "source": "medyn-b17-combat-report",
+    "locator": "ЦАМО, ф. 398, оп. 9308, д. 3, лл. 44–49，10 月 17 日段",
+    "grade": "A"
+  },
+  {
+    "id": "borovsk-s33-sector",
+    "date": "1941-10-18",
+    "title": "博罗夫斯克防区转交第33集团军",
+    "place": "博罗夫斯克地区",
+    "point": [
+      36.49,
+      55.2
+    ],
+    "detail": "第110师和第113师随防区改隶第33集团军；第17坦克旅仍属第43集团军。",
+    "units": [
+      "s33",
+      "s43",
+      "s43-d110",
+      "s43-d113-ii",
+      "s43-b17"
+    ],
+    "source": "borovsk-transfer-18",
+    "locator": "PDF 第159页，10 月18–21日",
+    "grade": "B"
+  },
+  {
+    "id": "medyn-tank17-oct19",
+    "date": "1941-10-19",
+    "title": "第17坦克旅各部在多布里诺集结",
+    "place": "多布里诺",
+    "point": [
+      36.7033,
+      55.2304
+    ],
+    "detail": "撤离博罗夫斯克后，除了仍在撤离途中的高射炮营，各部于当日傍晚集结。",
+    "units": [
+      "s43-b17",
+      "s43"
+    ],
+    "source": "medyn-b17-combat-report",
+    "locator": "ЦАМО, ф. 398, оп. 9308, д. 3, лл. 44–49，10 月 19 日段",
+    "grade": "A"
+  },
+  {
+    "id": "borovsk-g57-nara",
+    "date": "1941-10-20",
+    "title": "德军第57摩托化军下达纳拉河方向命令",
+    "place": "纳拉河方向",
+    "point": [
+      36.73,
+      55.3
+    ],
+    "detail": "第54号命令将第263步兵师投入该方向，目标为纳拉河渡口。标记为任务区域。",
+    "units": [
+      "g57",
+      "g-corps-9-d263"
+    ],
+    "source": "borovsk-g57-order20",
+    "locator": "NARA T315, R741, F1032–1033",
+    "grade": "A"
+  },
+  {
+    "id": "medyn-tank17-oct21",
+    "date": "1941-10-21",
+    "title": "第17坦克旅一部抵达克列斯特村",
+    "place": "克列斯特村",
+    "point": [
+      37.1005,
+      55.2616
+    ],
+    "detail": "报告列出抵达分队有 T-34 和 T-40 各 1 辆，随后配属第53步兵师指挥。",
+    "units": [
+      "s43-b17",
+      "s43"
+    ],
+    "source": "medyn-b17-combat-report",
+    "locator": "ЦАМО, ф. 398, оп. 9308, д. 3, лл. 44–49，10 月 21 日段",
+    "grade": "A"
+  },
+  {
+    "id": "borovsk-g3-radio21",
+    "date": "1941-10-21",
+    "title": "德军第3摩托化步兵师递交10月21日无线电战报",
+    "place": "博罗夫斯克方向",
+    "point": [
+      36.49,
+      55.2
+    ],
+    "detail": "10时30分发往第57摩托化军。坐标为区域示意。",
+    "units": [
+      "g57",
+      "g57-mot-3"
+    ],
+    "source": "borovsk-g3-radio21-doc",
+    "locator": "馆藏目录记作 NARA T314, R1472, F342",
+    "grade": "A"
+  },
+  {
+    "id": "tarutino-oct22",
+    "date": "1941-10-22",
+    "title": "第43集团军向第17和第53步兵师下达塔鲁季诺方向命令",
+    "place": "塔鲁季诺方向",
+    "point": [
+      36.941,
+      55.122
+    ],
+    "detail": "文献为作战命令。坐标为任务所及塔鲁季诺。",
+    "units": [
+      "s43",
+      "s43-d53",
+      "s43-d17-ii"
+    ],
+    "source": "tarutino-army43-oct22",
+    "locator": "ЦАМО, ф. 398, оп. 9308, д. 12, л. 274",
+    "grade": "A"
+  },
+  {
+    "id": "borovsk-g3-radio22",
+    "date": "1941-10-22",
+    "title": "德军第3摩托化步兵师递交10月22日无线电战报",
+    "place": "博罗夫斯克方向",
+    "point": [
+      36.49,
+      55.2
+    ],
+    "detail": "09时30分发往第57摩托化军。坐标为区域示意。",
+    "units": [
+      "g57",
+      "g57-mot-3"
+    ],
+    "source": "borovsk-g3-radio22-doc",
+    "locator": "馆藏目录记作 NARA T314, R1472, F350",
+    "grade": "A"
+  },
+  {
+    "id": "army50-reassembly-oct23",
+    "date": "1941-10-23",
+    "title": "第50集团军上报突围后集结情况",
+    "place": "别廖夫作战区",
+    "point": [
+      36.13,
+      53.81
+    ],
+    "detail": "10 月 23 日的报告列出多个师和直属团营重新集结时的人数与装备。当时仍有官兵陆续归队。",
+    "units": [
+      "s50-winter",
+      "s50-d299",
+      "s50-d290",
+      "s50-d217",
+      "s50-d258"
+    ],
+    "source": "army50-23oct",
+    "locator": "Ф. 202, оп. 5, д. 21, лл. 427–430",
+    "grade": "A"
+  },
+  {
+    "id": "tarutino-oct25",
+    "date": "1941-10-25",
+    "title": "第43集团军上报戈尔基、奥利霍沃和库佐夫列沃方向战况",
+    "place": "塔鲁季诺方向",
+    "point": [
+      36.941,
+      55.122
+    ],
+    "detail": "上午10时40分上报西方面军，坐标为塔鲁季诺周边战区锚点。",
+    "units": [
+      "s43"
+    ],
+    "source": "tarutino-army43-oct25",
+    "locator": "ЦАМО, ф. 398, оп. 9308, д. 12, л. 300",
+    "grade": "A"
+  },
+  {
+    "id": "tarutino-oct27",
+    "date": "1941-10-27",
+    "title": "第43集团军报告两师撤离塔鲁季诺",
+    "place": "塔鲁季诺方向",
+    "point": [
+      36.941,
+      55.122
+    ],
+    "detail": "9时20分战报记载第17和第53步兵师撤退并放弃塔鲁季诺。撤出后的具体阵位待核。",
+    "units": [
+      "s43",
+      "s43-d53",
+      "s43-d17-ii"
+    ],
+    "source": "tarutino-army43-oct27",
+    "locator": "1941年10月27日 09:20，档案节点 273884",
+    "grade": "A"
+  },
+  {
+    "id": "marat-restore",
+    "date": "1941-10-31",
+    "title": "马拉号两座炮塔恢复开火",
+    "place": "喀琅施塔得中港",
+    "point": [
+      29.76,
+      59.99
+    ],
+    "detail": "重创后保留在港区的舰体重新提供固定火力。",
+    "units": [
+      "su-ship-marat"
+    ],
+    "source": "ship-marat-memorial",
+    "locator": "9 月 16 日、23 日及 10 月 31 日段落",
+    "grade": "B"
+  },
+  {
+    "id": "tikhvin",
+    "date": "1941-11-09",
+    "title": "提赫文方向 · 最高统帅部指令",
+    "place": "提赫文",
+    "point": [
+      33.52,
+      59.64
+    ],
+    "detail": "11 月 9 日，苏军最高统帅部就提赫文方向向第 4 集团军发出指令。该日期为原档发文日。",
+    "source": "tikhvin-stavka",
+    "locator": "第 004725 号指令",
+    "grade": "A"
+  },
+  {
+    "id": "army50-west-front-transfer",
+    "date": "1941-11-10",
+    "title": "第50集团军转隶西方面军",
+    "place": "图拉方向",
+    "point": [
+      37.62,
+      54.19
+    ],
+    "detail": "最高统帅部 11 月 9 日下令，自 11 月 10 日起第 50 集团军归西方面军指挥。",
+    "units": [
+      "s50-winter",
+      "sw"
+    ],
+    "source": "army50-10nov",
+    "locator": "ЦАМО РФ, ф. 132а, оп. 2642, д. 29, л. 93",
+    "grade": "A"
+  },
+  {
+    "id": "chervona-sinking",
+    "date": "1941-11-13",
+    "title": "红色乌克兰号沉没",
+    "place": "塞瓦斯托波尔南湾",
+    "point": [
+      33.53,
+      44.603
+    ],
+    "detail": "11 月 12 日受创，13 日在塞瓦斯托波尔南湾沉没。",
+    "units": [
+      "su-ship-chervona"
+    ],
+    "source": "ship-chervona-salvage",
+    "locator": "《军事历史杂志》2025 年第 7 期，PDF 第 60 页，注 4",
+    "grade": "B"
+  },
+  {
+    "id": "moscow-november",
+    "date": "1941-11-16",
+    "title": "莫斯科方向 · 11 月战线",
+    "place": "莫斯科方向",
+    "point": [
+      36.42,
+      55.61
+    ],
+    "detail": "美国西点军校《东欧战争》图 6 标绘了 11 月 16 日的部分接触带，可与 12 月 5 日的形势对照。",
+    "source": "cmh-moscow-november",
+    "locator": "图 6，主图 11 月 16 日点线",
+    "grade": "B"
+  },
+  {
+    "id": "gu8-designation",
+    "date": "1941-11-18",
+    "title": "第316步兵师改编为第8近卫步兵师",
+    "place": "莫斯科西侧",
+    "point": [
+      35.95,
+      56.04
+    ],
+    "detail": "第 339 号命令记载改编。地图以此前有档案支撑的沃洛科拉姆斯克方向为事件锚点。",
+    "units": [
+      "s316rd",
+      "s857ar"
+    ],
+    "source": "nko-339",
+    "locator": "第 339 号命令，ЦАМО Ф. 208. Оп. 12929сс. Д. 2. Л. 164–164об.",
+    "grade": "A"
+  },
+  {
+    "id": "air-command-handover",
+    "date": "1941-12-01",
+    "title": "德国空军东线中段指挥交接",
+    "place": "莫斯科以西战区",
+    "point": [
+      35.95,
+      56.04
+    ],
+    "detail": "第 2 航空队退出东线指挥序列，第 8 航空军暂时代管中段航空部队。地图使用该战区的地名锚点。",
+    "units": [
+      "de-air-2",
+      "de-fk-8"
+    ],
+    "source": "ba-air-1941",
+    "locator": "Luftflotte 2 和 VIII. Fliegerkorps 条目",
+    "grade": "B"
+  },
+  {
+    "id": "rostov",
+    "date": "1941-12-05",
+    "title": "罗斯托夫战役 · 战后电报",
+    "place": "顿河畔罗斯托夫",
+    "point": [
+      39.7,
+      47.23
+    ],
+    "detail": "12 月 5 日的电报回顾了罗斯托夫失守及后续收复经过。时间轴标的是该报告日期。",
+    "source": "rostov-dvinsky",
+    "locator": "РГАСПИ, Ф. 558, оп. 11, д. 59, лл. 94–96",
+    "grade": "A"
+  },
+  {
+    "id": "moscow",
+    "date": "1941-12-05",
+    "title": "莫斯科保卫战",
+    "detail": "德军在莫斯科外围的进攻到 12 月初趋于停顿。态势参见 12 月 5 日历史地图。",
+    "point": [
+      37.62,
+      55.75
+    ],
+    "place": "莫斯科",
+    "source": "cmh",
+    "locator": "第 86–88 页，地图 12",
+    "grade": "B"
+  },
+  {
+    "id": "winter",
+    "date": "1941-12-06",
+    "title": "苏军冬季反攻",
+    "detail": "莫斯科方向转入苏军反攻。北侧加里宁方面军先于部分部队在 12 月 5 日发动攻势。",
+    "point": [
+      35.92,
+      56.86
+    ],
+    "place": "加里宁（今特维尔）",
+    "source": "cmh",
+    "locator": "第 91–100 页，第 7 章",
+    "grade": "B"
+  },
+  {
+    "id": "winter-16-dec",
+    "date": "1941-12-16",
+    "title": "12 月 16 日 · 莫斯科反攻战线",
+    "place": "莫斯科西侧方向",
+    "point": [
+      36.41,
+      55.51
+    ],
+    "detail": "按美国陆军战史图 7 的短虚线描录。覆盖加里宁以西至图拉、利夫内方向；图中战线间隙保留。",
+    "source": "cmh-winter-map7",
+    "locator": "CMH Pub 30-12，第 89 页，图 7",
+    "grade": "B"
+  },
+  {
+    "id": "kalinin-recaptured",
+    "date": "1941-12-16",
+    "title": "加里宁方面军报告收复加里宁",
+    "place": "加里宁（今特维尔）",
+    "point": [
+      35.92,
+      56.86
+    ],
+    "detail": "12 月 16 日 18 时，方面军向最高统帅部电报确认收复加里宁。",
+    "units": [
+      "skal"
+    ],
+    "source": "kalinin-16-telegram",
+    "locator": "Ф. 213. Оп. 2002. Д. 1. Л. 43；12 月 16 日 18 时电报",
+    "grade": "A"
+  },
+  {
+    "id": "kerch-order",
+    "date": "1941-12-18",
+    "title": "克里米亚 · 刻赤方向命令",
+    "place": "刻赤半岛",
+    "point": [
+      36.47,
+      45.36
+    ],
+    "detail": "第 51 集团军军事委员会下达在刻赤半岛登陆的命令。地图日期为命令签发日。",
+    "units": [
+      "s51"
+    ],
+    "source": "kerch-51-order",
+    "locator": "ЦАМО РФ. Ф. 406, оп. 9837, д. 2, лл. 241–243",
+    "grade": "A"
+  },
+  {
+    "id": "winter-25-dec",
+    "date": "1941-12-25",
+    "title": "12 月 25 日 · 莫斯科反攻战线",
+    "place": "莫斯科西侧方向",
+    "point": [
+      36.41,
+      55.51
+    ],
+    "detail": "按格兰茨莫斯科战役示意图的细虚线描录。手绘图用于战区尺度，覆盖加里宁以西至奥廖尔以东的可辨线段。",
+    "source": "glantz-winter-map",
+    "locator": "DTIC AD-A194152，正文第 24 页，PDF 第 27 页",
+    "grade": "B"
+  },
+  {
+    "id": "army39-december",
+    "date": "1941-12-26",
+    "title": "第39集团军转入进攻",
+    "place": "斯塔里察方向",
+    "point": [
+      34.94,
+      56.51
+    ],
+    "detail": "加里宁方面军第 035 号报告记载第 39 集团军转入进攻。地图点为方向锚点。",
+    "units": [
+      "s39-winter",
+      "skal"
+    ],
+    "source": "army39-dec26",
+    "locator": "第 035 号报告，1941 年 12 月 26 日",
+    "grade": "A"
+  },
+  {
+    "id": "sevastopol",
+    "date": "1941-12-30",
+    "title": "克里米亚 · 塞瓦斯托波尔战报",
+    "place": "塞瓦斯托波尔",
+    "point": [
+      33.53,
+      44.61
+    ],
+    "detail": "塞瓦斯托波尔筑垒区司令部留下该日作战报告。美军战史另记德军第 11 集团军于 12 月中旬展开攻势。",
+    "units": [
+      "g11",
+      "s-blacksea"
+    ],
+    "source": "sevastopol-30dec",
+    "locator": "筑垒区司令部 12 月 30 日情况报告",
+    "grade": "A"
+  },
+  {
+    "id": "kaluga-recaptured",
+    "date": "1941-12-30",
+    "title": "西方面军收复卡卢加",
+    "place": "卡卢加",
+    "point": [
+      36.26,
+      54.51
+    ],
+    "detail": "12 月 31 日公报回顾前一日收复卡卢加。美国陆军战史亦记录第 50 集团军在该地的作战。",
+    "units": [
+      "s50-winter",
+      "sw"
+    ],
+    "source": "kaluga-31-bulletin",
+    "locator": "《苏联新闻局公报》卷一，第 449 页，12 月 31 日",
+    "grade": "B"
+  },
+  {
+    "id": "winter-01-jan",
+    "date": "1942-01-01",
+    "title": "1 月 1 日 · 莫斯科反攻战线",
+    "place": "莫斯科西侧方向",
+    "point": [
+      36.41,
+      55.51
+    ],
+    "detail": "按美国陆军战史图 7 的空心点线描录。保留可辨认线段之间的空白，覆盖伏尔加河上游至库尔斯克以东。",
+    "source": "cmh-winter-map7",
+    "locator": "CMH Pub 30-12，第 89 页，图 7",
+    "grade": "B"
+  }
+]

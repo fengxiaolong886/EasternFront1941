@@ -1,0 +1,122 @@
+[
+  {
+    "id": "wp19",
+    "title": "德军入侵苏联，1941 年 6 月 22 日—8 月 25 日",
+    "url": "https://dhc.westpoint.edu/wp-content/uploads/sites/6/2025/01/WWIIEurope19.jpg",
+    "source": "westpoint",
+    "locator": "二战欧洲战场第 19 图",
+    "grade": "B",
+    "registered": "/scenarios/images/eastern-front-west-point-19.webp",
+    "bounds": [
+      19,
+      44,
+      42,
+      59.7
+    ],
+    "note": "以 WGS84 地名控制点拟合至 Web Mercator。缩略底图控制点残差中位约 11 像素。"
+  },
+  {
+    "id": "wp20",
+    "title": "德军向莫斯科推进，1941 年 8 月 26 日—12 月 5 日",
+    "url": "https://dhc.westpoint.edu/wp-content/uploads/sites/6/2025/01/WWIIEurope20.jpg",
+    "source": "westpoint",
+    "locator": "二战欧洲战场第 20 图",
+    "grade": "B"
+  },
+  {
+    "id": "usma6",
+    "title": "西点军校图 6 · 莫斯科方向最后阶段（11 月 16 日至 12 月 5 日）",
+    "url": "https://www.ibiblio.org/hyperwar/NHC/NewPDFs/USArmy/United%20States%20Military%20Academy/USMA%20The%20War%20in%20Eastern%20Europe%20%28June%201941%20to%20May%201945%29%201949.pdf#page=154",
+    "source": "cmh-moscow-november",
+    "locator": "图 6",
+    "grade": "B"
+  },
+  {
+    "id": "central-september-map",
+    "title": "9 月 1 日 · 东线中段战线",
+    "url": "https://www.ibiblio.org/hyperwar/NHC/NewPDFs/USArmy/United%20States%20Military%20Academy/USMA%20The%20War%20in%20Eastern%20Europe%20%28June%201941%20to%20May%201945%29%201949.pdf#page=151",
+    "source": "central-september-map",
+    "locator": "西点军校《东欧战争》1949 年版，图 3b，PDF 第 151 页",
+    "grade": "B"
+  },
+  {
+    "id": "moscow-october-map",
+    "title": "10 月 15 日 · 莫斯科西侧战线",
+    "url": "https://www.ibiblio.org/hyperwar/NHC/NewPDFs/USArmy/United%20States%20Military%20Academy/USMA%20The%20War%20in%20Eastern%20Europe%20%28June%201941%20to%20May%201945%29%201949.pdf#page=153",
+    "source": "moscow-october-map",
+    "locator": "西点军校《东欧战争》1949 年版，图 5a，PDF 第 153 页",
+    "grade": "B"
+  },
+  {
+    "id": "winter-16-dec",
+    "title": "12 月 16 日 · 莫斯科反攻战线",
+    "url": "https://www.ibiblio.org/hyperwar/USA/USA-EF-Decision/maps/USA-EF-Decision-7.jpg",
+    "source": "cmh-winter-map7",
+    "locator": "CMH Pub 30-12，第 89 页，图 7",
+    "grade": "B"
+  },
+  {
+    "id": "winter-25-dec",
+    "title": "12 月 25 日 · 莫斯科反攻战线",
+    "url": "https://www.glscott.org/uploads/2/1/3/3/21330938/the_great_patriotic_war_and_the_maturation_of_soviet_operational_art_1941-1945.pdf#page=27",
+    "source": "glantz-winter-map",
+    "locator": "DTIC AD-A194152，正文第 24 页，PDF 第 27 页",
+    "grade": "B"
+  },
+  {
+    "id": "winter-01-jan",
+    "title": "1 月 1 日 · 莫斯科反攻战线",
+    "url": "https://www.ibiblio.org/hyperwar/USA/USA-EF-Decision/maps/USA-EF-Decision-7.jpg",
+    "source": "cmh-winter-map7",
+    "locator": "CMH Pub 30-12，第 89 页，图 7",
+    "grade": "B"
+  },
+  {
+    "id": "central-16aug-front",
+    "title": "8 月 16 日 · 罗加乔夫至罗斯拉夫尔方向",
+    "url": "https://www.ibiblio.org/hyperwar/NHC/NewPDFs/USArmy/United%20States%20Military%20Academy/USMA%20The%20War%20in%20Eastern%20Europe%20%28June%201941%20to%20May%201945%29%201949.pdf#page=151",
+    "source": "central-september-map",
+    "locator": "西点军校《东欧战争》1949 年版，图 3b，PDF 第 151 页，8 月 16 日点线",
+    "grade": "C"
+  },
+  {
+    "id": "sudost-22aug-front",
+    "title": "8 月 22 日 · 苏多斯季河防御地段",
+    "url": "https://docs.historyrussia.org/ru/nodes/251476",
+    "source": "bryansk-22aug-08",
+    "locator": "Ф. 202, оп. 5, д. 51, лл. 32–33；第 08 号",
+    "grade": "C"
+  },
+  {
+    "id": "lovat-jul25-front",
+    "title": "7 月 25 日 · 大卢基与洛瓦季河防御地段",
+    "url": "https://www.pribfront.ru/5564.html",
+    "source": "west-journal-jul41",
+    "locator": "7 月 25 日条，第 59 号情况摘要",
+    "grade": "A"
+  },
+  {
+    "id": "dnieper-defense-aug7",
+    "title": "8 月 7 日 · 第聂伯河与乌扎河防区",
+    "url": "https://docs.historyrussia.org/ru/nodes/250216",
+    "source": "dnieper-order-52",
+    "locator": "Ф. 208, оп. 3038сс, д. 24, л. 110；第 52 号",
+    "grade": "A"
+  },
+  {
+    "id": "stolfi-7panzer-maps",
+    "title": "亚尔采沃方向第 7 装甲师态势附图",
+    "url": "https://files.core.ac.uk/download/pdf/36736382.pdf#page=134",
+    "source": "stolfi-7panzer-smolensk",
+    "locator": "《A Bias for Action》，第 73–78 页及附图 7–9",
+    "grade": "B"
+  },
+  {
+    "id": "toropets-28aug",
+    "title": "8 月 28 日 · 托罗佩茨西侧后方防御地段",
+    "url": "https://docs.historyrussia.org/ru/nodes/279501",
+    "source": "army22-28aug-rearguard",
+    "locator": "Ф. 208, оп. 4857сс, д. 34, лл. 106–107",
+    "grade": "A"
+  }
+]

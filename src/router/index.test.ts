@@ -11,6 +11,17 @@ function createTestRouter() {
 }
 
 describe("router map routes", () => {
+  it("exposes the historical viewer, loss records and source catalogue", () => {
+    const router = createTestRouter();
+    expect(router.resolve("/eastern-front-1941").name).toBe("eastern-front");
+    expect(router.resolve("/eastern-front-1941/forces").name).toBe("eastern-forces");
+    expect(router.resolve("/eastern-front-1941/equipment").name).toBe(
+      "eastern-equipment",
+    );
+    expect(router.resolve("/eastern-front-1941/losses").name).toBe("eastern-losses");
+    expect(router.resolve("/eastern-front-1941/sources").name).toBe("eastern-sources");
+  });
+
   it("uses MapLibre as the default scenario map route", () => {
     const router = createTestRouter();
 

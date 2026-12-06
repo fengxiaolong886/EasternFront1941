@@ -768,6 +768,7 @@ export function useScenarioIO(store: ShallowRef<NewScenarioStore>) {
     const idUrlMap: Record<string, string> = {
       falkland82: "/scenarios/falkland82.json",
       narvik40: "/scenarios/narvik40.json",
+      "eastern-front-1941": "/scenarios/eastern-front-1941.json",
       northernstorm85: "/scenarios/northern-storm-85.json",
     };
     const url = idUrlMap[id];

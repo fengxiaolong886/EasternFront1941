@@ -74,6 +74,11 @@ const features = [
     </header>
 
     <main>
+      <RouterLink
+        class="mx-auto mt-8 block w-fit rounded-md bg-emerald-900 px-5 py-3 font-semibold text-white"
+        to="/eastern-front-1941"
+        >进入东线 1941 · 历史地图</RouterLink
+      >
       <section class="mt-16 sm:mt-24">
         <div class="mx-auto max-w-7xl px-4 sm:px-6">
           <div class="text-center">

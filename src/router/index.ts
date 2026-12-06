@@ -1,7 +1,6 @@
 import { createRouter, type RouteRecordRaw } from "vue-router";
 import NProgress from "nprogress";
 import "nprogress/nprogress.css";
-import LandingPage from "../views/LandingPage.vue";
 import {
   CHART_EDIT_MODE_ROUTE,
   MAPLIBRE_ROUTE,
@@ -22,6 +21,7 @@ declare module "vue-router" {
   }
 }
 
+const LandingPage = () => import("../views/LandingPage.vue");
 const ScenarioEditorWrapper = () =>
   import("../modules/scenarioeditor/ScenarioEditorWrapper.vue");
 const NewScenarioView = () => import("../modules/scenarioeditor/NewScenarioView.vue");
@@ -32,7 +32,29 @@ const GridEditView = () => import("@/modules/scenarioeditor/GridEditView.vue");
 const ChartEditView = () => import("@/modules/scenarioeditor/ChartEditView.vue");
 const ScenarioEditorMaplibre = () =>
   import("@/modules/maplibreview/ScenarioEditorMaplibre.vue");
+const EasternFrontView = () => import("@/easternfront/EasternFrontView.vue");
 export const routes = [
+  { path: "/eastern-front-1941", name: "eastern-front", component: EasternFrontView },
+  {
+    path: "/eastern-front-1941/forces",
+    name: "eastern-forces",
+    component: EasternFrontView,
+  },
+  {
+    path: "/eastern-front-1941/equipment",
+    name: "eastern-equipment",
+    component: EasternFrontView,
+  },
+  {
+    path: "/eastern-front-1941/losses",
+    name: "eastern-losses",
+    component: EasternFrontView,
+  },
+  {
+    path: "/eastern-front-1941/sources",
+    name: "eastern-sources",
+    component: EasternFrontView,
+  },
   {
     path: "/scenario/:scenarioId",
     props: true,
