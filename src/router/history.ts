@@ -1,4 +1,4 @@
-import { createWebHistory, type RouterHistory } from "vue-router";
+import { createWebHashHistory, createWebHistory, type RouterHistory } from "vue-router";
 
 /**
  * The history mode the app can navigate with.
@@ -11,5 +11,8 @@ import { createWebHistory, type RouterHistory } from "vue-router";
  * See `vite.singlefile.config.ts`.
  */
 export function createAppHistory(): RouterHistory {
+  if (import.meta.env.MODE === 'pages') {
+    return createWebHashHistory(import.meta.env.BASE_URL);
+  }
   return createWebHistory();
 }
